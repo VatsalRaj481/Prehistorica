@@ -487,17 +487,18 @@ function renderLink(
 
   // 1. Interactive Runway comparison action chip: /runway or /runway?ids=...
   if (normalizedUrl.startsWith('/runway')) {
+    const cleanLabel = linkText.replace(/^⚡\s*/, '').trim();
     return (
       <Link
         key={key}
         to={normalizedUrl}
         onClick={onLinkClick}
-        className="inline-flex items-center gap-2 px-3 py-1.5 my-1 rounded-xl bg-gradient-to-r from-amber-500/25 via-amber-400/20 to-emerald-500/25 hover:from-amber-500/40 hover:to-emerald-500/40 text-amber-300 hover:text-white border border-amber-500/45 hover:border-amber-300 text-xs font-mono font-bold transition-all shadow-md group cursor-pointer"
-        title="Launch Scale Runway"
+        className="inline-flex items-center gap-1.5 px-2.5 py-1 my-1 rounded-lg bg-gradient-to-r from-amber-500/20 via-amber-400/15 to-emerald-500/20 hover:from-amber-500/35 hover:to-emerald-500/35 text-amber-300 hover:text-white border border-amber-500/40 hover:border-amber-300 text-xs font-mono font-bold transition-all shadow-sm align-middle group cursor-pointer"
+        title="Launch 1:1 Scale Runway"
       >
-        <Scale className="w-3.5 h-3.5 text-amber-400 group-hover:rotate-12 transition-transform" />
-        <span>{linkText}</span>
-        <ArrowRight className="w-3 h-3 text-amber-400/90 group-hover:translate-x-0.5 transition-transform" />
+        <Scale className="w-3.5 h-3.5 text-amber-400 shrink-0 group-hover:rotate-12 transition-transform" />
+        <span>{cleanLabel}</span>
+        <ArrowRight className="w-3 h-3 text-amber-400/90 shrink-0 group-hover:translate-x-0.5 transition-transform" />
       </Link>
     );
   }
