@@ -150,7 +150,7 @@ export async function takeSnapshot(): Promise<SnapshotMetadata> {
   return snapshot;
 }
 
-export async function verifyRegression(): Promise<{ success: boolean; violations: string[] }> {
+export async function verifyRegression(allowedModifiedIds: number[] = []): Promise<{ success: boolean; violations: string[] }> {
   console.log('\n🔍 [SAFEGUARD] Verifying database integrity against pre-operation snapshot...');
 
   if (!fs.existsSync(SNAPSHOT_PATH)) {
@@ -166,8 +166,9 @@ export async function verifyRegression(): Promise<{ success: boolean; violations
     throw new Error(`[SAFEGUARD ERROR] Failed to parse snapshot file: ${err.message}`);
   }
 
-  const snapshotIds = Object.keys(snapshot.speciesMap).map(Number);
-  console.log(`[SAFEGUARD] Re-querying ${snapshotIds.length} pre-existing species rows...`);
+  const allowedSet = new Set(allowedModifiedIds);
+  const snapshotIds = Object.keys(snapshot.speciesMap).map(Number).filter(id => !allowedSet.has(id));
+  console.log(`[SAFEGUARD] Re-querying ${snapshotIds.length} pre-existing non-exempt species rows...`);
 
   const currentRows = await prisma.species.findMany({
     where: { id: { in: snapshotIds } },
