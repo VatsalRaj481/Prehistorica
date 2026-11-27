@@ -463,6 +463,7 @@ export interface CuratorChatResponse {
   answer: string;
   referencedSpeciesIds: number[];
   groundedSpecimens: CuratorGroundingSpecimen[];
+  isOffTopic?: boolean;
 }
 
 export interface AskChiefCuratorOptions {
@@ -507,6 +508,7 @@ export async function askChiefCurator(
   let accumulatedAnswer = '';
   let groundedSpecimens: CuratorGroundingSpecimen[] = [];
   let referencedSpeciesIds: number[] = [];
+  let isOffTopic = false;
 
   try {
     while (true) {
@@ -545,6 +547,7 @@ export async function askChiefCurator(
             if (parsed.answer) accumulatedAnswer = parsed.answer;
             if (parsed.groundedSpecimens) groundedSpecimens = parsed.groundedSpecimens;
             if (parsed.referencedSpeciesIds) referencedSpeciesIds = parsed.referencedSpeciesIds;
+            if (parsed.isOffTopic !== undefined) isOffTopic = parsed.isOffTopic;
           } else if (eventType === 'error' || parsed.type === 'error') {
             throw new Error(parsed.error || 'Chief Curator streaming error');
           }
@@ -563,7 +566,8 @@ export async function askChiefCurator(
   return {
     answer: accumulatedAnswer,
     referencedSpeciesIds,
-    groundedSpecimens
+    groundedSpecimens,
+    isOffTopic
   };
 }
 

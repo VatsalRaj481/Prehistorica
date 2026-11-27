@@ -295,15 +295,21 @@ async function resolveAndRepairReferencedSpecies(
         matchedSpecies
       );
 
-      // ONLY show species related to / referenced in the response
-      const groundedToReturn = referencedSpecies.length > 0
-        ? referencedSpecies
-        : matchedSpecies.slice(0, 3).filter(s => (s.similarity || 0) >= 0.75);
+      const isOffTopic =
+        /curatorial\s+(scope|archive)|strictly\s+to\s+deep-time|rather\s+than\s+(mathematical|geometry|programming|arithmetic|code|that\s+subject)|outside\s+(prehistoric\s+life|our\s+collection)/i.test(repairedText);
+
+      // ONLY show species related to / referenced in the response (and none on off-topic refusals)
+      const groundedToReturn = isOffTopic
+        ? []
+        : (referencedSpecies.length > 0
+            ? referencedSpecies
+            : matchedSpecies.slice(0, 3).filter(s => (s.similarity || 0) >= 0.75));
 
       res.json({
         answer: repairedText,
         referencedSpeciesIds: referencedIds,
-        groundedSpecimens: buildGroundedSpecimens(groundedToReturn)
+        groundedSpecimens: buildGroundedSpecimens(groundedToReturn),
+        isOffTopic
       });
       return;
     }
@@ -348,17 +354,23 @@ async function resolveAndRepairReferencedSpecies(
       matchedSpecies
     );
 
-    // ONLY show species related to / referenced in the response
-    const groundedToReturn = referencedSpecies.length > 0
-      ? referencedSpecies
-      : matchedSpecies.slice(0, 3).filter(s => (s.similarity || 0) >= 0.75);
+    const isOffTopic =
+      /curatorial\s+(scope|archive)|strictly\s+to\s+deep-time|rather\s+than\s+(mathematical|geometry|programming|arithmetic|code|that\s+subject)|outside\s+(prehistoric\s+life|our\s+collection)/i.test(repairedText);
+
+    // ONLY show species related to / referenced in the response (and none on off-topic refusals)
+    const groundedToReturn = isOffTopic
+      ? []
+      : (referencedSpecies.length > 0
+          ? referencedSpecies
+          : matchedSpecies.slice(0, 3).filter(s => (s.similarity || 0) >= 0.75));
 
     const finalizedGrounded = buildGroundedSpecimens(groundedToReturn);
 
     sendSseEvent('done', {
       answer: repairedText,
       referencedSpeciesIds: referencedIds,
-      groundedSpecimens: finalizedGrounded
+      groundedSpecimens: finalizedGrounded,
+      isOffTopic
     });
 
     res.end();

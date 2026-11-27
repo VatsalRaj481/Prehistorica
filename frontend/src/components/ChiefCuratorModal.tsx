@@ -309,6 +309,7 @@ export default function ChiefCuratorModal({ isOpen, onClose, initialQuery }: Chi
   const [clickQuote, setClickQuote] = useState<string | null>(null);
   const [isTapped, setIsTapped] = useState(false);
   const [isKnowledgeNotFound, setIsKnowledgeNotFound] = useState(false);
+  const [isOutOfScope, setIsOutOfScope] = useState(false);
   const [isExcited, setIsExcited] = useState(false);
 
   // Preload all 5 official RAJY mascot state images on mount for instant zero-flicker transitions
@@ -515,6 +516,7 @@ export default function ChiefCuratorModal({ isOpen, onClose, initialQuery }: Chi
     setLoading(false);
     setIsStreaming(false);
     setIsKnowledgeNotFound(false);
+    setIsOutOfScope(false);
     setIsExcited(false);
     const countStr = liveTotalSpecies && liveTotalSpecies > 0 ? `${liveTotalSpecies}` : '800+';
     const defaultWelcome: Message = {
@@ -836,6 +838,7 @@ export default function ChiefCuratorModal({ isOpen, onClose, initialQuery }: Chi
     setLoading(true);
     setIsStreaming(false);
     setIsKnowledgeNotFound(false);
+    setIsOutOfScope(false);
     setIsExcited(false);
 
     try {
@@ -918,6 +921,12 @@ export default function ChiefCuratorModal({ isOpen, onClose, initialQuery }: Chi
       // Check whether RAG / vector retrieval identified sufficient collection knowledge
       const noGroundedRecords = !res.groundedSpecimens || res.groundedSpecimens.length === 0;
       const lowerAnswer = (res.answer || '').toLowerCase();
+
+      const isOffTopic = Boolean(
+        res.isOffTopic ||
+        /curatorial\s+(scope|archive)|strictly\s+to\s+deep-time|rather\s+than\s+(mathematical|geometry|programming|arithmetic|code|that\s+subject)|outside\s+(prehistoric\s+life|our\s+collection)/i.test(lowerAnswer)
+      );
+
       const answerMentionsMissing =
         lowerAnswer.includes('could not find') ||
         lowerAnswer.includes('not in our collection') ||
@@ -927,12 +936,18 @@ export default function ChiefCuratorModal({ isOpen, onClose, initialQuery }: Chi
         lowerAnswer.includes('insufficient data');
 
       const isGreeting = /^(hi|hello|hey|greetings|who are you)\b/i.test(text.trim());
-      const lacksKnowledge = (noGroundedRecords && !isGreeting) || answerMentionsMissing;
+      const lacksKnowledge = (noGroundedRecords && !isGreeting && !isOffTopic) || answerMentionsMissing;
 
-      if (lacksKnowledge) {
+      if (isOffTopic) {
+        setIsOutOfScope(true);
+        setIsKnowledgeNotFound(false);
+        setIsExcited(false);
+      } else if (lacksKnowledge) {
+        setIsOutOfScope(false);
         setIsKnowledgeNotFound(true);
         setIsExcited(false);
       } else {
+        setIsOutOfScope(false);
         setIsKnowledgeNotFound(false);
         // High-relevance specimen match (>= 75%) or rich museum specimen discovery
         const isHighRelevanceDiscovery = Boolean(
@@ -1633,6 +1648,18 @@ export default function ChiefCuratorModal({ isOpen, onClose, initialQuery }: Chi
                             <HelpCircle className="w-2.5 h-2.5 text-amber-400" />
                             <span>KNOWLEDGE NOT FOUND</span>
                           </motion.span>
+                        ) : isOutOfScope ? (
+                          <motion.span
+                            key="outOfScope"
+                            initial={{ opacity: 0, scale: 0.92 }}
+                            animate={{ opacity: 1, scale: 1 }}
+                            exit={{ opacity: 0, scale: 0.92 }}
+                            transition={{ duration: 0.2 }}
+                            className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-slate-800/90 border border-white/10 text-[9px] font-mono font-bold tracking-wider text-slate-300 uppercase shadow-xs"
+                          >
+                            <Compass className="w-2.5 h-2.5 text-amber-400" />
+                            <span>CURATORIAL SCOPE</span>
+                          </motion.span>
                         ) : null}
                       </AnimatePresence>
                     </div>
@@ -1772,6 +1799,18 @@ export default function ChiefCuratorModal({ isOpen, onClose, initialQuery }: Chi
                               >
                                 <HelpCircle className="w-2.5 h-2.5 text-amber-400" />
                                 <span>KNOWLEDGE NOT FOUND</span>
+                              </motion.span>
+                            ) : isOutOfScope ? (
+                              <motion.span
+                                key="outOfScope"
+                                initial={{ opacity: 0, scale: 0.92 }}
+                                animate={{ opacity: 1, scale: 1 }}
+                                exit={{ opacity: 0, scale: 0.92 }}
+                                transition={{ duration: 0.18 }}
+                                className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-slate-800/90 border border-white/10 text-[9px] font-mono font-bold tracking-wider text-slate-300 uppercase"
+                              >
+                                <Compass className="w-2.5 h-2.5 text-amber-400" />
+                                <span>CURATORIAL SCOPE</span>
                               </motion.span>
                             ) : null}
                           </AnimatePresence>
