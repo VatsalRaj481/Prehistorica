@@ -126,18 +126,38 @@ const cleanApiUrl = rawApiUrl.replace(/\/$/, '');
 const API_BASE = cleanApiUrl.endsWith('/api') ? cleanApiUrl : `${cleanApiUrl}/api`;
 
 /**
- * Dynamic single source of truth for cataloged specimens count across Prehistorica.
- * Synchronized purely from live data metrics and API query telemetry.
+ * Verified base catalog count across static archives.
+ * Kept strictly synchronized with Prisma static JSON exports.
  */
-let liveSpecimensTotal: number | null = null;
+export const VERIFIED_CATALOG_COUNT = 810;
 
-export function getLiveSpecimensTotal(): number | null {
+const TOTAL_STORAGE_KEY = 'prehistorica_live_specimens_total';
+
+/**
+ * Dynamic single source of truth for cataloged specimens count across Prehistorica.
+ * Initialized from localStorage if previously cached, or falls back to VERIFIED_CATALOG_COUNT.
+ */
+let liveSpecimensTotal: number = (() => {
+  try {
+    const cached = localStorage.getItem(TOTAL_STORAGE_KEY);
+    if (cached) {
+      const parsed = parseInt(cached, 10);
+      if (!isNaN(parsed) && parsed >= VERIFIED_CATALOG_COUNT) return parsed;
+    }
+  } catch {}
+  return VERIFIED_CATALOG_COUNT;
+})();
+
+export function getLiveSpecimensTotal(): number {
   return liveSpecimensTotal;
 }
 
 export function setLiveSpecimensTotal(count: number): void {
   if (typeof count === 'number' && count > 0) {
     liveSpecimensTotal = count;
+    try {
+      localStorage.setItem(TOTAL_STORAGE_KEY, count.toString());
+    } catch {}
   }
 }
 

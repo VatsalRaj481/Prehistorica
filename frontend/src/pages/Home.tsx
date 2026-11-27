@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, useReducedMotion, useScroll, useTransform, Variants } from 'framer-motion';
-import { fetchCreatureOfTheDay, fetchSpecies, fetchSpeciesById, Species } from '../services/api.js';
+import { fetchCreatureOfTheDay, fetchSpecies, fetchSpeciesById, Species, getLiveSpecimensTotal, VERIFIED_CATALOG_COUNT } from '../services/api.js';
 import SpotlightCard from '../components/SpotlightCard.js';
 import SpecimenThumbnail from '../components/SpecimenThumbnail.js';
 import { ArrowRight, Compass, ShieldAlert, Layers, Globe, Database, Scale, Trophy, Skull } from 'lucide-react';
@@ -13,7 +13,7 @@ import CuratorialLoader from '../components/CuratorialLoader.js';
 
 export default function Home() {
   const [creature, setCreature] = useState<Species | null>(null);
-  const [totalSpecies, setTotalSpecies] = useState<number | null>(null);
+  const [totalSpecies, setTotalSpecies] = useState<number>(() => getLiveSpecimensTotal());
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [retryCount, setRetryCount] = useState(0);
@@ -55,7 +55,7 @@ export default function Home() {
     // Fetch Live Total Species Count from DB
     fetchSpecies({ limit: 1 })
       .then((res) => {
-        if ('pagination' in res) {
+        if ('pagination' in res && res.pagination?.total > 0) {
           setTotalSpecies(res.pagination.total);
         }
       })
@@ -81,7 +81,7 @@ export default function Home() {
     }
   };
 
-  const formattedTotal = totalSpecies ? `${totalSpecies}` : (loading ? '—' : '800+');
+  const formattedTotal = totalSpecies ? `${totalSpecies}` : `${VERIFIED_CATALOG_COUNT}`;
 
   return (
     <div className="space-y-16 relative">
@@ -341,9 +341,9 @@ export default function Home() {
                           <div className="text-xs sm:text-sm font-bold text-slate-100 tabular-nums">{formatFeet(creature.heightM)}</div>
                         </div>
 
-                        <div className="space-y-0.5 pr-4 border-r border-white/[0.06] pt-2 sm:pt-0">
+                        <div className="space-y-0.5 pr-4 sm:px-4 border-r border-white/[0.06] pt-2 sm:pt-0">
                           <div className="text-[10px] text-slate-500 uppercase tracking-wider font-semibold">Mass</div>
-                          <div className="text-xs sm:text-sm font-bold text-amber-400 tabular-nums">{formatMass(creature.weightKg)}</div>
+                          <div className="text-xs sm:text-sm font-bold text-slate-100 tabular-nums">{formatMass(creature.weightKg)}</div>
                         </div>
 
                         <div className="space-y-0.5 pl-0 sm:pl-4 pt-2 sm:pt-0">
