@@ -139,7 +139,7 @@ export async function curatorChat(req: Request, res: Response, next: NextFunctio
       if (bestSimilarity >= 0.70) {
         return sim >= (bestSimilarity - 0.15) && sim >= 0.55;
       }
-      return sim >= 0.50;
+      return sim >= 0.58;
     });
 
     const contextSpecies: GroundingSpeciesContext[] = matchedSpecies.map(s => {
