@@ -22,6 +22,7 @@ import {
   ChevronRight,
   ZoomIn,
   ZoomOut,
+  Maximize2,
   Swords
 } from 'lucide-react';
 import RunwayMatchupModal from '../components/RunwayMatchupModal.js';
@@ -86,8 +87,15 @@ export default function CaliperRunway() {
         if (p.speciesNames.length !== speciesList.length) return false;
         return p.speciesNames.every((target) => {
           const lower = target.toLowerCase();
+          const wordRegex = new RegExp(`\\b${target}\\b`, 'i');
           return speciesList.some(
-            (s) => s.name.toLowerCase().includes(lower) || s.scientificName.toLowerCase().includes(lower)
+            (s) =>
+              s.name.toLowerCase() === lower ||
+              s.scientificName.toLowerCase() === lower ||
+              s.name.toLowerCase().startsWith(lower + ' ') ||
+              s.scientificName.toLowerCase().startsWith(lower + ' ') ||
+              wordRegex.test(s.name) ||
+              wordRegex.test(s.scientificName)
           );
         });
       }) || null
@@ -104,6 +112,11 @@ export default function CaliperRunway() {
 
   // 2. Load species based on URL query params or default preset
   useEffect(() => {
+    const refParam = searchParams.get('ref');
+    if (refParam && ['human', 'car', 'bus', 'elephant', 'none'].includes(refParam)) {
+      setActiveReference(refParam as any);
+    }
+
     const idsParam = searchParams.get('ids');
     if (idsParam) {
       const ids = idsParam
@@ -135,13 +148,18 @@ export default function CaliperRunway() {
     }
   }, [searchParams, roster]);
 
-  const updateUrlIds = (speciesList: Species[]) => {
+  const updateUrlParams = (speciesList: Species[], refModel?: string) => {
     const ids = speciesList.map((s) => s.id).join(',');
-    if (ids) {
-      setSearchParams({ ids });
-    } else {
-      setSearchParams({});
-    }
+    const currentRef = refModel !== undefined ? refModel : activeReference;
+    const newParams: Record<string, string> = {};
+    if (ids) newParams.ids = ids;
+    if (currentRef && currentRef !== 'human') newParams.ref = currentRef;
+    setSearchParams(newParams, { replace: true });
+  };
+
+  const handleSetReference = (ref: 'human' | 'car' | 'bus' | 'elephant' | 'none') => {
+    setActiveReference(ref);
+    updateUrlParams(selectedSpecies, ref);
   };
 
   const loadPreset = async (preset: PresetLineup) => {
@@ -169,7 +187,7 @@ export default function CaliperRunway() {
       try {
         const data = await fetchSpeciesCompare(matchedIds);
         setSelectedSpecies(data);
-        updateUrlIds(data);
+        updateUrlParams(data);
       } catch (e) {
         console.error('Failed to load preset species:', e);
       }
@@ -192,7 +210,7 @@ export default function CaliperRunway() {
       if (full) {
         const updated = [...selectedSpecies, full];
         setSelectedSpecies(updated);
-        updateUrlIds(updated);
+        updateUrlParams(updated);
       }
     } catch (err) {
       console.error('Failed to add species:', err);
@@ -204,7 +222,7 @@ export default function CaliperRunway() {
   const handleRemoveSpecies = (index: number) => {
     const updated = selectedSpecies.filter((_, i) => i !== index);
     setSelectedSpecies(updated);
-    updateUrlIds(updated);
+    updateUrlParams(updated);
     // Removing any species invalidates the active preset
     setActivePresetName(null);
     if (highlightedIndex === index) setHighlightedIndex(null);
@@ -219,7 +237,7 @@ export default function CaliperRunway() {
     copy.splice(targetIndex, 0, moved);
 
     setSelectedSpecies(copy);
-    updateUrlIds(copy);
+    updateUrlParams(copy);
     setHighlightedIndex(targetIndex);
   };
 
@@ -242,6 +260,17 @@ export default function CaliperRunway() {
     const maxH = Math.max(1, ...selectedSpecies.map((s) => s.heightM || 0));
     const maxW = Math.max(1, ...selectedSpecies.map((s) => s.weightKg || 0));
     return { maxLen, maxH, maxW };
+  }, [selectedSpecies]);
+
+  // Auto-fit scale computation based on maximum creature size and total lineup span
+  const autoFitScale = useMemo(() => {
+    if (selectedSpecies.length === 0) return 23;
+    const maxLen = Math.max(...selectedSpecies.map((s) => s.lengthM || 4));
+    const totalM = selectedSpecies.reduce((acc, s) => acc + (s.lengthM || 4), 0) + (selectedSpecies.length * 2.5);
+    if (maxLen > 30 || totalM > 55) return 13;
+    if (maxLen > 18 || totalM > 35) return 18;
+    if (maxLen < 2.5 && totalM < 10) return 33;
+    return 23;
   }, [selectedSpecies]);
 
   return (
@@ -269,7 +298,7 @@ export default function CaliperRunway() {
             <ClickSpark sparkColor="#F59E0B">
               <div className="p-1 rounded-lg bg-slate-900 border border-white/[0.08] flex items-center gap-1">
                 <button
-                  onClick={() => setActiveReference('human')}
+                  onClick={() => handleSetReference('human')}
                   className={`px-2.5 py-1.5 rounded flex items-center gap-1.5 uppercase font-bold transition-all cursor-pointer ${
                     activeReference === 'human'
                       ? 'bg-amber-500 text-slate-950 shadow-sm'
@@ -281,7 +310,7 @@ export default function CaliperRunway() {
                 </button>
 
                 <button
-                  onClick={() => setActiveReference('car')}
+                  onClick={() => handleSetReference('car')}
                   className={`px-2.5 py-1.5 rounded flex items-center gap-1.5 uppercase font-bold transition-all cursor-pointer ${
                     activeReference === 'car'
                       ? 'bg-amber-500 text-slate-950 shadow-sm'
@@ -293,7 +322,7 @@ export default function CaliperRunway() {
                 </button>
 
                 <button
-                  onClick={() => setActiveReference('bus')}
+                  onClick={() => handleSetReference('bus')}
                   className={`px-2.5 py-1.5 rounded flex items-center gap-1.5 uppercase font-bold transition-all cursor-pointer ${
                     activeReference === 'bus'
                       ? 'bg-amber-500 text-slate-950 shadow-sm'
@@ -305,7 +334,19 @@ export default function CaliperRunway() {
                 </button>
 
                 <button
-                  onClick={() => setActiveReference('none')}
+                  onClick={() => handleSetReference('elephant')}
+                  className={`px-2.5 py-1.5 rounded flex items-center gap-1.5 uppercase font-bold transition-all cursor-pointer ${
+                    activeReference === 'elephant'
+                      ? 'bg-amber-500 text-slate-950 shadow-sm'
+                      : 'text-slate-400 hover:text-white'
+                  }`}
+                  title="3.3m African Bush Elephant"
+                >
+                  Elephant
+                </button>
+
+                <button
+                  onClick={() => handleSetReference('none')}
                   className={`px-2 py-1.5 rounded uppercase font-bold transition-all cursor-pointer ${
                     activeReference === 'none'
                       ? 'bg-amber-500 text-slate-950 shadow-sm'
@@ -354,9 +395,17 @@ export default function CaliperRunway() {
                   onClick={() => setStageScale((prev) => Math.max(13, prev - 5))}
                   disabled={stageScale <= 13}
                   className="p-1.5 rounded hover:bg-slate-800 text-slate-400 hover:text-white disabled:opacity-30 disabled:cursor-not-allowed transition-colors cursor-pointer"
-                  title="Decrease Scale (Zoom Out • Min: 13 px/m to see all 4 species)"
+                  title="Decrease Scale (Zoom Out • Min: 13 px/m to see all species)"
                 >
                   <ZoomOut className="h-3.5 w-3.5" />
+                </button>
+
+                <button
+                  onClick={() => setStageScale(autoFitScale)}
+                  className="p-1.5 rounded hover:bg-slate-800 text-slate-400 hover:text-amber-400 transition-colors cursor-pointer"
+                  title={`Fit Lineup to Stage (${autoFitScale} px/m)`}
+                >
+                  <Maximize2 className="h-3.5 w-3.5" />
                 </button>
 
                 <button
@@ -371,7 +420,7 @@ export default function CaliperRunway() {
                   onClick={() => setStageScale((prev) => Math.min(38, prev + 5))}
                   disabled={stageScale >= 38}
                   className="p-1.5 rounded hover:bg-slate-800 text-slate-400 hover:text-white disabled:opacity-30 disabled:cursor-not-allowed transition-colors cursor-pointer"
-                  title="Increase Scale (Zoom In • Max: 38 px/m to see 2 species & slide)"
+                  title="Increase Scale (Zoom In • Max: 38 px/m to see fine anatomical detail)"
                 >
                   <ZoomIn className="h-3.5 w-3.5" />
                 </button>
