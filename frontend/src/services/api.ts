@@ -129,7 +129,7 @@ const API_BASE = cleanApiUrl.endsWith('/api') ? cleanApiUrl : `${cleanApiUrl}/ap
  * Verified base catalog count across static archives.
  * Kept strictly synchronized with Prisma static JSON exports.
  */
-export const VERIFIED_CATALOG_COUNT = 810;
+export const VERIFIED_CATALOG_COUNT = 831;
 
 const TOTAL_STORAGE_KEY = 'prehistorica_live_specimens_total';
 
