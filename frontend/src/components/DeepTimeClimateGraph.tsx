@@ -440,7 +440,7 @@ export default function DeepTimeClimateGraph({
                 {/* Top Pulsing Beacon Pin Head */}
                 <circle
                   cx={beaconX}
-                  y={margin.top + 6}
+                  cy={margin.top + 6}
                   r={isSelected ? '6' : '4'}
                   fill={isSelected ? '#F43F5E' : '#9F1239'}
                   stroke="#FFFFFF"
