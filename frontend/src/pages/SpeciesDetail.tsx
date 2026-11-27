@@ -517,24 +517,28 @@ export default function SpeciesDetail() {
               </h3>
 
               <div className="space-y-2 font-mono text-xs">
-                {species.sources.map((src, i) => (
-                  <div
-                    key={i}
-                    className="p-2.5 px-3 bg-slate-900/60 rounded-lg border border-white/[0.05] text-xs font-mono text-slate-400 flex items-center justify-between gap-3"
-                  >
-                    <span className="truncate">{src.citation}</span>
-                    {src.url && (
-                      <a
-                        href={src.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-amber-400/90 hover:text-amber-300 flex items-center gap-1 font-bold uppercase tracking-wider shrink-0 text-[10px] transition-colors"
-                      >
-                        Source <ExternalLink className="h-3 w-3" />
-                      </a>
-                    )}
-                  </div>
-                ))}
+                {species.sources.map((src, i) => {
+                  const citationText = typeof src === 'string' ? src : (src.citation || (src as any).title || '');
+                  const sourceUrl = typeof src === 'object' && src !== null ? (src.url || (src as any).sourceUrl || (src as any).url_or_doi || null) : null;
+                  return (
+                    <div
+                      key={i}
+                      className="p-2.5 px-3 bg-slate-900/60 rounded-lg border border-white/[0.05] text-xs font-mono text-slate-400 flex items-center justify-between gap-3"
+                    >
+                      <span className="truncate">{citationText}</span>
+                      {sourceUrl && (
+                        <a
+                          href={sourceUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-amber-400/90 hover:text-amber-300 flex items-center gap-1 font-bold uppercase tracking-wider shrink-0 text-[10px] transition-colors"
+                        >
+                          Source <ExternalLink className="h-3 w-3" />
+                        </a>
+                      )}
+                    </div>
+                  );
+                })}
               </div>
             </div>
           )}

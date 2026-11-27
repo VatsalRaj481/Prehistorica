@@ -3259,15 +3259,15 @@
     "discoveryHistory": "Discovered during the Central Asiatic Expeditions of the American Museum of Natural History in Inner Mongolia, China. Described in 1929 by Henry Fairfield Osborn; named after expedition paleontologist Walter Granger.",
     "interestingFacts": "[\"Famously known as the 'shovel-tusker' proboscidean due to its bizarre elongated flattened lower jaw.\",\"Originally presumed to have scooped up soft water lilies from muddy swamp bottoms; microscopic dental wear analysis revealed it actually used its flat tusks to strip tree bark and slice tough branches.\",\"The upper tusks were pointed and curled downward, working in tandem with the muscular trunk to grip vegetation against the lower shovel blades.\",\"Thrived across Eurasia and Africa before the cooling and drying trends of the late Miocene replaced woodlands with vast savannahs.\"]",
     "sizeNotes": "Reached lengths of 4.8 meters and shoulder heights of 2.2 meters with an adult mass of 2.5 tonnes. Notable for its flattened, shovel-shaped lower jaw tipped with two wide, flat incisors.",
-    "sizeEstimate": "{\"length\":4.8,\"height\":2.2,\"weight\":2500}",
+    "sizeEstimate": "{\"length\":{\"value\":4.8,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":2.2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":2500,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
     "comparisonSilhouette": "{\"url\":\"https://bbsmxcoywionsvmfznah.supabase.co/storage/v1/object/public/species-silhouettes/6f0acd79-1f7d-402f-8679-dc3036b1a504.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/6f0acd79-1f7d-402f-8679-dc3036b1a504\",\"credit\":\"Amy Beauvois\",\"taxon\":\"Proboscidea (Representative: Amebelodontidae / Elephantidae)\"}",
     "extinctionEvent": "Late Miocene global aridification and expansion of open C4 grasslands.",
     "closestLivingRelatives": "Extant elephants (African bush elephant, African forest elephant, Asian elephant) within the order Proboscidea.",
-    "sources": "[\"Osborn, H. F. (1929). The shovel-tuskers, Amebelodontinae, of Central Asia. American Museum Novitates, 393, 1-12.\",\"Lambert, W. D. (1992). The feeding habits of the shovel-tusked gomphotheres: evidence from tusk wear patterns. Paleobiology, 18(2), 132-147.\"]",
+    "sources": "[{\"citation\":\"Osborn, H. F. (1929). The shovel-tuskers, Amebelodontinae, of Central Asia. American Museum Novitates, 393, 1-12.\",\"url\":null},{\"citation\":\"Lambert, W. D. (1992). The feeding habits of the shovel-tusked gomphotheres: evidence from tusk wear patterns. Paleobiology, 18(2), 132-147.\",\"url\":null}]",
     "placeholder": false,
     "createdAt": "2026-11-27T16:47:16.392Z",
-    "updatedAt": "2026-11-27T16:47:16.392Z"
+    "updatedAt": "2026-11-27T17:02:30.287Z"
   },
   {
     "id": 5448,
@@ -3289,15 +3289,15 @@
     "discoveryHistory": "Named in 1833 by German naturalist Johann Jakob Kaup from fossil remains unearthed near Eppelsheim, Germany, honoring German paleontologist Georg August Goldfuss.",
     "interestingFacts": "[\"Despite being an odd-toed ungulate related to horses and rhinos, it walked on its knuckles and bore enormous curved claws rather than hooves.\",\"Used its elongated arms and claws like a modern ground sloth or giant panda, hooking high tree branches and dragging them down to browse on canopy foliage.\",\"The wear patterns on its ischium bones show that it spent substantial periods sitting down on its haunches while feeding.\",\"Early paleontologists who found isolated claws mistakenly classified them as belonging to giant pangolins or edentates.\"]",
     "sizeNotes": "Stood approximately 2.6 meters at the shoulders with an adult mass of 1,500 kilograms. Distinctive for possessing gorilla-like sloping posture, elongated forelimbs, and enormous curved claws instead of hooves.",
-    "sizeEstimate": "{\"length\":3.5,\"height\":2.6,\"weight\":1500}",
+    "sizeEstimate": "{\"length\":{\"value\":3.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":2.6,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":1500,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
     "comparisonSilhouette": "{\"url\":\"https://bbsmxcoywionsvmfznah.supabase.co/storage/v1/object/public/species-silhouettes/dfeb5511-1f3e-4962-9378-4012c86e2160.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/dfeb5511-1f3e-4962-9378-4012c86e2160\",\"credit\":\"Zimices\",\"taxon\":\"Perissodactyla (Representative: Chalicotheriidae / Folivora-like posture)\"}",
     "extinctionEvent": "Late Miocene cooling and loss of dense deciduous forest canopies.",
     "closestLivingRelatives": "Horses, tapirs, and rhinoceroses within the odd-toed ungulate order Perissodactyla.",
-    "sources": "[\"Kaup, J. J. (1833). Description d'ossements fossiles. Darmstadt.\",\"Coombs, M. C. (1989). Interrelationships and diversity in the Chalicotheriidae. In The Evolution of Perissodactyls (pp. 438-457). Oxford University Press.\"]",
+    "sources": "[{\"citation\":\"Kaup, J. J. (1833). Description d'ossements fossiles. Darmstadt.\",\"url\":null},{\"citation\":\"Coombs, M. C. (1989). Interrelationships and diversity in the Chalicotheriidae. In The Evolution of Perissodactyls (pp. 438-457). Oxford University Press.\",\"url\":null}]",
     "placeholder": false,
     "createdAt": "2026-11-27T16:47:16.445Z",
-    "updatedAt": "2026-11-27T16:47:16.445Z"
+    "updatedAt": "2026-11-27T17:02:30.433Z"
   },
   {
     "id": 5449,
@@ -3319,15 +3319,15 @@
     "discoveryHistory": "Discovered in 1981 by Philip Gingerich and Donald Russell in the red beds of the Kuldana Formation in Pakistan. Recognised as the most basal known cetacean stem lineage.",
     "interestingFacts": "[\"Represents the earliest known stem whale in the fossil record, proving whales evolved from terrestrial four-legged artiodactyls.\",\"Identified as a cetacean by its unique ear bone structure: an exceptionally dense involucrum of the auditory bulla found only in whales.\",\"Despite looking like a long-snouted wolf or dog, its dense pachyosteosclerotic limb bones allowed it to submerge without floating to the surface.\",\"Its eyes were located high atop its narrow skull, allowing it to peer above the waterline while swimming in freshwater streams.\"]",
     "sizeNotes": "Slender, wolf-sized terrestrial/semi-aquatic quadruped measuring 1.2 to 1.4 meters long with an estimated weight of 25 to 45 kilograms. Had four slender running legs and a long tail.",
-    "sizeEstimate": "{\"length\":1.4,\"height\":0.5,\"weight\":35}",
+    "sizeEstimate": "{\"length\":{\"value\":1.4,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":35,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
     "comparisonSilhouette": "{\"url\":\"https://bbsmxcoywionsvmfznah.supabase.co/storage/v1/object/public/species-silhouettes/6ab0dfd7-2baf-4d08-b437-738c779ee28d.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/6ab0dfd7-2baf-4d08-b437-738c779ee28d\",\"credit\":\"JFstudios\",\"taxon\":\"Artiodactyla / Cetacea (Representative: Basal quadrupedal archaeocete)\"}",
     "extinctionEvent": "Mid-Eocene evolutionary transition into fully aquatic protocetids and basilosaurids.",
     "closestLivingRelatives": "Hippopotamuses (Hippopotamidae) as sister artiodactyls, and all living cetaceans (baleen whales, dolphins, and toothed whales).",
-    "sources": "[\"Gingerich, P. D., & Russell, D. E. (1981). Pakicetus inachus, a new archaeocete from the early Eocene of Pakistan. Contrib. Mus. Paleontol. Univ. Mich., 25, 235-246.\",\"Thewissen, J. G., Williams, E. M., Roe, L. J., & Hussain, S. T. (2001). Skeletons of terrestrial cetaceans and the relationship of whales to artiodactyls. Nature, 413(6853), 277-281.\"]",
+    "sources": "[{\"citation\":\"Gingerich, P. D., & Russell, D. E. (1981). Pakicetus inachus, a new archaeocete from the early Eocene of Pakistan. Contrib. Mus. Paleontol. Univ. Mich., 25, 235-246.\",\"url\":null},{\"citation\":\"Thewissen, J. G., Williams, E. M., Roe, L. J., & Hussain, S. T. (2001). Skeletons of terrestrial cetaceans and the relationship of whales to artiodactyls. Nature, 413(6853), 277-281.\",\"url\":null}]",
     "placeholder": false,
     "createdAt": "2026-11-27T16:47:16.494Z",
-    "updatedAt": "2026-11-27T16:47:16.494Z"
+    "updatedAt": "2026-11-27T17:02:30.570Z"
   },
   {
     "id": 5450,
@@ -3349,15 +3349,15 @@
     "discoveryHistory": "Discovered in 1993 in northern Pakistan by Dutch-American anatomist J. G. M. 'Hans' Thewissen and Pakistani colleagues. Formally named in 1994, it provided the definitive transitional 'smoking gun' of whale evolution.",
     "interestingFacts": "[\"Celebrated as the literal 'walking whale', providing unmistakable evidence of early cetacean adaptation to amphibious life.\",\"Swam by undulating its vertebral column up and down while paddling with large webbed hind feet, mimicking an otter or seal.\",\"Hunted like a modern crocodile, lying in wait submerged in coastal lagoons before launching upward to seize land mammals in its jaws.\",\"Chemical analysis of oxygen isotopes in its tooth enamel reveals it inhabited both freshwater rivers and saline coastal marine estuaries.\"]",
     "sizeNotes": "Grew up to 3.0 meters in total body length with a body mass ranging between 140 and 240 kilograms. Possessed large webbed feet, powerful hind legs, and an elongated crocodilian snout.",
-    "sizeEstimate": "{\"length\":3,\"height\":0.6,\"weight\":200}",
+    "sizeEstimate": "{\"length\":{\"value\":3,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.6,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":200,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
     "comparisonSilhouette": "{\"url\":\"https://bbsmxcoywionsvmfznah.supabase.co/storage/v1/object/public/species-silhouettes/a3017beb-0e76-4db1-945b-4485d80718da.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/a3017beb-0e76-4db1-945b-4485d80718da\",\"credit\":\"Nobu Tamura\",\"taxon\":\"Cetacea (Ambulocetidae / amphibious stem-whale)\"}",
     "extinctionEvent": "Mid-Eocene marine expansion and radiation of pelagic protocetid whales.",
     "closestLivingRelatives": "Hippopotamuses and living cetaceans (whales, porpoises, dolphins).",
-    "sources": "[\"Thewissen, J. G., Hussain, S. T., & Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete cetaceans. Science, 263(5144), 210-212.\",\"Thewissen, J. G., Madar, S. I., & Hussain, S. T. (1996). Ambulocetus natans, an Eocene cetacean (Mammalia) from Pakistan. Courier Forschungsinstitut Senckenberg, 191, 1-86.\"]",
+    "sources": "[{\"citation\":\"Thewissen, J. G., Hussain, S. T., & Arif, M. (1994). Fossil evidence for the origin of aquatic locomotion in archaeocete cetaceans. Science, 263(5144), 210-212.\",\"url\":null},{\"citation\":\"Thewissen, J. G., Madar, S. I., & Hussain, S. T. (1996). Ambulocetus natans, an Eocene cetacean (Mammalia) from Pakistan. Courier Forschungsinstitut Senckenberg, 191, 1-86.\",\"url\":null}]",
     "placeholder": false,
     "createdAt": "2026-11-27T16:47:16.543Z",
-    "updatedAt": "2026-11-27T16:47:16.543Z"
+    "updatedAt": "2026-11-27T17:02:30.702Z"
   },
   {
     "id": 5451,
@@ -3379,15 +3379,15 @@
     "discoveryHistory": "First discovered in 1834 by Charles Darwin at Port St Julian in Patagonia during the voyage of the HMS Beagle. Described in 1838 by British anatomist Sir Richard Owen.",
     "interestingFacts": "[\"Famous for its nostrils being located directly between its eyes atop the skull, suggesting it possessed a muscular trunk or tapir-like prehensile proboscis.\",\"Darwin initially mistook its vertebrae for those of a giant extinct llama, calling it one of the most puzzling animals ever found.\",\"Belongs to the South American endemic ungulate order Litopterna, evolving in complete isolation from northern ungulates for tens of millions of years.\",\"Ancient DNA and bone collagen protein sequencing in 2017 conclusively resolved that litopterns are sister to modern perissodactyls (horses, tapirs, and rhinos).\"]",
     "sizeNotes": "Reached 3.0 meters in total body length, standing 1.8 meters at the withers with an adult mass of roughly 1,000 kilograms (1 metric ton). Possessed an elongated neck, three-toed feet, and nasal apertures positioned high between its eyes.",
-    "sizeEstimate": "{\"length\":3,\"height\":1.8,\"weight\":1000}",
+    "sizeEstimate": "{\"length\":{\"value\":3,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.8,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":1000,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
     "comparisonSilhouette": "{\"url\":\"https://bbsmxcoywionsvmfznah.supabase.co/storage/v1/object/public/species-silhouettes/e6d3526b-9ce9-4144-96e0-b2587b4c6a74.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/e6d3526b-9ce9-4144-96e0-b2587b4c6a74\",\"credit\":\"Steven Traver\",\"taxon\":\"Litopterna (Representative: Macraucheniidae)\"}",
     "extinctionEvent": "Quaternary extinction event (~12,000 years ago) following climate change and human arrival.",
     "closestLivingRelatives": "Odd-toed ungulates (Perissodactyla: horses, tapirs, rhinos), confirmed via ancient collagen and mitochondrial proteomic sequencing.",
-    "sources": "[\"Owen, R. (1838). Fossil Mammalia. The Zoology of the Voyage of H.M.S. Beagle.\",\"Westbury, M., et al. (2017). A mitogenomic timetree for South American ungulates. Nature Communications, 8, 15956.\"]",
+    "sources": "[{\"citation\":\"Owen, R. (1838). Fossil Mammalia. The Zoology of the Voyage of H.M.S. Beagle.\",\"url\":null},{\"citation\":\"Westbury, M., et al. (2017). A mitogenomic timetree for South American ungulates. Nature Communications, 8, 15956.\",\"url\":null}]",
     "placeholder": false,
     "createdAt": "2026-11-27T16:47:16.602Z",
-    "updatedAt": "2026-11-27T16:47:16.602Z"
+    "updatedAt": "2026-11-27T17:02:30.838Z"
   },
   {
     "id": 5452,
@@ -3409,15 +3409,15 @@
     "discoveryHistory": "Discovered by Charles Darwin in 1833 in Uruguay for eighteen pence from a local farmer. Richard Owen named and described the skull in 1837, declaring it one of the strangest animals ever discovered.",
     "interestingFacts": "[\"Named 'bow tooth' after its remarkably curved, ever-growing rootless incisors which resembled an archer's bow in cross-section.\",\"Combined anatomical traits of a rhinoceros, a hippopotamus, and a rodent, confounding 19th-century taxonomists for over a century.\",\"Despite its heavy hippo-like appearance, ancient collagen testing in 2015 demonstrated that Toxodon was related to horses and rhinos rather than afrotherians or artiodactyls.\",\"Survived alongside the earliest human inhabitants of South America, with butcher marks found on fossil bones in Argentina.\"]",
     "sizeNotes": "Stocky, rhino-sized barrel-shaped herbivore measuring 2.7 meters long and 1.5 meters tall, with body mass estimates between 1,200 and 1,800 kilograms. Exhibited a short neck, heavy barrel chest, and curved chisel-like incisors.",
-    "sizeEstimate": "{\"length\":2.7,\"height\":1.5,\"weight\":1500}",
+    "sizeEstimate": "{\"length\":{\"value\":2.7,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":1500,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
     "comparisonSilhouette": "{\"url\":\"https://bbsmxcoywionsvmfznah.supabase.co/storage/v1/object/public/species-silhouettes/e6d3526b-9ce9-4144-96e0-b2587b4c6a74.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/e6d3526b-9ce9-4144-96e0-b2587b4c6a74\",\"credit\":\"Steven Traver\",\"taxon\":\"Notoungulata (Representative: Toxodontidae)\"}",
     "extinctionEvent": "Quaternary extinction event (~11,000 years ago).",
     "closestLivingRelatives": "Odd-toed ungulates (Perissodactyla), proven through molecular collagen proteomic analysis of South American notoungulates.",
-    "sources": "[\"Owen, R. (1837). A description of the cranium of the Toxodon platensis. Proc. Geol. Soc. London, 2, 541-542.\",\"Welker, F., et al. (2015). Ancient proteins resolve the evolutionary history of Darwin’s South American ungulates. Nature, 522(7554), 81-84.\"]",
+    "sources": "[{\"citation\":\"Owen, R. (1837). A description of the cranium of the Toxodon platensis. Proc. Geol. Soc. London, 2, 541-542.\",\"url\":null},{\"citation\":\"Welker, F., et al. (2015). Ancient proteins resolve the evolutionary history of Darwin’s South American ungulates. Nature, 522(7554), 81-84.\",\"url\":null}]",
     "placeholder": false,
     "createdAt": "2026-11-27T16:47:16.658Z",
-    "updatedAt": "2026-11-27T16:47:16.658Z"
+    "updatedAt": "2026-11-27T17:02:30.971Z"
   },
   {
     "id": 5453,
@@ -3439,15 +3439,15 @@
     "discoveryHistory": "First discovered in 1837 in a peat bog near Nashport, Ohio, and described by John Wells Foster in 1838. Known popularily as the North American giant beaver.",
     "interestingFacts": "[\"The largest rodent known to have inhabited North America during the Ice Age, reaching the size of a modern American black bear.\",\"Its enormous 15 cm incisors lacked the chisel-like cutting edge of modern beavers, having blunt rounded tips with longitudinal ridges.\",\"Isotopic dietary analysis revealed that giant beavers did not cut down trees or build dams; instead, they fed almost exclusively on underwater swamp vegetation.\",\"Their extinction was driven by the post-glacial retreat of vast wetland swamps and peat bogs across North America.\"]",
     "sizeNotes": "Black bear-sized giant rodent growing 2.0 to 2.2 meters in length with an adult body mass between 90 and 125 kilograms. Featured 15 cm long ridged incisors and a narrower, less flattened tail than modern beavers.",
-    "sizeEstimate": "{\"length\":2.2,\"height\":1,\"weight\":125}",
+    "sizeEstimate": "{\"length\":{\"value\":2.2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":125,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
     "comparisonSilhouette": "{\"url\":\"https://bbsmxcoywionsvmfznah.supabase.co/storage/v1/object/public/species-silhouettes/6ab0dfd7-2baf-4d08-b437-738c779ee28d.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/6ab0dfd7-2baf-4d08-b437-738c779ee28d\",\"credit\":\"JFstudios\",\"taxon\":\"Rodentia (Castoridae / giant beaver)\"}",
     "extinctionEvent": "Quaternary extinction event (~11,000 years ago) coincident with the draining of post-glacial wetlands and Clovis human arrival.",
     "closestLivingRelatives": "Modern beavers (Castor canadensis and Castor fiber) within the family Castoridae.",
-    "sources": "[\"Foster, J. W. (1838). Report on the geology of Ohio. Geol. Surv. Ohio, 2, 73-107.\",\"Plint, T., et al. (2019). Giant beaver palaeoecology inferred from stable isotopes. Scientific Reports, 9, 7179.\"]",
+    "sources": "[{\"citation\":\"Foster, J. W. (1838). Report on the geology of Ohio. Geol. Surv. Ohio, 2, 73-107.\",\"url\":null},{\"citation\":\"Plint, T., et al. (2019). Giant beaver palaeoecology inferred from stable isotopes. Scientific Reports, 9, 7179.\",\"url\":null}]",
     "placeholder": false,
     "createdAt": "2026-11-27T16:47:16.709Z",
-    "updatedAt": "2026-11-27T16:47:16.709Z"
+    "updatedAt": "2026-11-27T17:02:31.105Z"
   },
   {
     "id": 5454,
@@ -3469,15 +3469,15 @@
     "discoveryHistory": "Recognised and described across 19th-century European fossil sites, notably from the Upper Valdarno in Italy and Kent's Cavern in England.",
     "interestingFacts": "[\"Known as the 'scimitar-toothed cat', having shorter, broader, and coarsely serrated upper canines compared to the longer dirk-toothed Smilodon.\",\"Had a sloping back with long forelimbs and short hind limbs, adapted for long-distance pursuit endurance running rather than ambush pouncing.\",\"Fossil evidence from Friesenhahn Cave in Texas demonstrates that family packs dragged hundreds of juvenile Columbian mammoths into dens.\",\"Ancient DNA recovered from a North Sea specimen confirmed they diverged from all living cats over 22 million years ago.\"]",
     "sizeNotes": "Measured roughly 2.1 meters long and stood 1.1 meters tall at the shoulder, with an adult weight around 190 to 250 kilograms. Had a hyena-like sloping back, enlarged forelimbs, and serrated flattened scimitar-canines.",
-    "sizeEstimate": "{\"length\":2.1,\"height\":1.1,\"weight\":200}",
+    "sizeEstimate": "{\"length\":{\"value\":2.1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":200,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
     "comparisonSilhouette": "{\"url\":\"https://bbsmxcoywionsvmfznah.supabase.co/storage/v1/object/public/species-silhouettes/6ab0dfd7-2baf-4d08-b437-738c779ee28d.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/6ab0dfd7-2baf-4d08-b437-738c779ee28d\",\"credit\":\"JFstudios\",\"taxon\":\"Felidae (Machairodontinae / Homotherium)\"}",
     "extinctionEvent": "Late Pleistocene megafaunal extinction (~28,000 years ago in Eurasia).",
     "closestLivingRelatives": "Modern felids (Pantherinae and Felinae). Belongs to the extinct machairodontine subfamily of scimitar-toothed cats.",
-    "sources": "[\"Antón, M., et al. (2005). Co-existence and niche segregation of three sabretoothed cat species in the late Miocene. J. Zool., 265, 323-335.\",\"Barnett, R., et al. (2020). Genomic adaptations and evolutionary history of the extinct scimitar-toothed cat, Homotherium latidens. Current Biology, 30(24), 5018-5025.\"]",
+    "sources": "[{\"citation\":\"Antón, M., et al. (2005). Co-existence and niche segregation of three sabretoothed cat species in the late Miocene. J. Zool., 265, 323-335.\",\"url\":null},{\"citation\":\"Barnett, R., et al. (2020). Genomic adaptations and evolutionary history of the extinct scimitar-toothed cat, Homotherium latidens. Current Biology, 30(24), 5018-5025.\",\"url\":null}]",
     "placeholder": false,
     "createdAt": "2026-11-27T16:47:16.764Z",
-    "updatedAt": "2026-11-27T16:47:16.764Z"
+    "updatedAt": "2026-11-27T17:02:31.247Z"
   },
   {
     "id": 5455,
@@ -3499,15 +3499,15 @@
     "discoveryHistory": "Discovered in the White River Formation of the Nebraska/South Dakota Badlands in 1850 by American anatomist Joseph Leidy, who named it in honor of physician Samuel George Morton.",
     "interestingFacts": "[\"Colloquially termed a 'hell pig' or 'terminator pig', though phylogenetic research proves it is more closely related to hippos and whales than true swine.\",\"Could open its massive jaws to a near 90-degree gape, delivering crushing bite forces capable of pulverizing thick mammal leg bones.\",\"Fossilized tracks and kill caches in the Badlands show they stockpiled carcasses of small camel and oreodont kills.\",\"Heavily scarred skulls show that rival adults engaged in vicious jaw-wrestling combat over territory and food.\"]",
     "sizeNotes": "Stood 1.2 meters high at the shoulders, measuring 2.0 meters in total body length with a body weight of roughly 270 kilograms. Featured flared jugal cheekbones, heavy mandibular tubercles, and an exceptionally wide jaw gape.",
-    "sizeEstimate": "{\"length\":2,\"height\":1.2,\"weight\":270}",
+    "sizeEstimate": "{\"length\":{\"value\":2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":270,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
     "comparisonSilhouette": "{\"url\":\"https://bbsmxcoywionsvmfznah.supabase.co/storage/v1/object/public/species-silhouettes/e6d3526b-9ce9-4144-96e0-b2587b4c6a74.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/e6d3526b-9ce9-4144-96e0-b2587b4c6a74\",\"credit\":\"Steven Traver\",\"taxon\":\"Artiodactyla (Representative: Entelodontidae)\"}",
     "extinctionEvent": "Mid-Oligocene cooling and faunal turnover.",
     "closestLivingRelatives": "Hippopotamuses and whales (Whippomorpha / Cetancodonta). Entelodonts belong to Cetancodontamorpha, sister to hippos and cetaceans.",
-    "sources": "[\"Leidy, J. (1850). Descriptions of new genera and species. Proc. Acad. Nat. Sci. Phila., 5, 90-93.\",\"Joeckel, R. M. (1990). A functional interpretation of the masticatory system and associated skeletal features of the Entelodontidae. J. Vertebr. Paleontol., 10(2), 213-226.\"]",
+    "sources": "[{\"citation\":\"Leidy, J. (1850). Descriptions of new genera and species. Proc. Acad. Nat. Sci. Phila., 5, 90-93.\",\"url\":null},{\"citation\":\"Joeckel, R. M. (1990). A functional interpretation of the masticatory system and associated skeletal features of the Entelodontidae. J. Vertebr. Paleontol., 10(2), 213-226.\",\"url\":null}]",
     "placeholder": false,
     "createdAt": "2026-11-27T16:47:16.814Z",
-    "updatedAt": "2026-11-27T16:47:16.814Z"
+    "updatedAt": "2026-11-27T17:02:31.388Z"
   },
   {
     "id": 5459,
@@ -3529,15 +3529,15 @@
     "discoveryHistory": "Discovered in 1979 in the Huayquerian rocks of central Argentina and described in 1980 by American ornithologist Kenneth Campbell and Argentine paleontologist Eduardo Tonni.",
     "interestingFacts": "[\"Possessed an astonishing wingspan of up to 6.5 meters, more than double that of the wandering albatross.\",\"Used the soaring techniques of modern condors and thermal updrafts from the rising Andes Mountains to stay airborne for hours without flapping.\",\"Unlike modern scavenging vultures, its hooked bill and strong jaws suggest it actively swallowed medium-sized prey whole like an enormous giant heron.\",\"Required sloping hillsides and a light headwind to generate sufficient aerodynamic lift for take-off.\"]",
     "sizeNotes": "One of the largest flying birds in Earth's history, possessing an immense wingspan of 6.0 to 6.5 meters (20 feet) and a body mass of 70 to 72 kilograms.",
-    "sizeEstimate": "{\"length\":3.5,\"height\":1.7,\"weight\":72}",
+    "sizeEstimate": "{\"length\":{\"value\":3.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.7,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":72,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
     "comparisonSilhouette": "{\"url\":\"https://bbsmxcoywionsvmfznah.supabase.co/storage/v1/object/public/species-silhouettes/ca85a325-a3e4-4d65-ba6f-77be07f3fd4b.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/ca85a325-a3e4-4d65-ba6f-77be07f3fd4b\",\"credit\":\"Ferran Sayol\",\"taxon\":\"Aves (Teratornithidae / giant soaring bird)\"}",
     "extinctionEvent": "Pliocene climate cooling and change in Andean thermal updraft patterns.",
     "closestLivingRelatives": "New World vultures (Cathartidae) and storks (Ciconiidae) within the clade Inopinaves.",
-    "sources": "[\"Campbell, K. E., & Tonni, E. P. (1980). A new genus of teratorn from Argentina. Contrib. Sci. Nat. Hist. Mus. Los Angel. Cty., 330, 59-68.\",\"Chatterjee, S., Templin, R. J., & Campbell, K. E. (2007). The aerodynamics of Argentavis, the world's largest flying bird. PNAS, 104(30), 12398-12403.\"]",
+    "sources": "[{\"citation\":\"Campbell, K. E., & Tonni, E. P. (1980). A new genus of teratorn from Argentina. Contrib. Sci. Nat. Hist. Mus. Los Angel. Cty., 330, 59-68.\",\"url\":null},{\"citation\":\"Chatterjee, S., Templin, R. J., & Campbell, K. E. (2007). The aerodynamics of Argentavis, the world's largest flying bird. PNAS, 104(30), 12398-12403.\",\"url\":null}]",
     "placeholder": false,
     "createdAt": "2026-11-27T16:47:17.016Z",
-    "updatedAt": "2026-11-27T16:47:17.016Z"
+    "updatedAt": "2026-11-27T17:02:31.967Z"
   },
   {
     "id": 5461,
@@ -3559,14 +3559,14 @@
     "discoveryHistory": "First named by American paleontologist John Strong Newberry in 1889 based on isolated fossil spines found near Alton, Illinois. Complete articulated skeletons were later discovered in the Bear Gulch Limestone of Montana.",
     "interestingFacts": "[\"Famous for the bizarre 'ironing board' or 'anvil' shaped dorsal spine found exclusively on mature male specimens.\",\"The flat top of the dorsal spine and forehead were covered in enlarged, coarse tooth-like dermal denticles.\",\"The spine may have been used for courtship displays, clasper mating mechanics, or mimicking the open jaws of a much larger marine predator to deter enemies.\",\"Belongs to the Symmoriida, an ancient offshoot of cartilaginous fish closely related to the ancestors of modern chimaeras.\"]",
     "sizeNotes": "Measured roughly 0.7 to 1.0 meter in length with a body mass of 10 to 20 kilograms. Distinguished by the famous 'ironing-board' shaped dorsal fin spine covered in large dermal denticles.",
-    "sizeEstimate": "{\"length\":1,\"height\":0.35,\"weight\":15}",
+    "sizeEstimate": "{\"length\":{\"value\":1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.35,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":15,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
     "comparisonSilhouette": "{\"url\":\"https://bbsmxcoywionsvmfznah.supabase.co/storage/v1/object/public/species-silhouettes/9521072f-2a2f-445c-b5de-a10414663764.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/9521072f-2a2f-445c-b5de-a10414663764\",\"credit\":\"Scott Hartman\",\"taxon\":\"Chondrichthyes (Representative: Symmoriida / early shark)\"}",
     "extinctionEvent": "Carboniferous-Permian marine faunal transition.",
     "closestLivingRelatives": "Modern sharks, rays, and chimaeras within the class Chondrichthyes (specifically holocephalian sister lineage).",
-    "sources": "[\"Newberry, J. S. (1889). The Paleozoic fishes of North America. Monogr. U.S. Geol. Surv., 16, 1-340.\",\"Lund, R. (1974). Stethacanthus altonensis (Elasmobranchii) from the Bear Gulch Limestone of Montana. Annals of Carnegie Museum, 45, 161-178.\"]",
+    "sources": "[{\"citation\":\"Newberry, J. S. (1889). The Paleozoic fishes of North America. Monogr. U.S. Geol. Surv., 16, 1-340.\",\"url\":null},{\"citation\":\"Lund, R. (1974). Stethacanthus altonensis (Elasmobranchii) from the Bear Gulch Limestone of Montana. Annals of Carnegie Museum, 45, 161-178.\",\"url\":null}]",
     "placeholder": false,
     "createdAt": "2026-11-27T16:47:17.115Z",
-    "updatedAt": "2026-11-27T16:47:17.115Z"
+    "updatedAt": "2026-11-27T17:02:32.255Z"
   }
 ]

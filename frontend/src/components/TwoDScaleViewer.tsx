@@ -50,8 +50,10 @@ export default function TwoDScaleViewer({
   const [faceCreature, setFaceCreature] = useState(false);
   const shouldReduceMotion = useReducedMotion();
 
-  const safeLength = lengthM && lengthM > 0 ? lengthM : 6;
-  const safeHeight = heightM && heightM > 0 ? heightM : Math.max(1, safeLength * 0.35);
+  const rawLength = lengthM && lengthM > 0 ? lengthM : 6;
+  const rawHeight = heightM && heightM > 0 ? heightM : Math.max(1, rawLength * 0.35);
+  const safeLength = Number(rawLength.toFixed(2));
+  const safeHeight = Number(rawHeight.toFixed(2));
 
   // References configuration with real metric dimensions
   const references: Record<ReferenceType, ReferenceConfig> = {

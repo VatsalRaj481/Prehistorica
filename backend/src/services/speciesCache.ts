@@ -44,16 +44,16 @@ export function formatSpeciesRecord(s: any) {
     family: s.family || taxObj.family || null,
     reconstructionImageUrl: s.reconstructionImageUrl || (mediaArr.find((m: any) => m.type === 'art' || m.type === 'life_reconstruction')?.url || null),
     fossilImageUrl: s.fossilImageUrl || (mediaArr.find((m: any) => m.type === 'fossil_specimen' || m.type === 'photo')?.url || (mediaArr.length > 1 ? mediaArr[1].url : null)),
-    lengthM: s.lengthM !== undefined && s.lengthM !== null ? s.lengthM : (sizeObj.length?.value ?? null),
-    heightM: s.heightM !== undefined && s.heightM !== null ? s.heightM : (sizeObj.height?.value ?? null),
-    weightKg: s.weightKg !== undefined && s.weightKg !== null ? s.weightKg : (sizeObj.weight?.value ?? null),
+    lengthM: s.lengthM !== undefined && s.lengthM !== null ? s.lengthM : (sizeObj.length?.value ?? (typeof sizeObj.length === 'number' ? sizeObj.length : null)),
+    heightM: s.heightM !== undefined && s.heightM !== null ? s.heightM : (sizeObj.height?.value ?? (typeof sizeObj.height === 'number' ? sizeObj.height : null)),
+    weightKg: s.weightKg !== undefined && s.weightKg !== null ? s.weightKg : (sizeObj.weight?.value ?? (typeof sizeObj.weight === 'number' ? sizeObj.weight : null)),
     interestingFacts: parseJson(s.interestingFacts, []),
     media: mediaArr,
     taxonomy: taxObj,
     sizeEstimate: sizeObj,
     geographicRange: geoObj,
     closestLivingRelatives: parseJson(s.closestLivingRelatives, []),
-    sources: parseJson(s.sources, []),
+    sources: parseJson(s.sources, []).map((src: any) => typeof src === 'string' ? { citation: src, url: null } : src),
     comparisonSilhouette: parseJson(s.comparisonSilhouette, null)
   };
 }

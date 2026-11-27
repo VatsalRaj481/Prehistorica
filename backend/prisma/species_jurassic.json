@@ -5959,15 +5959,15 @@
     "discoveryHistory": "Discovered in 1993 during an expedition led by American paleontologist Paul Sereno in the Sahara Desert of Niger. Originally considered Early Cretaceous in age, subsequent stratigraphical analyses re-dated the Tiourarén Formation to the Middle Jurassic.",
     "interestingFacts": "[\"Preserves one of the most complete skeletal records of any Jurassic theropod discovered in Africa.\",\"Initially described as an Early Cretaceous predator, geological re-examination revealed it lived 30 million years earlier in the Middle Jurassic.\",\"Shared its semi-arid floodplain environment with the long-necked sauropod Jobaria, which was likely its primary prey target.\",\"Features robust three-fingered forelimbs armed with curved predatory claws.\"]",
     "sizeNotes": "Attained total lengths between 7.5 and 8.0 meters with an estimated adult body mass of 1,000 kilograms (1 metric ton), characterized by a light, gracile megalosauroid build.",
-    "sizeEstimate": "{\"length\":8,\"height\":2.1,\"weight\":1000}",
+    "sizeEstimate": "{\"length\":{\"value\":8,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":2.1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":1000,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
     "comparisonSilhouette": "{\"url\":\"https://bbsmxcoywionsvmfznah.supabase.co/storage/v1/object/public/species-silhouettes/ccb9b896-20b5-4e0b-8979-001742a884c5.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/ccb9b896-20b5-4e0b-8979-001742a884c5\",\"credit\":\"Scott Hartman\",\"taxon\":\"Theropoda (Representative: Megalosauridae)\"}",
     "extinctionEvent": "Late Jurassic faunal transition / local extinction in northern Gondwana.",
     "closestLivingRelatives": "Modern birds (Aves). Belongs to Megalosauridae within the broader tetanuran theropod radiation.",
-    "sources": "[\"Sereno, P. C., et al. (1994). Early Cretaceous dinosaurs from the Sahara. Science, 266(5183), 267-271.\",\"Rauhut, O. W. (2003). The interrelationships and evolution of basal theropod dinosaurs. Special Papers in Palaeontology, 69, 1-213.\"]",
+    "sources": "[{\"citation\":\"Sereno, P. C., et al. (1994). Early Cretaceous dinosaurs from the Sahara. Science, 266(5183), 267-271.\",\"url\":null},{\"citation\":\"Rauhut, O. W. (2003). The interrelationships and evolution of basal theropod dinosaurs. Special Papers in Palaeontology, 69, 1-213.\",\"url\":null}]",
     "placeholder": false,
     "createdAt": "2026-11-27T16:47:16.128Z",
-    "updatedAt": "2026-11-27T16:47:16.128Z"
+    "updatedAt": "2026-11-27T17:02:29.559Z"
   },
   {
     "id": 5460,
@@ -5989,14 +5989,14 @@
     "discoveryHistory": "Discovered in the renowned Jurassic Tiaojishan Formation of Hebei, China, and described in 2021 by Rodrigo Pêgas and Chinese colleagues; named in honor of Danish paleontologist Niels Bonde.",
     "interestingFacts": "[\"Went viral worldwide following its description in 2021 due to its striking resemblance to the 'Porg' creatures from Star Wars.\",\"Covered in dense, insulating pycnofibers (primitive down-like feather proto-structures) that kept it warm during nocturnal flights.\",\"Possessed enormous, binocular forward-facing eyes adapted for low-light dusk and nocturnal aerial navigation.\",\"Had exceptionally short, wide jaws armed with tiny peg-like teeth designed to snap shut on insects mid-flight like a modern nightjar or frogmouth.\"]",
     "sizeNotes": "Diminutive, fluffy pterosaur with an estimated wingspan of roughly 33 centimeters and a body weight under 50 grams. Had enormous forward-facing round eyes and a wide, frog-like skull.",
-    "sizeEstimate": "{\"length\":0.15,\"height\":0.08,\"weight\":0.05}",
+    "sizeEstimate": "{\"length\":{\"value\":0.15,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.08,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":0.05,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
     "comparisonSilhouette": "{\"url\":\"https://bbsmxcoywionsvmfznah.supabase.co/storage/v1/object/public/species-silhouettes/5660912b-e734-45ba-be0d-4b196026bd87.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/5660912b-e734-45ba-be0d-4b196026bd87\",\"credit\":\"T. Michael Keesey\",\"taxon\":\"Pterosauria (Representative: Anurognathidae / small pterosaur)\"}",
     "extinctionEvent": "Late Jurassic faunal transition in Eastern Asia.",
     "closestLivingRelatives": "None among extant animals; pterosaurs form the sister clade to Avemetatarsalia (dinosaurs and birds).",
-    "sources": "[\"Pêgas, R. V., et al. (2021). A new anurognathid pterosaur from the Upper Jurassic Tiaojishan Formation of China. PeerJ, 9, e11161.\"]",
+    "sources": "[{\"citation\":\"Pêgas, R. V., et al. (2021). A new anurognathid pterosaur from the Upper Jurassic Tiaojishan Formation of China. PeerJ, 9, e11161.\",\"url\":null}]",
     "placeholder": false,
     "createdAt": "2026-11-27T16:47:17.067Z",
-    "updatedAt": "2026-11-27T16:47:17.067Z"
+    "updatedAt": "2026-11-27T17:02:32.106Z"
   }
 ]
