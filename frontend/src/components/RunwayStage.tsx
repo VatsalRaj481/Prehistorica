@@ -44,26 +44,26 @@ export default function RunwayStage({
   // Known silhouette aspect ratios (width / height) for instant zero-jump rendering
   const KNOWN_ASPECT_RATIOS: Record<string, number> = {
     // Azhdarchid pterosaurs
-    'c464d4f2-caf6-4f60-b139-0c649dd3cecb.svg': 1.200, // Quetzalcoatlus northropi
-    '6dd3a0b6-8c58-4205-9f10-45b6686c4cd0.svg': 0.7886, // Hatzegopteryx / Azhdarcho
-    'bb407d49-45f6-47f5-95c7-359115bfca64.svg': 0.7310, // Thanatosdrakon amaru
+    'c464d4f2-caf6-4f60-b139-0c649dd3cecb.svg': 1.2028, // Quetzalcoatlus northropi
+    '6dd3a0b6-8c58-4205-9f10-45b6686c4cd0.svg': 0.7884, // Hatzegopteryx / Azhdarcho
+    'bb407d49-45f6-47f5-95c7-359115bfca64.svg': 0.7311, // Thanatosdrakon amaru
     // Sauropods
-    '7a99b167-b719-4233-946c-addf3ef1c06c.png': 2.6775, // Argentinosaurus / Patagotitan
-    '769e86a0-ef2a-47ef-b6f9-5df58cf9fa9c.png': 2.6500, // Dreadnoughtus
-    '952dfeab-8c3b-49a5-a43b-96d46b18885f.png': 2.4500, // Isisaurus
+    '7a99b167-b719-4233-946c-addf3ef1c06c.png': 2.6775, // Argentinosaurus / Patagotitan / Aegyptosaurus
+    '769e86a0-ef2a-47ef-b6f9-5df58cf9fa9c.png': 1.9772, // Dreadnoughtus
+    '952dfeab-8c3b-49a5-a43b-96d46b18885f.png': 2.0402, // Isisaurus
     // Megatheropods
-    'ccb9b896-20b5-4e0b-8979-001742a884c5.svg': 2.8200, // Tyrannosaurus rex
-    'b8db44e0-1c99-4256-8c35-61e914af848b.svg': 3.2895, // Spinosaurus (calibrated to 3.8m sail height at 12.5m)
-    'cf75413c-6985-400e-9389-81d7007e5d91-calibrated.svg': 2.7500, // Giganotosaurus
-    '84bfa110-4a5b-437e-b759-711c76f5eed8.png': 2.8000, // Carcharodontosaurus
+    'ccb9b896-20b5-4e0b-8979-001742a884c5.svg': 2.0153, // Tyrannosaurus rex
+    'b8db44e0-1c99-4256-8c35-61e914af848b.svg': 2.5695, // Spinosaurus aegyptiacus
+    'cf75413c-6985-400e-9389-81d7007e5d91-calibrated.svg': 3.2960, // Giganotosaurus
+    '84bfa110-4a5b-437e-b759-711c76f5eed8.png': 2.9304, // Carcharodontosaurus
     // Armored & Ceratopsians
-    '8a8a2525-e97d-4505-8085-7958f8d36137.svg': 2.6200, // Ankylosaurus
-    '429d71d8-2940-449b-838b-a5b7f1733eba-calibrated.svg': 2.1800, // Stegosaurus
-    '075de9e2-1b71-49d3-8d22-9eb2a78248e4.svg': 2.6000, // Triceratops
-    '5b062105-b6a2-4405-bd75-3d0399102b9a.svg': 2.5000, // Euoplocephalus
+    '8a8a2525-e97d-4505-8085-7958f8d36137.svg': 3.4427, // Ankylosaurus
+    '429d71d8-2940-449b-838b-a5b7f1733eba-calibrated.svg': 2.2497, // Stegosaurus
+    '075de9e2-1b71-49d3-8d22-9eb2a78248e4.svg': 2.1160, // Triceratops
+    '5b062105-b6a2-4405-bd75-3d0399102b9a.svg': 3.0914, // Euoplocephalus
     // Reference models
     'reference-human.svg': 0.5280,
-    'reference-african-bush-elephant.svg': 1.4270
+    'reference-african-bush-elephant.svg': 1.4259
   };
 
   const [aspectRatios, setAspectRatios] = useState<Record<string, number>>({});
@@ -733,7 +733,7 @@ export default function RunwayStage({
                     y={yTop}
                     width={pxWidth}
                     height={pxHeight}
-                    preserveAspectRatio="xMinYMax meet"
+                    preserveAspectRatio="none"
                     filter={isHighlighted ? 'url(#runwayAmberHighlight)' : 'url(#runwayChalkTint)'}
                     className="transition-all duration-300"
                     style={{

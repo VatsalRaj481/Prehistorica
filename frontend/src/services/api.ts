@@ -289,16 +289,6 @@ export async function fetchSpecies(filters?: {
     setLiveSpecimensTotal(data.pagination.total);
   }
 
-  // Populate individual species detail cache from the page items
-  const items = Array.isArray(data) ? data : data?.data;
-  if (Array.isArray(items)) {
-    for (const item of items) {
-      if (item && item.id && !speciesDetailCache.has(item.id)) {
-        speciesDetailCache.set(item.id, item);
-      }
-    }
-  }
-
   speciesQueryCache.set(cacheKey, data);
   return data;
 }
@@ -312,8 +302,8 @@ let creatureOfTheDayCache: { dateStr: string; data: Species } | null = null;
 export async function fetchSpeciesById(id: number): Promise<Species> {
   if (speciesDetailCache.has(id)) {
     const cached = speciesDetailCache.get(id)!;
-    // If it's a full record with interestingFacts / relatedSpecies, return immediately
-    if (cached.interestingFacts && cached.taxonomy) {
+    // Only return cached record if it's a full detail record that includes relatedSpecies
+    if (Array.isArray(cached.relatedSpecies) && cached.interestingFacts && cached.taxonomy) {
       return cached;
     }
   }
