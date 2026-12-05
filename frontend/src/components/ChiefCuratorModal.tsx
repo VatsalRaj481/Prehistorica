@@ -136,6 +136,48 @@ const RAJY_STATE_IMAGES: Record<RajyPrimaryState, string> = {
   knowledgeNotFound: '/rajy-confused.png'
 };
 
+/**
+ * Keeps all 5 official Rajy state sprites mounted and cross-fades via CSS opacity,
+ * falling back to `idle` until the target state sprite has finished loading.
+ */
+function RajyStateAvatar({
+  state,
+  className = '',
+  align = 'center',
+}: {
+  state: RajyPrimaryState;
+  className?: string;
+  align?: 'center' | 'bottom';
+}) {
+  const [loaded, setLoaded] = useState<Partial<Record<RajyPrimaryState, boolean>>>({});
+  const visibleState: RajyPrimaryState = loaded[state] ? state : 'idle';
+  const positionClass =
+    align === 'bottom'
+      ? 'absolute bottom-0 left-1/2 -translate-x-1/2'
+      : 'absolute inset-0 m-auto';
+
+  return (
+    <div className="relative w-full h-full">
+      {(Object.entries(RAJY_STATE_IMAGES) as [RajyPrimaryState, string][]).map(([key, src]) => {
+        const isVisible = key === visibleState;
+        return (
+          <img
+            key={key}
+            src={src}
+            alt={isVisible ? `Rajy - Prehistorica AI Docent (${state})` : ''}
+            aria-hidden={!isVisible}
+            onLoad={() => setLoaded((prev) => (prev[key] ? prev : { ...prev, [key]: true }))}
+            className={`${positionClass} max-w-full max-h-full w-auto h-auto object-contain select-none transition-opacity duration-200 ${
+              isVisible ? 'opacity-100' : 'opacity-0 pointer-events-none'
+            } ${className}`}
+            draggable={false}
+          />
+        );
+      })}
+    </div>
+  );
+}
+
 // Character-level animation variants for Rajy mascot (subtle breathing and posture support)
 const rajyCharacterVariants: Variants = {
   idle: {
@@ -1537,23 +1579,15 @@ export default function ChiefCuratorModal({ isOpen, onClose, initialQuery }: Chi
                       className="relative w-full max-w-[240px] h-[250px] md:h-[270px] flex items-end justify-center"
                     >
                       {/* Smooth cross-fade between the 5 official state images */}
-                      <AnimatePresence mode="wait">
-                        <motion.img
-                          key={primaryState}
-                          src={RAJY_STATE_IMAGES[primaryState]}
-                          alt={`Rajy - Prehistorica AI Docent (${primaryState})`}
-                          initial={{ opacity: 0 }}
-                          animate={{ opacity: 1 }}
-                          exit={{ opacity: 0 }}
-                          transition={{ duration: 0.22, ease: 'easeInOut' }}
-                          className={`max-w-full max-h-full w-auto h-auto object-contain select-none block ${
-                            (isStreaming || isSpeaking) && !shouldReduceMotion
-                              ? 'drop-shadow-[0_0_24px_rgba(245,158,11,0.4)]'
-                              : 'drop-shadow-[0_10px_22px_rgba(0,0,0,0.65)] group-hover:drop-shadow-[0_12px_28px_rgba(245,158,11,0.25)]'
-                          }`}
-                          draggable={false}
-                        />
-                      </AnimatePresence>
+                      <RajyStateAvatar
+                        state={primaryState}
+                        align="bottom"
+                        className={
+                          (isStreaming || isSpeaking) && !shouldReduceMotion
+                            ? 'drop-shadow-[0_0_24px_rgba(245,158,11,0.4)]'
+                            : 'drop-shadow-[0_10px_22px_rgba(0,0,0,0.65)] group-hover:drop-shadow-[0_12px_28px_rgba(245,158,11,0.25)]'
+                        }
+                      />
 
                       {/* Thinking Glasses-Glint state before streaming starts */}
                       {loading && !isStreaming && !shouldReduceMotion && (
@@ -1717,19 +1751,10 @@ export default function ChiefCuratorModal({ isOpen, onClose, initialQuery }: Chi
                           style={{ transformOrigin: 'bottom center' }}
                           className="relative w-full h-full flex items-center justify-center"
                         >
-                          <AnimatePresence mode="wait">
-                            <motion.img
-                              key={primaryState}
-                              src={RAJY_STATE_IMAGES[primaryState]}
-                              alt={`Rajy - Prehistorica AI Docent (${primaryState})`}
-                              initial={{ opacity: 0 }}
-                              animate={{ opacity: 1 }}
-                              exit={{ opacity: 0 }}
-                              transition={{ duration: 0.2 }}
-                              className="max-w-full max-h-full w-auto h-auto object-contain drop-shadow-[0_4px_10px_rgba(0,0,0,0.6)] select-none"
-                              draggable={false}
-                            />
-                          </AnimatePresence>
+                          <RajyStateAvatar
+                            state={primaryState}
+                            className="drop-shadow-[0_4px_10px_rgba(0,0,0,0.6)]"
+                          />
                         </motion.div>
                       </motion.button>
 
@@ -2167,19 +2192,10 @@ export default function ChiefCuratorModal({ isOpen, onClose, initialQuery }: Chi
                             style={{ transformOrigin: 'bottom center' }}
                             className="relative w-full h-full flex items-center justify-center"
                           >
-                            <AnimatePresence mode="wait">
-                              <motion.img
-                                key={primaryState}
-                                src={RAJY_STATE_IMAGES[primaryState]}
-                                alt={`Rajy - Prehistorica AI Docent (${primaryState})`}
-                                initial={{ opacity: 0 }}
-                                animate={{ opacity: 1 }}
-                                exit={{ opacity: 0 }}
-                                transition={{ duration: 0.25 }}
-                                className="max-w-full max-h-full w-auto h-auto object-contain drop-shadow-[0_8px_18px_rgba(0,0,0,0.6)] select-none"
-                                draggable={false}
-                              />
-                            </AnimatePresence>
+                            <RajyStateAvatar
+                              state={primaryState}
+                              className="drop-shadow-[0_8px_18px_rgba(0,0,0,0.6)]"
+                            />
                           </motion.div>
                         </motion.button>
 
