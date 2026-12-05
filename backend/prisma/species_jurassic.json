@@ -6021,13 +6021,13 @@
     "sizeNotes": "Measured about 2.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.45,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":75,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/aebde98f-9f35-412e-b0a8-cffa7ad24e1c/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/aebde98f-9f35-412e-b0a8-cffa7ad24e1c\",\"license\":\"CC0 1.0 Universal Public Domain Dedication\",\"credit\":\"François-Louis PELISSIER\",\"taxon\":\"Hybodontidae\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Sharks, Rays & Chimaeras (Crown Chondrichthyes)\"],\"rationale\":\"Hybodontiformes are extinct elasmobranchs closely related to modern sharks and rays (Neoselachii).\",\"sources\":[{\"title\":\"Maisey, J. G. (1987). Cranial anatomy of the Lower Jurassic shark Hybodus reticulatus. American Museum Novitates, 2878.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Hybodus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Maisey, J. G. (1987). Cranial anatomy of the Lower Jurassic shark Hybodus reticulatus. American Museum Novitates, 2878.\",\"url\":\"https://en.wikipedia.org/wiki/Hybodus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.675Z",
-    "updatedAt": "2026-12-05T10:31:22.675Z"
+    "updatedAt": "2026-12-05T11:29:15.046Z"
   },
   {
     "id": 5513,
@@ -6051,13 +6051,13 @@
     "sizeNotes": "Estimated at ~10 m long, 4.0 m tall at the back, and ~12 tonnes.",
     "sizeEstimate": "{\"length\":{\"value\":10,\"unit\":\"m\",\"confidence\":\"estimated\"},\"height\":{\"value\":4,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":12000,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/bfa1d180-f843-4094-83a2-cea662944e3f/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/bfa1d180-f843-4094-83a2-cea662944e3f\",\"license\":\"CC BY\",\"credit\":\"Cy Marchant\",\"taxon\":\"Saurischia\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Ledumahadi is a lessemsaurid sauropodomorph dinosaur; living birds and crocodilians are its closest extant archosaur relatives.\",\"sources\":[{\"title\":\"McPhee, B. W., et al. (2018). A giant dinosaur from the earliest Jurassic of South Africa and the transition to quadrupedality in early sauropodomorphs. Current Biology, 28(19), 3143-3151.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Ledumahadi\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"McPhee, B. W., et al. (2018). A giant dinosaur from the earliest Jurassic of South Africa and the transition to quadrupedality in early sauropodomorphs. Current Biology, 28(19), 3143-3151.\",\"url\":\"https://en.wikipedia.org/wiki/Ledumahadi\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.027Z",
-    "updatedAt": "2026-12-05T10:31:24.027Z"
+    "updatedAt": "2026-12-05T11:29:16.285Z"
   },
   {
     "id": 5514,
@@ -6081,13 +6081,13 @@
     "sizeNotes": "Measured about 5.0 to 6.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":5.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":2.2,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":1800,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/bbf60edb-4f94-433c-b3e8-5e1dbee65c06/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/bbf60edb-4f94-433c-b3e8-5e1dbee65c06\",\"license\":\"CC BY-SA\",\"credit\":\"Connor Ashbridge\",\"taxon\":\"Stegosauridae\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Lexovisaurus is a stegosaurid ornithischian dinosaur; living birds and crocodilians represent extant Archosauria.\",\"sources\":[{\"title\":\"Maidment, S. C. R., et al. (2008). Systematics and phylogeny of Stegosauria (Dinosauria: Ornithischia). Journal of Systematic Palaeontology, 6(4), 367-407.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Lexovisaurus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Maidment, S. C. R., et al. (2008). Systematics and phylogeny of Stegosauria (Dinosauria: Ornithischia). Journal of Systematic Palaeontology, 6(4), 367-407.\",\"url\":\"https://en.wikipedia.org/wiki/Lexovisaurus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.076Z",
-    "updatedAt": "2026-12-05T10:31:24.076Z"
+    "updatedAt": "2026-12-05T11:29:16.328Z"
   },
   {
     "id": 5532,
@@ -6111,13 +6111,13 @@
     "sizeNotes": "Wingspan estimated at 2.5 to 3.0 m; body length ~1.9 m.",
     "sizeEstimate": "{\"length\":{\"value\":1.9,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.5,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":8,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/e6aca110-95b1-4c48-85b1-72646825c44d/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/e6aca110-95b1-4c48-85b1-72646825c44d\",\"license\":\"CC BY\",\"credit\":\"Armin Reindl\",\"taxon\":\"Dearc sgiathanach\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Pterosaurs are ornithodiran archosaurs closely related to dinosaurs (including birds) and crocodilians.\",\"sources\":[{\"title\":\"Jagielska, N., et al. (2022). A skeleton from the Middle Jurassic of Scotland illuminates an earlier origin of large pterosaurs. Current Biology, 32(6), 1446-1453.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Dearc\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Jagielska, N., et al. (2022). A skeleton from the Middle Jurassic of Scotland illuminates an earlier origin of large pterosaurs. Current Biology, 32(6), 1446-1453.\",\"url\":\"https://en.wikipedia.org/wiki/Dearc\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.930Z",
-    "updatedAt": "2026-12-05T10:31:24.930Z"
+    "updatedAt": "2026-12-05T11:29:17.164Z"
   },
   {
     "id": 5533,
@@ -6141,13 +6141,13 @@
     "sizeNotes": "Tiny insectivorous pterosaur with a ~40 cm wingspan.",
     "sizeEstimate": "{\"length\":{\"value\":0.15,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.08,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":0.05,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/ae215480-9b55-45c0-b99e-2d72f3a8650b/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/ae215480-9b55-45c0-b99e-2d72f3a8650b\",\"license\":\"CC BY\",\"credit\":\"jack liddle\",\"taxon\":\"Anurognathidae\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Dendrorhynchoides is an anurognathid pterosaur within Avemetatarsalia (Archosauria).\",\"sources\":[{\"title\":\"Hone, D. W. E., & Lü, J. (2010). A new specimen of Dendrorhynchoides (Pterosauria: Anurognathidae) with a long tail and the evolution of the anurognathid tail. Acta Geoscientica Sinica, 31(S1).\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Dendrorhynchoides\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Hone, D. W. E., & Lü, J. (2010). A new specimen of Dendrorhynchoides (Pterosauria: Anurognathidae) with a long tail and the evolution of the anurognathid tail. Acta Geoscientica Sinica, 31(S1).\",\"url\":\"https://en.wikipedia.org/wiki/Dendrorhynchoides\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.975Z",
-    "updatedAt": "2026-12-05T10:31:24.975Z"
+    "updatedAt": "2026-12-05T11:29:17.209Z"
   },
   {
     "id": 5540,
@@ -6171,13 +6171,13 @@
     "sizeNotes": "Measured around 5.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.9,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":800,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/421e3fc4-176b-4f15-a63b-14933722788c/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/421e3fc4-176b-4f15-a63b-14933722788c\",\"license\":\"CC BY\",\"credit\":\"Will Toosey\",\"taxon\":\"Attenborosaurus conybeari\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Turtles (Testudines)\",\"Lizards, Snakes & Tuatara (Lepidosauria)\"],\"rationale\":\"Attenborosaurus is an early Jurassic basal pliosaurid plesiosaur within Sauropterygia.\",\"sources\":[{\"title\":\"Bakker, R. T. (1993). Plesiosaur extinction cycles—events that mark the beginning, middle and end of the Cretaceous. Geological Association of Canada Special Paper, 39.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Attenborosaurus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Bakker, R. T. (1993). Plesiosaur extinction cycles—events that mark the beginning, middle and end of the Cretaceous. Geological Association of Canada Special Paper, 39.\",\"url\":\"https://en.wikipedia.org/wiki/Attenborosaurus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.300Z",
-    "updatedAt": "2026-12-05T10:31:25.300Z"
+    "updatedAt": "2026-12-05T11:29:17.547Z"
   },
   {
     "id": 5541,
@@ -6201,12 +6201,12 @@
     "sizeNotes": "Measured about 5.2 to 6.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":5.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":900,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/40db43fb-581f-4743-8c79-bec7ff2ced43/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/40db43fb-581f-4743-8c79-bec7ff2ced43\",\"license\":\"CC BY\",\"credit\":\"Scott Hartman\",\"taxon\":\"Plesiosauria\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Turtles (Testudines)\",\"Lizards, Snakes & Tuatara (Lepidosauria)\"],\"rationale\":\"Muraenosaurus is a cryptoclidid plesiosaur within Sauropterygia.\",\"sources\":[{\"title\":\"Andrews, C. W. (1910). A Descriptive Catalogue of the Marine Reptiles of the Oxford Clay, Part I. British Museum (Natural History).\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Muraenosaurus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Andrews, C. W. (1910). A Descriptive Catalogue of the Marine Reptiles of the Oxford Clay, Part I. British Museum (Natural History).\",\"url\":\"https://en.wikipedia.org/wiki/Muraenosaurus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.349Z",
-    "updatedAt": "2026-12-05T10:31:25.349Z"
+    "updatedAt": "2026-12-05T11:29:17.595Z"
   }
 ]

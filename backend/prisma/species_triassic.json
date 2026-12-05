@@ -3681,13 +3681,13 @@
     "sizeNotes": "Ox-sized dicynodont measuring about 3.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":3,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":1000,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/88528214-ef93-4862-95ae-506e420c65e2/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/88528214-ef93-4862-95ae-506e420c65e2\",\"license\":\"CC BY\",\"credit\":\"Dmitry Bogdanov (vectorized by T. Michael Keesey)\",\"taxon\":\"Therapsida\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Mammals (Monotremes, Marsupials & Placentals)\"],\"rationale\":\"Dicynodonts are anomodont therapsids within Synapsida; living mammals are the sole surviving synapsid lineage.\",\"sources\":[{\"title\":\"Renaut, A. J. (2000). A re-evaluation of the cranial morphology and taxonomy of the Triassic dicynodont genus Kannemeyeria. University of the Witwatersrand.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Kannemeyeria\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Renaut, A. J. (2000). A re-evaluation of the cranial morphology and taxonomy of the Triassic dicynodont genus Kannemeyeria. University of the Witwatersrand.\",\"url\":\"https://en.wikipedia.org/wiki/Kannemeyeria\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.573Z",
-    "updatedAt": "2026-12-05T10:31:22.573Z"
+    "updatedAt": "2026-12-05T11:29:14.888Z"
   },
   {
     "id": 5484,
@@ -3711,13 +3711,13 @@
     "sizeNotes": "Measured around 1.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.15,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":10,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/a1fc80d4-b2a0-4d16-9c7b-9c1f9633bfba/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/a1fc80d4-b2a0-4d16-9c7b-9c1f9633bfba\",\"license\":\"CC BY-SA\",\"credit\":\"Dmitry Bogdanov\",\"taxon\":\"Gerrothorax pulcherrimus\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": "Triassic-Jurassic extinction",
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Amphibians (Lissamphibia: Frogs, Salamanders & Caecilians)\"],\"rationale\":\"Plagiosaurid temnospondyls are stem-amphibians; modern lissamphibians represent their closest extant lineage.\",\"sources\":[{\"title\":\"Jenkins, F. A., Jr., et al. (2008). Gerrothorax pulcherrimus from the Upper Triassic Fleming Fjord Formation of East Greenland. Journal of Vertebrate Paleontology, 28(4), 935-950.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Gerrothorax\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Jenkins, F. A., Jr., et al. (2008). Gerrothorax pulcherrimus from the Upper Triassic Fleming Fjord Formation of East Greenland. Journal of Vertebrate Paleontology, 28(4), 935-950.\",\"url\":\"https://en.wikipedia.org/wiki/Gerrothorax\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.621Z",
-    "updatedAt": "2026-12-05T10:31:22.621Z"
+    "updatedAt": "2026-12-05T11:29:14.941Z"
   },
   {
     "id": 5512,
@@ -3741,13 +3741,13 @@
     "sizeNotes": "Small early dinosaur measuring about 1.5 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":1.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.55,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":10,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/714874fa-9247-42bd-bcc9-9d10f1acad56/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/714874fa-9247-42bd-bcc9-9d10f1acad56\",\"license\":\"CC BY\",\"credit\":\"Ricardo N. Martinez & Oscar A. Alcober\",\"taxon\":\"Saturnaliidae\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Saturnalia is a basal saurischian dinosaur; living birds and crocodilians represent extant Archosauria.\",\"sources\":[{\"title\":\"Langer, M. C., et al. (1999). A sauropodomorph dinosaur from the Upper Triassic (Carnian) of southern Brazil. Comptes Rendus de l'Académie des Sciences, 329, 511-517.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Saturnalia_(dinosaur)\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Langer, M. C., et al. (1999). A sauropodomorph dinosaur from the Upper Triassic (Carnian) of southern Brazil. Comptes Rendus de l'Académie des Sciences, 329, 511-517.\",\"url\":\"https://en.wikipedia.org/wiki/Saturnalia_(dinosaur)\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.979Z",
-    "updatedAt": "2026-12-05T10:31:23.979Z"
+    "updatedAt": "2026-12-05T11:29:16.240Z"
   },
   {
     "id": 5538,
@@ -3771,13 +3771,13 @@
     "sizeNotes": "Small marine reptile measuring 15 to 30 cm in length.",
     "sizeEstimate": "{\"length\":{\"value\":0.28,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.05,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":0.2,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/d2acf3a6-3474-4ab5-ac95-6a2aaeaf56c7/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/d2acf3a6-3474-4ab5-ac95-6a2aaeaf56c7\",\"license\":\"CC0 1.0 Universal Public Domain Dedication\",\"credit\":\"Jonathan Pople\",\"taxon\":\"Keichousaurus hui\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Turtles (Testudines)\",\"Lizards, Snakes & Tuatara (Lepidosauria)\"],\"rationale\":\"Keichousaurus is a pachypleurosaur sauropterygian reptile; turtles and lepidosaurs represent living diapsid relatives.\",\"sources\":[{\"title\":\"Cheng, Y.-N., Wu, X.-C., & Ji, Q. (2004). Triassic marine reptiles gave birth to live young. Nature, 432, 383-386.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Keichousaurus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Cheng, Y.-N., Wu, X.-C., & Ji, Q. (2004). Triassic marine reptiles gave birth to live young. Nature, 432, 383-386.\",\"url\":\"https://en.wikipedia.org/wiki/Keichousaurus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.205Z",
-    "updatedAt": "2026-12-05T10:31:25.205Z"
+    "updatedAt": "2026-12-05T11:29:17.455Z"
   },
   {
     "id": 5539,
@@ -3801,12 +3801,12 @@
     "sizeNotes": "Measured around 2.75 to 3.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":2.8,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":150,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/a57b8ba8-df17-4421-8bd7-f9ecbb3145c7/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/a57b8ba8-df17-4421-8bd7-f9ecbb3145c7\",\"license\":\"CC BY\",\"credit\":\"Cy Marchant\",\"taxon\":\"Atopodentatus unicus\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Turtles (Testudines)\",\"Lizards, Snakes & Tuatara (Lepidosauria)\"],\"rationale\":\"Atopodentatus is a basal sauropterygian marine reptile within Sauria.\",\"sources\":[{\"title\":\"Chun, L., et al. (2016). The earliest herbivorous marine reptile and its remarkable jaw apparatus. Science Advances, 2(5), e1501659.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Atopodentatus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Chun, L., et al. (2016). The earliest herbivorous marine reptile and its remarkable jaw apparatus. Science Advances, 2(5), e1501659.\",\"url\":\"https://en.wikipedia.org/wiki/Atopodentatus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.251Z",
-    "updatedAt": "2026-12-05T10:31:25.251Z"
+    "updatedAt": "2026-12-05T11:29:17.501Z"
   }
 ]

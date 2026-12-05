@@ -14835,7 +14835,7 @@
     "geographicRange": "{\"continent\":\"South America, Australia\",\"region\":\"Pacific Ocean\",\"country\":\"Peru, Australia\",\"fossilFormation\":\"Pisco Formation\"}",
     "taxonomy": "{\"domain\":\"Eukaryota\",\"kingdom\":\"Animalia\",\"phylum\":\"Chordata\",\"class\":\"Mammalia\",\"order\":\"Cetacea\",\"family\":\"Physeteroidea\",\"genus\":\"Livyatan\",\"species\":\"Livyatan melvillei\",\"source\":\"Paleobiology Database (PBDB) + GBIF\"}",
     "taxonomicStatus": "valid",
-    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/e/e3/Livyatan_melvillei_multiview_rev.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original\",\"type\":\"art\",\"credit\":\"Darius Nau (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File%3ALivyatan%20melvillei%20multiview%20rev.jpg\"}]",
+    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/f/f8/LivyatanJF.png\",\"type\":\"art\",\"credit\":\"Jfstudiospaleoart (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:LivyatanJF.png\"}]",
     "discoveryHistory": "• Discovered in 2008 in the coastal desert of Pisco, Peru, by Klaas Post.\n• Formally described in Nature in July 2010 by Olivier Lambert and team.\n• Named in honor of Herman Melville, author of Moby-Dick.",
     "interestingFacts": "[\"Possessed the largest functional biting teeth of any known animal in Earth's history (36 cm long and 12 cm wide).\",\"Unlike modern sperm whales which feed on squid using toothless upper jaws, Livyatan had huge teeth in BOTH upper and lower jaws.\",\"Coexisted and directly competed with Megalodon for marine mammalian prey in Miocene oceans.\",\"Skeletal and biomechanical reconstructions indicate giant raptorial sperm whale measuring 13.5 to 17.5 meters and weighing up to 50 tonnes, providing key insights into its growth dynamics.\"]",
     "sizeNotes": "Giant raptorial sperm whale measuring 13.5 to 17.5 meters and weighing up to 50 tonnes.",
@@ -14847,7 +14847,7 @@
     "sources": "[{\"citation\":\"Lambert, O. et al. (2010). The giant bite of a new raptorial sperm whale from the Miocene of Peru. Nature.\",\"url\":\"https://doi.org/10.1038/nature09067\"}]",
     "placeholder": false,
     "createdAt": "2026-08-26T14:04:12.333Z",
-    "updatedAt": "2026-09-28T14:23:31.448Z"
+    "updatedAt": "2026-12-05T11:29:18.781Z"
   },
   {
     "id": 3191,
@@ -24981,13 +24981,13 @@
     "sizeNotes": "Reached up to about 20 cm in total length, making it a mid-sized Cambrian radiodont.",
     "sizeEstimate": "{\"length\":{\"value\":0.2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.05,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":0.15,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/7136e217-5699-44b7-bf04-125c5a844587/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/7136e217-5699-44b7-bf04-125c5a844587\",\"license\":\"CC BY-SA\",\"credit\":\"Caleb M. Brown\",\"taxon\":\"Hurdia victoria\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Crown Arthropods (Euarthropoda: Chelicerates, Myriapods, Crustaceans & Hexapods)\"],\"rationale\":\"Hurdia is a radiodont stem-arthropod; modern euarthropods represent its closest living relatives.\",\"sources\":[{\"title\":\"Daley, A. C., et al. (2009). The Burgess Shale Anomalocaridid Hurdia and Its Significance for Early Euarthropod Evolution. Science, 323(5921), 1597-1600.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Hurdia\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Daley, A. C., et al. (2009). The Burgess Shale Anomalocaridid Hurdia and Its Significance for Early Euarthropod Evolution. Science, 323(5921), 1597-1600.\",\"url\":\"https://en.wikipedia.org/wiki/Hurdia\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:21.622Z",
-    "updatedAt": "2026-12-05T10:31:21.622Z"
+    "updatedAt": "2026-12-05T11:29:13.860Z"
   },
   {
     "id": 5464,
@@ -25011,13 +25011,13 @@
     "sizeNotes": "Three-dimensionally preserved specimens indicate a length of approximately 2.0 m.",
     "sizeEstimate": "{\"length\":{\"value\":2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.4,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":20,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/8fd5f1e9-71ee-4bbb-a609-8f1a0f8798c8/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/8fd5f1e9-71ee-4bbb-a609-8f1a0f8798c8\",\"license\":\"CC BY-SA\",\"credit\":\"Junnn11\",\"taxon\":\"Aegirocassis\",\"taxonMatch\":\"genus-level\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Crown Arthropods (Euarthropoda: Chelicerates, Myriapods, Crustaceans & Hexapods)\"],\"rationale\":\"Aegirocassis is a hurdiid radiodont stem-arthropod; living euarthropods are its closest extant lineage.\",\"sources\":[{\"title\":\"Van Roy, P., Daley, A. C., & Briggs, D. E. G. (2015). Anomalocaridid trunk limb homology revealed by a giant filter-feeder with paired flaps. Nature, 522, 77-80.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Aegirocassis\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Van Roy, P., Daley, A. C., & Briggs, D. E. G. (2015). Anomalocaridid trunk limb homology revealed by a giant filter-feeder with paired flaps. Nature, 522, 77-80.\",\"url\":\"https://en.wikipedia.org/wiki/Aegirocassis\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:21.673Z",
-    "updatedAt": "2026-12-05T10:31:21.673Z"
+    "updatedAt": "2026-12-05T11:29:14.066Z"
   },
   {
     "id": 5465,
@@ -25071,13 +25071,13 @@
     "sizeNotes": "While extreme 9 m estimates are debated, shells of 4 to 6 m are supported by preserved fragments.",
     "sizeEstimate": "{\"length\":{\"value\":5.5,\"unit\":\"m\",\"confidence\":\"estimated\"},\"height\":{\"value\":0.45,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":250,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/e6058c95-df0b-4c1c-9b41-c7f881b84209/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/e6058c95-df0b-4c1c-9b41-c7f881b84209\",\"license\":\"CC BY-SA\",\"credit\":\"Entelognathus (modified)\",\"taxon\":\"Endoceratidae\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": "End-Ordovician extinction",
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Nautiluses (Nautilida)\",\"Coleoids (Squids, Octopuses & Cuttlefish)\"],\"rationale\":\"Cameroceras is an extinct endocerid cephalopod mollusk; modern nautilids and coleoids are its closest living relatives.\",\"sources\":[{\"title\":\"Teichert, C. (1964). Endoceratoidea. Treatise on Invertebrate Paleontology, Part K, Mollusca 3.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Cameroceras\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Teichert, C. (1964). Endoceratoidea. Treatise on Invertebrate Paleontology, Part K, Mollusca 3.\",\"url\":\"https://en.wikipedia.org/wiki/Cameroceras\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:21.769Z",
-    "updatedAt": "2026-12-05T10:31:21.769Z"
+    "updatedAt": "2026-12-05T11:29:14.120Z"
   },
   {
     "id": 5467,
@@ -25101,13 +25101,13 @@
     "sizeNotes": "Body length averaged around 25 cm, with an armored head shield covering the anterior half.",
     "sizeEstimate": "{\"length\":{\"value\":0.25,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.06,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":0.2,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/a64284b6-f882-4804-b43a-6d3f154c3e0c/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/a64284b6-f882-4804-b43a-6d3f154c3e0c\",\"license\":\"CC BY\",\"credit\":\"Petr Menshikov (original illustration), T. Michael Keesey (vectorization)\",\"taxon\":\"Sacabambaspis janvieri\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Lampreys (Petromyzontiformes)\",\"Hagfishes (Myxiniformes)\",\"Jawed Vertebrates (Gnathostomata)\"],\"rationale\":\"Sacabambaspis is a stem-gnathostome or jawless arandaspid vertebrate; cyclostomes (lampreys/hagfish) and crown gnathostomes bracket its phylogenetic position.\",\"sources\":[{\"title\":\"Gagnier, P.-Y. (1993). Sacabambaspis janvieri, vertébré ordovicien de Bolivie. Annales de Paléontologie, 79, 19-69.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Sacabambaspis\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Gagnier, P.-Y. (1993). Sacabambaspis janvieri, vertébré ordovicien de Bolivie. Annales de Paléontologie, 79, 19-69.\",\"url\":\"https://en.wikipedia.org/wiki/Sacabambaspis\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:21.816Z",
-    "updatedAt": "2026-12-05T10:31:21.816Z"
+    "updatedAt": "2026-12-05T11:29:14.165Z"
   },
   {
     "id": 5468,
@@ -25131,13 +25131,13 @@
     "sizeNotes": "Measured about 22 cm in total length.",
     "sizeEstimate": "{\"length\":{\"value\":0.22,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.05,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":0.15,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/1bdef5cc-59bf-4c6a-b4a4-49082f0a002b/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/1bdef5cc-59bf-4c6a-b4a4-49082f0a002b\",\"license\":\"CC0 1.0 Universal Public Domain Dedication\",\"credit\":\"Amy Beauvois\",\"taxon\":\"Cephalaspis\",\"taxonMatch\":\"genus-level\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Jawed Vertebrates (Gnathostomata)\",\"Lampreys (Petromyzontiformes)\"],\"rationale\":\"Osteostracans like Cephalaspis are the closest known jawless relatives to jawed vertebrates (gnathostomes).\",\"sources\":[{\"title\":\"Janvier, P. (1996). Early Vertebrates. Oxford University Press.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Cephalaspis\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Janvier, P. (1996). Early Vertebrates. Oxford University Press.\",\"url\":\"https://en.wikipedia.org/wiki/Cephalaspis\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:21.864Z",
-    "updatedAt": "2026-12-05T10:31:21.864Z"
+    "updatedAt": "2026-12-05T11:29:14.215Z"
   },
   {
     "id": 5469,
@@ -25161,13 +25161,13 @@
     "sizeNotes": "Typically 20 to 40 cm in length.",
     "sizeEstimate": "{\"length\":{\"value\":0.35,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.08,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":0.6,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/2547fc75-b535-4a46-be99-9a443cc16e8e/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/2547fc75-b535-4a46-be99-9a443cc16e8e\",\"license\":\"CC BY\",\"credit\":\"Russell Engelman\",\"taxon\":\"Coccosteus cuspidatus\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": "Late Devonian extinction",
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Crown Jawed Vertebrates (Chondrichthyes & Osteichthyes)\"],\"rationale\":\"Placoderms form a paraphyletic grade or sister group at the base of crown gnathostomes (cartilaginous and bony fishes).\",\"sources\":[{\"title\":\"Miles, R. S., & Westoll, T. S. (1968). The placoderm fish Coccosteus cuspidatus Miller ex Agassiz from the Middle Old Red Sandstone of Scotland. Transactions of the Royal Society of Edinburgh, 67(9).\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Coccosteus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Miles, R. S., & Westoll, T. S. (1968). The placoderm fish Coccosteus cuspidatus Miller ex Agassiz from the Middle Old Red Sandstone of Scotland. Transactions of the Royal Society of Edinburgh, 67(9).\",\"url\":\"https://en.wikipedia.org/wiki/Coccosteus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:21.911Z",
-    "updatedAt": "2026-12-05T10:31:21.911Z"
+    "updatedAt": "2026-12-05T11:29:14.263Z"
   },
   {
     "id": 5470,
@@ -25191,13 +25191,13 @@
     "sizeNotes": "Estimated at 4.1 to 5.5 m in total length.",
     "sizeEstimate": "{\"length\":{\"value\":5,\"unit\":\"m\",\"confidence\":\"estimated\"},\"height\":{\"value\":1.1,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":1200,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/e51115e0-e0f0-47aa-9294-c412f388107c/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/e51115e0-e0f0-47aa-9294-c412f388107c\",\"license\":\"CC BY\",\"credit\":\"Entelognathus\",\"taxon\":\"Arthrodira\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": "Late Devonian extinction",
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Crown Jawed Vertebrates (Chondrichthyes & Osteichthyes)\"],\"rationale\":\"As an arthrodire placoderm, Titanichthys sits on the gnathostome stem; living cartilaginous and bony fishes are its closest crown relatives.\",\"sources\":[{\"title\":\"Coatham, S. J., et al. (2020). Was the Devonian placoderm Titanichthys a suspension feeder? Royal Society Open Science, 7(5), 200272.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Titanichthys\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Coatham, S. J., et al. (2020). Was the Devonian placoderm Titanichthys a suspension feeder? Royal Society Open Science, 7(5), 200272.\",\"url\":\"https://en.wikipedia.org/wiki/Titanichthys\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:21.968Z",
-    "updatedAt": "2026-12-05T10:31:21.968Z"
+    "updatedAt": "2026-12-05T11:29:14.309Z"
   },
   {
     "id": 5471,
@@ -25221,13 +25221,13 @@
     "sizeNotes": "Small reef-dwelling placoderm measuring around 25 to 28 cm in length.",
     "sizeEstimate": "{\"length\":{\"value\":0.28,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.08,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":0.3,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/05727ccf-b1ab-45a0-a0c6-0c31a641a0f7/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/05727ccf-b1ab-45a0-a0c6-0c31a641a0f7\",\"license\":\"CC BY-SA\",\"credit\":\"Entelognathus\",\"taxon\":\"Materpiscis attenboroughi\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": "Late Devonian extinction",
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Crown Jawed Vertebrates (Chondrichthyes & Osteichthyes)\"],\"rationale\":\"Ptyctodont placoderms are stem gnathostomes; modern sharks, rays, and bony vertebrates are their closest living relatives.\",\"sources\":[{\"title\":\"Long, J. A., et al. (2008). Live birth in the Devonian period. Nature, 453(7195), 650-652.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Materpiscis\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Long, J. A., et al. (2008). Live birth in the Devonian period. Nature, 453(7195), 650-652.\",\"url\":\"https://en.wikipedia.org/wiki/Materpiscis\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.020Z",
-    "updatedAt": "2026-12-05T10:31:22.020Z"
+    "updatedAt": "2026-12-05T11:29:14.358Z"
   },
   {
     "id": 5472,
@@ -25251,13 +25251,13 @@
     "sizeNotes": "Estimated at 2.5 to 3.5 m in total length.",
     "sizeEstimate": "{\"length\":{\"value\":3,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.65,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":300,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/8670e551-e7d8-44f8-8e18-8506016bcefb/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/8670e551-e7d8-44f8-8e18-8506016bcefb\",\"license\":\"CC BY-SA\",\"credit\":\"DiBgd\",\"taxon\":\"Tristichopteriformes\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": "Late Devonian extinction",
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Tetrapods (Amphibians, Reptiles, Birds & Mammals)\",\"Lungfishes (Dipnoi)\",\"Coelacanths (Actinistia)\"],\"rationale\":\"Tristichopterid sarcopterygians are tetrapodomorph fishes closely related to the ancestry of all living tetrapods.\",\"sources\":[{\"title\":\"Daeschler, E. B., & Downs, J. P. (2018). New description and diagnosis of Hyneria lindae (Sarcopterygii, Tristichopteridae) from the Upper Devonian Catskill Formation in Pennsylvania. Journal of Vertebrate Paleontology, 38(3).\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Hyneria\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Daeschler, E. B., & Downs, J. P. (2018). New description and diagnosis of Hyneria lindae (Sarcopterygii, Tristichopteridae) from the Upper Devonian Catskill Formation in Pennsylvania. Journal of Vertebrate Paleontology, 38(3).\",\"url\":\"https://en.wikipedia.org/wiki/Hyneria\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.067Z",
-    "updatedAt": "2026-12-05T10:31:22.067Z"
+    "updatedAt": "2026-12-05T11:29:14.409Z"
   },
   {
     "id": 5473,
@@ -25281,13 +25281,13 @@
     "sizeNotes": "Measured between 90 cm and 1.3 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":1.1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":15,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/3750c00b-f946-4c98-9f43-d1f46087f337/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/3750c00b-f946-4c98-9f43-d1f46087f337\",\"license\":\"CC BY\",\"credit\":\"Nobu Tamura (vectorized by T. Michael Keesey)\",\"taxon\":\"Panderichthys rhombolepis\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": "Late Devonian extinction",
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Tetrapods (Amphibians, Reptiles, Birds & Mammals)\",\"Lungfishes (Dipnoi)\"],\"rationale\":\"Elpistostegalians are stem-tetrapods; all crown tetrapods are their closest living evolutionary lineage.\",\"sources\":[{\"title\":\"Boisvert, C. A., Mark-Kurik, E., & Ahlberg, P. E. (2008). The pectoral fin of Panderichthys and the origin of digits. Nature, 456(7222), 636-638.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Panderichthys\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Boisvert, C. A., Mark-Kurik, E., & Ahlberg, P. E. (2008). The pectoral fin of Panderichthys and the origin of digits. Nature, 456(7222), 636-638.\",\"url\":\"https://en.wikipedia.org/wiki/Panderichthys\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.116Z",
-    "updatedAt": "2026-12-05T10:31:22.116Z"
+    "updatedAt": "2026-12-05T11:29:14.468Z"
   },
   {
     "id": 5474,
@@ -25311,13 +25311,13 @@
     "sizeNotes": "Estimated at approximately 1.2 m in total length.",
     "sizeEstimate": "{\"length\":{\"value\":1.2,\"unit\":\"m\",\"confidence\":\"estimated\"},\"height\":{\"value\":0.22,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":12,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/d70f9bc3-4938-46d0-93cb-a51e1c86379d/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/d70f9bc3-4938-46d0-93cb-a51e1c86379d\",\"license\":\"CC BY\",\"credit\":\"Will Toosey\",\"taxon\":\"Hynerpeton bassetti\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": "Late Devonian extinction",
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Tetrapods (Amphibians, Reptiles, Birds & Mammals)\"],\"rationale\":\"Hynerpeton is a Devonian stem-tetrapod; all living tetrapods represent its crown descendants and closest relatives.\",\"sources\":[{\"title\":\"Daeschler, E. B., et al. (1994). A Devonian tetrapod from North America. Science, 265(5172), 639-642.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Hynerpeton\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Daeschler, E. B., et al. (1994). A Devonian tetrapod from North America. Science, 265(5172), 639-642.\",\"url\":\"https://en.wikipedia.org/wiki/Hynerpeton\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.163Z",
-    "updatedAt": "2026-12-05T10:31:22.163Z"
+    "updatedAt": "2026-12-05T11:29:14.513Z"
   },
   {
     "id": 5475,
@@ -25371,13 +25371,13 @@
     "sizeNotes": "Measured 1.5 to 3.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":2.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.7,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":150,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/b20445c2-9187-4ea2-836b-4b0a35d9f327/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/b20445c2-9187-4ea2-836b-4b0a35d9f327\",\"license\":\"CC BY\",\"credit\":\"Dmitry Bogdanov\",\"taxon\":\"Diadectes\",\"taxonMatch\":\"genus-level\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Amniotes (Reptiles, Birds & Mammals)\"],\"rationale\":\"Diadectomorphs are the closest sister group to crown Amniota (or basal synapsid-side stem amniotes in some analyses).\",\"sources\":[{\"title\":\"Kissel, R. (2010). Morphology, Phylogeny, and Evolution of Diadectidae (Cotylosauria: Diadectomorpha). University of Toronto.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Diadectes\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Kissel, R. (2010). Morphology, Phylogeny, and Evolution of Diadectidae (Cotylosauria: Diadectomorpha). University of Toronto.\",\"url\":\"https://en.wikipedia.org/wiki/Diadectes\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.256Z",
-    "updatedAt": "2026-12-05T10:31:22.256Z"
+    "updatedAt": "2026-12-05T11:29:14.563Z"
   },
   {
     "id": 5477,
@@ -25401,13 +25401,13 @@
     "sizeNotes": "Compact dissorophid measuring about 40 cm in length.",
     "sizeEstimate": "{\"length\":{\"value\":0.4,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.14,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":1.5,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/5e10d2ba-da40-499f-873b-1609f14eab39/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/5e10d2ba-da40-499f-873b-1609f14eab39\",\"license\":\"CC BY-SA\",\"credit\":\"Dmitry Bogdanov\",\"taxon\":\"Cacops aspidephorus\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Amphibians (Lissamphibia: Frogs, Salamanders & Caecilians)\"],\"rationale\":\"Dissorophoid temnospondyls are widely considered the closest stem relatives of modern lissamphibians.\",\"sources\":[{\"title\":\"Reisz, R. R., Schoch, R. R., & Anderson, J. S. (2009). The armoured dissorophid Cacops from the Early Permian of Oklahoma. Comptes Rendus Palevol, 8, 789-796.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Cacops\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Reisz, R. R., Schoch, R. R., & Anderson, J. S. (2009). The armoured dissorophid Cacops from the Early Permian of Oklahoma. Comptes Rendus Palevol, 8, 789-796.\",\"url\":\"https://en.wikipedia.org/wiki/Cacops\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.300Z",
-    "updatedAt": "2026-12-05T10:31:22.300Z"
+    "updatedAt": "2026-12-05T11:29:14.613Z"
   },
   {
     "id": 5478,
@@ -25431,13 +25431,13 @@
     "sizeNotes": "Measured around 2.0 to 2.25 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":2.1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.65,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":100,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/d0bcbfdf-8840-4417-8c1d-2476b6ea0602/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/d0bcbfdf-8840-4417-8c1d-2476b6ea0602\",\"license\":\"CC BY-SA\",\"credit\":\"Dmitry Bogdanov\",\"taxon\":\"Sphenacodon ferox\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Mammals (Monotremes, Marsupials & Placentals)\"],\"rationale\":\"Sphenacodontid synapsids are stem-mammals; modern mammals are the sole surviving lineage of Synapsida.\",\"sources\":[{\"title\":\"Spielmann, J. A., et al. (2010). Redescription of the cranial anatomy of Sphenacodon ferox. New Mexico Museum of Natural History Bulletin, 49.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Sphenacodon\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Spielmann, J. A., et al. (2010). Redescription of the cranial anatomy of Sphenacodon ferox. New Mexico Museum of Natural History Bulletin, 49.\",\"url\":\"https://en.wikipedia.org/wiki/Sphenacodon\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.345Z",
-    "updatedAt": "2026-12-05T10:31:22.345Z"
+    "updatedAt": "2026-12-05T11:29:14.659Z"
   },
   {
     "id": 5479,
@@ -25461,13 +25461,13 @@
     "sizeNotes": "Slender aquatic reptile measuring about 1.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.12,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":2.5,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/ddb0f627-2bb6-46b7-b22c-b97b1ff5fdb0/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/ddb0f627-2bb6-46b7-b22c-b97b1ff5fdb0\",\"license\":\"CC0 1.0 Universal Public Domain Dedication\",\"credit\":\"Jonathan Pople\",\"taxon\":\"Mesosaurus tenuidens\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Reptiles and Birds (Sauropsida)\"],\"rationale\":\"Mesosaurs are early parareptiles or basal sauropsids; living reptiles and birds represent crown Sauropsida.\",\"sources\":[{\"title\":\"Piñeiro, G., et al. (2012). The oldest known amniotic embryos suggest viviparity in mesosaurs. Historical Biology, 24(6), 620-630.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Mesosaurus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Piñeiro, G., et al. (2012). The oldest known amniotic embryos suggest viviparity in mesosaurs. Historical Biology, 24(6), 620-630.\",\"url\":\"https://en.wikipedia.org/wiki/Mesosaurus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.391Z",
-    "updatedAt": "2026-12-05T10:31:22.391Z"
+    "updatedAt": "2026-12-05T11:29:14.704Z"
   },
   {
     "id": 5480,
@@ -25491,13 +25491,13 @@
     "sizeNotes": "Reached roughly 2.85 m in total length (with a 50–80 cm skull in large individuals).",
     "sizeEstimate": "{\"length\":{\"value\":2.85,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.9,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":350,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/8a71db75-2215-4190-b11b-b1ad97b7289a/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/8a71db75-2215-4190-b11b-b1ad97b7289a\",\"license\":\"CC BY\",\"credit\":\"Ornithopsis\",\"taxon\":\"Anteosauridae\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": "End-Guadalupian extinction",
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Mammals (Monotremes, Marsupials & Placentals)\"],\"rationale\":\"Anteosaurid dinocephalians are therapsid synapsids; living mammals are the sole surviving synapsid lineage.\",\"sources\":[{\"title\":\"Orlov, Y. A. (1958). The carnivorous dinocephalians of the Isheevo fauna (titanosuchians). Trudy Paleontologicheskogo Instituta, 72.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Titanophoneus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Orlov, Y. A. (1958). The carnivorous dinocephalians of the Isheevo fauna (titanosuchians). Trudy Paleontologicheskogo Instituta, 72.\",\"url\":\"https://en.wikipedia.org/wiki/Titanophoneus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.436Z",
-    "updatedAt": "2026-12-05T10:31:22.436Z"
+    "updatedAt": "2026-12-05T11:29:14.748Z"
   },
   {
     "id": 5481,
@@ -25521,13 +25521,13 @@
     "sizeNotes": "Measured approximately 2.5 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":2.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":600,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/1c777ee5-48b3-4501-a8f9-0f5e3c535d21/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/1c777ee5-48b3-4501-a8f9-0f5e3c535d21\",\"license\":\"CC BY-SA\",\"credit\":\"Nobu Tamura (vectorized by T. Michael Keesey)\",\"taxon\":\"pan-Reptilia\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": "Permian-Triassic extinction",
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Reptiles and Birds (Sauropsida)\"],\"rationale\":\"Pareiasaurs are extinct parareptiles within Sauropsida; modern reptiles and birds represent crown Sauropsida.\",\"sources\":[{\"title\":\"Lee, M. S. Y. (1997). A taxonomic revision of pareiasaurian reptiles: implications for Permian terrestrial palaeoecology. Modern Geology, 21.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Pareiasaurus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Lee, M. S. Y. (1997). A taxonomic revision of pareiasaurian reptiles: implications for Permian terrestrial palaeoecology. Modern Geology, 21.\",\"url\":\"https://en.wikipedia.org/wiki/Pareiasaurus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.483Z",
-    "updatedAt": "2026-12-05T10:31:22.483Z"
+    "updatedAt": "2026-12-05T11:29:14.797Z"
   },
   {
     "id": 5482,
@@ -25551,13 +25551,13 @@
     "sizeNotes": "Small gliding reptile around 35 to 40 cm in length.",
     "sizeEstimate": "{\"length\":{\"value\":0.38,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.08,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":0.15,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/04de6188-2504-45c6-9cf0-a804845f8c18/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/04de6188-2504-45c6-9cf0-a804845f8c18\",\"license\":\"CC BY\",\"credit\":\"Scott Reid\",\"taxon\":\"Weigeltisaurus jaekeli\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": "Permian-Triassic extinction",
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Reptiles and Birds (Crown Diapsida / Sauria)\"],\"rationale\":\"Weigeltisaurids are early diapsid reptiles; modern lizards, turtles, crocodilians, and birds represent crown Sauria.\",\"sources\":[{\"title\":\"Pritchard, A. C., et al. (2021). Osteology of the Late Permian gliding reptile Weigeltisaurus jaekeli. PeerJ, 9, e11413.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Weigeltisaurus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Pritchard, A. C., et al. (2021). Osteology of the Late Permian gliding reptile Weigeltisaurus jaekeli. PeerJ, 9, e11413.\",\"url\":\"https://en.wikipedia.org/wiki/Weigeltisaurus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.528Z",
-    "updatedAt": "2026-12-05T10:31:22.528Z"
+    "updatedAt": "2026-12-05T11:29:14.844Z"
   },
   {
     "id": 5483,
@@ -25581,13 +25581,13 @@
     "sizeNotes": "Ox-sized dicynodont measuring about 3.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":3,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":1000,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/88528214-ef93-4862-95ae-506e420c65e2/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/88528214-ef93-4862-95ae-506e420c65e2\",\"license\":\"CC BY\",\"credit\":\"Dmitry Bogdanov (vectorized by T. Michael Keesey)\",\"taxon\":\"Therapsida\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Mammals (Monotremes, Marsupials & Placentals)\"],\"rationale\":\"Dicynodonts are anomodont therapsids within Synapsida; living mammals are the sole surviving synapsid lineage.\",\"sources\":[{\"title\":\"Renaut, A. J. (2000). A re-evaluation of the cranial morphology and taxonomy of the Triassic dicynodont genus Kannemeyeria. University of the Witwatersrand.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Kannemeyeria\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Renaut, A. J. (2000). A re-evaluation of the cranial morphology and taxonomy of the Triassic dicynodont genus Kannemeyeria. University of the Witwatersrand.\",\"url\":\"https://en.wikipedia.org/wiki/Kannemeyeria\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.573Z",
-    "updatedAt": "2026-12-05T10:31:22.573Z"
+    "updatedAt": "2026-12-05T11:29:14.888Z"
   },
   {
     "id": 5484,
@@ -25611,13 +25611,13 @@
     "sizeNotes": "Measured around 1.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.15,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":10,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/a1fc80d4-b2a0-4d16-9c7b-9c1f9633bfba/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/a1fc80d4-b2a0-4d16-9c7b-9c1f9633bfba\",\"license\":\"CC BY-SA\",\"credit\":\"Dmitry Bogdanov\",\"taxon\":\"Gerrothorax pulcherrimus\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": "Triassic-Jurassic extinction",
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Amphibians (Lissamphibia: Frogs, Salamanders & Caecilians)\"],\"rationale\":\"Plagiosaurid temnospondyls are stem-amphibians; modern lissamphibians represent their closest extant lineage.\",\"sources\":[{\"title\":\"Jenkins, F. A., Jr., et al. (2008). Gerrothorax pulcherrimus from the Upper Triassic Fleming Fjord Formation of East Greenland. Journal of Vertebrate Paleontology, 28(4), 935-950.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Gerrothorax\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Jenkins, F. A., Jr., et al. (2008). Gerrothorax pulcherrimus from the Upper Triassic Fleming Fjord Formation of East Greenland. Journal of Vertebrate Paleontology, 28(4), 935-950.\",\"url\":\"https://en.wikipedia.org/wiki/Gerrothorax\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.621Z",
-    "updatedAt": "2026-12-05T10:31:22.621Z"
+    "updatedAt": "2026-12-05T11:29:14.941Z"
   },
   {
     "id": 5485,
@@ -25641,13 +25641,13 @@
     "sizeNotes": "Measured about 2.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.45,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":75,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/aebde98f-9f35-412e-b0a8-cffa7ad24e1c/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/aebde98f-9f35-412e-b0a8-cffa7ad24e1c\",\"license\":\"CC0 1.0 Universal Public Domain Dedication\",\"credit\":\"François-Louis PELISSIER\",\"taxon\":\"Hybodontidae\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Sharks, Rays & Chimaeras (Crown Chondrichthyes)\"],\"rationale\":\"Hybodontiformes are extinct elasmobranchs closely related to modern sharks and rays (Neoselachii).\",\"sources\":[{\"title\":\"Maisey, J. G. (1987). Cranial anatomy of the Lower Jurassic shark Hybodus reticulatus. American Museum Novitates, 2878.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Hybodus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Maisey, J. G. (1987). Cranial anatomy of the Lower Jurassic shark Hybodus reticulatus. American Museum Novitates, 2878.\",\"url\":\"https://en.wikipedia.org/wiki/Hybodus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.675Z",
-    "updatedAt": "2026-12-05T10:31:22.675Z"
+    "updatedAt": "2026-12-05T11:29:15.046Z"
   },
   {
     "id": 5486,
@@ -25671,13 +25671,13 @@
     "sizeNotes": "Estimated at 4.0 to 5.0 m in length based on its 65 cm lower jaws.",
     "sizeEstimate": "{\"length\":{\"value\":4.5,\"unit\":\"m\",\"confidence\":\"estimated\"},\"height\":{\"value\":0.45,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":500,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/06ff467f-591f-4dd0-abbe-b08265fd4f8d/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/06ff467f-591f-4dd0-abbe-b08265fd4f8d\",\"license\":\"CC BY-SA\",\"credit\":\"Dmitry Bogdanov\",\"taxon\":\"pan-Lissamphibia\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Amphibians (Lissamphibia: Frogs, Salamanders & Caecilians)\"],\"rationale\":\"Chigutisaurid temnospondyls are stem-amphibians; living lissamphibians are their closest extant lineage.\",\"sources\":[{\"title\":\"Warren, A. A., Rich, T. H., & Vickers-Rich, P. (1997). The last last labyrinthodonts? Palaeontographica Abteilung A, 247, 1-24.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Koolasuchus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Warren, A. A., Rich, T. H., & Vickers-Rich, P. (1997). The last last labyrinthodonts? Palaeontographica Abteilung A, 247, 1-24.\",\"url\":\"https://en.wikipedia.org/wiki/Koolasuchus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.726Z",
-    "updatedAt": "2026-12-05T10:31:22.726Z"
+    "updatedAt": "2026-12-05T11:29:15.097Z"
   },
   {
     "id": 5487,
@@ -25701,13 +25701,13 @@
     "sizeNotes": "Roughly turkey-sized at 80 cm total length (much of it tail).",
     "sizeEstimate": "{\"length\":{\"value\":0.8,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.3,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":1.5,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/0a4e1b13-d4f4-425c-8b80-8db24831280f/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/0a4e1b13-d4f4-425c-8b80-8db24831280f\",\"license\":\"CC BY\",\"credit\":\"Matt Martyniuk\",\"taxon\":\"Shenzhouraptor sinensis\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Jeholornis is a basal avialan (stem bird) closely related to crown Aves (Neornithes).\",\"sources\":[{\"title\":\"Zhou, Z., & Zhang, F. (2002). A long-tailed, seed-eating bird from the Early Cretaceous of China. Nature, 418(6896), 405-409.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Jeholornis\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Zhou, Z., & Zhang, F. (2002). A long-tailed, seed-eating bird from the Early Cretaceous of China. Nature, 418(6896), 405-409.\",\"url\":\"https://en.wikipedia.org/wiki/Jeholornis\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.773Z",
-    "updatedAt": "2026-12-05T10:31:22.773Z"
+    "updatedAt": "2026-12-05T11:29:15.145Z"
   },
   {
     "id": 5488,
@@ -25731,13 +25731,13 @@
     "sizeNotes": "Roughly chicken-sized, about 30 cm long.",
     "sizeEstimate": "{\"length\":{\"value\":0.3,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.25,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":0.6,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/42913bfa-8637-4356-868b-fe9ac8cafc8a/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/42913bfa-8637-4356-868b-fe9ac8cafc8a\",\"license\":\"CC BY\",\"credit\":\"Matt Martyniuk\",\"taxon\":\"Songlingornithidae\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Yanornis is an ornithuromorph stem bird closely bracketing the origin of modern Neornithes.\",\"sources\":[{\"title\":\"Zhou, Z., Clarke, J., Zhang, F., & Wings, O. (2004). Gastroliths in Yanornis: an indication of the earliest radical diet-switching and gizzard plasticity in the lineage leading to living birds? Naturwissenschaften, 91, 571-574.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Yanornis\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Zhou, Z., Clarke, J., Zhang, F., & Wings, O. (2004). Gastroliths in Yanornis: an indication of the earliest radical diet-switching and gizzard plasticity in the lineage leading to living birds? Naturwissenschaften, 91, 571-574.\",\"url\":\"https://en.wikipedia.org/wiki/Yanornis\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.822Z",
-    "updatedAt": "2026-12-05T10:31:22.822Z"
+    "updatedAt": "2026-12-05T11:29:15.195Z"
   },
   {
     "id": 5489,
@@ -25761,13 +25761,13 @@
     "sizeNotes": "Reached up to 9.7 m in length based on 2024 articulated specimens.",
     "sizeEstimate": "{\"length\":{\"value\":9.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.8,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":4500,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/5bb5e293-2cd3-4e49-b6a0-1e1fbb959c01/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/5bb5e293-2cd3-4e49-b6a0-1e1fbb959c01\",\"license\":\"CC BY-SA\",\"credit\":\"Dr. Tony Ayling\",\"taxon\":\"Lamniformes\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Mackerel Sharks (Lamniformes: Great White, Mako & Thresher Sharks)\"],\"rationale\":\"Articulated vertebral and cranial remains place Ptychodus within Lamniformes among modern elasmobranchs.\",\"sources\":[{\"title\":\"Vullo, R., et al. (2024). Exceptionally preserved shark fossils from Mexico elucidate the long-standing enigma of the Cretaceous elasmobranch Ptychodus. Proceedings of the Royal Society B, 291, 20240262.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Ptychodus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Vullo, R., et al. (2024). Exceptionally preserved shark fossils from Mexico elucidate the long-standing enigma of the Cretaceous elasmobranch Ptychodus. Proceedings of the Royal Society B, 291, 20240262.\",\"url\":\"https://en.wikipedia.org/wiki/Ptychodus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.870Z",
-    "updatedAt": "2026-12-05T10:31:22.870Z"
+    "updatedAt": "2026-12-05T11:29:15.240Z"
   },
   {
     "id": 5490,
@@ -25791,13 +25791,13 @@
     "sizeNotes": "Holotype measures 1.66 m in length with a 1.90 m fin span.",
     "sizeEstimate": "{\"length\":{\"value\":1.66,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.35,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":40,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/5bb5e293-2cd3-4e49-b6a0-1e1fbb959c01/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/5bb5e293-2cd3-4e49-b6a0-1e1fbb959c01\",\"license\":\"CC BY-SA\",\"credit\":\"Dr. Tony Ayling\",\"taxon\":\"Lamniformes\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Mackerel Sharks (Lamniformes: Basking Shark & Megamouth Shark)\"],\"rationale\":\"Aquilolamna is classified within Lamniformes (or stem-elasmobranchs), making modern lamniform sharks its closest relatives.\",\"sources\":[{\"title\":\"Vullo, R., et al. (2021). Manta-like planktivorous sharks in Late Cretaceous oceans. Science, 371(6535), 1253-1256.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Aquilolamna\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Vullo, R., et al. (2021). Manta-like planktivorous sharks in Late Cretaceous oceans. Science, 371(6535), 1253-1256.\",\"url\":\"https://en.wikipedia.org/wiki/Aquilolamna\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.920Z",
-    "updatedAt": "2026-12-05T10:31:22.920Z"
+    "updatedAt": "2026-12-05T11:29:15.286Z"
   },
   {
     "id": 5491,
@@ -25821,13 +25821,13 @@
     "sizeNotes": "Roughly pigeon- to gull-sized, around 24 cm in length with a 43 cm wingspan.",
     "sizeEstimate": "{\"length\":{\"value\":0.24,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":0.4,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/6ec65e25-af25-4f5d-a67f-13b76e81a8e8/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/6ec65e25-af25-4f5d-a67f-13b76e81a8e8\",\"license\":\"CC0 1.0 Universal Public Domain Dedication\",\"credit\":\"Elizabeth Parker\",\"taxon\":\"Ichthyornis anceps\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": "K-Pg extinction",
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Ichthyornis is a late-diverging ornithurine bird sitting immediately outside crown Neornithes.\",\"sources\":[{\"title\":\"Field, D. J., et al. (2018). Complete Ichthyornis skull illuminates mosaic assembly of the avian head. Nature, 557, 96-100.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Ichthyornis\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Field, D. J., et al. (2018). Complete Ichthyornis skull illuminates mosaic assembly of the avian head. Nature, 557, 96-100.\",\"url\":\"https://en.wikipedia.org/wiki/Ichthyornis\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.966Z",
-    "updatedAt": "2026-12-05T10:31:22.966Z"
+    "updatedAt": "2026-12-05T11:29:15.330Z"
   },
   {
     "id": 5492,
@@ -25851,13 +25851,13 @@
     "sizeNotes": "Duck-sized diving bird roughly 60 cm in length.",
     "sizeEstimate": "{\"length\":{\"value\":0.6,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.35,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":1.2,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/25ab88a5-e3ca-404c-96c1-3b702e66b7d3/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/25ab88a5-e3ca-404c-96c1-3b702e66b7d3\",\"license\":\"CC BY-SA\",\"credit\":\"Diego Ortega\",\"taxon\":\"Vegavis iaai\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": "K-Pg extinction",
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Waterfowl (Anseriformes: Ducks, Geese & Swans)\",\"Landfowl (Galliformes)\"],\"rationale\":\"Vegavis is a crown-group bird placed within or as sister to Anseriformes.\",\"sources\":[{\"title\":\"Clarke, J. A., et al. (2005). Definitive fossil evidence for the extant avian radiation in the Cretaceous. Nature, 433, 305-308.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Vegavis\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Clarke, J. A., et al. (2005). Definitive fossil evidence for the extant avian radiation in the Cretaceous. Nature, 433, 305-308.\",\"url\":\"https://en.wikipedia.org/wiki/Vegavis\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.014Z",
-    "updatedAt": "2026-12-05T10:31:23.014Z"
+    "updatedAt": "2026-12-05T11:29:15.373Z"
   },
   {
     "id": 5493,
@@ -25881,13 +25881,13 @@
     "sizeNotes": "Measured around 1.8 to 2.1 m in total length.",
     "sizeEstimate": "{\"length\":{\"value\":2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.7,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":15,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/e1cf00c8-81b8-41c8-8fd1-c5f215c5bb53/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/e1cf00c8-81b8-41c8-8fd1-c5f215c5bb53\",\"license\":\"CC BY-SA\",\"credit\":\"Emily Willoughby\",\"taxon\":\"Balaur bondoc\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": "K-Pg extinction",
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Balaur is a derived maniraptoran theropod (paravian/avialan); living birds are its closest extant relatives.\",\"sources\":[{\"title\":\"Csiki, Z., et al. (2010). An aberrant island-dwelling theropod dinosaur from the Late Cretaceous of Romania. PNAS, 107(35), 15357-15361.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Balaur_bondoc\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Csiki, Z., et al. (2010). An aberrant island-dwelling theropod dinosaur from the Late Cretaceous of Romania. PNAS, 107(35), 15357-15361.\",\"url\":\"https://en.wikipedia.org/wiki/Balaur_bondoc\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.061Z",
-    "updatedAt": "2026-12-05T10:31:23.061Z"
+    "updatedAt": "2026-12-05T11:29:15.418Z"
   },
   {
     "id": 5494,
@@ -25911,13 +25911,13 @@
     "sizeNotes": "Mouse- to shrew-sized mammal around 15 cm in body length.",
     "sizeEstimate": "{\"length\":{\"value\":0.15,\"unit\":\"m\",\"confidence\":\"estimated\"},\"height\":{\"value\":0.05,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":0.04,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/25689083-598c-430e-8c1f-4c3fcd779607/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/25689083-598c-430e-8c1f-4c3fcd779607\",\"license\":\"CC BY\",\"credit\":\"Nobu Tamura\",\"taxon\":\"Purgatorius\",\"taxonMatch\":\"genus-level\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Primates (Lemurs, Tarsiers, Monkeys & Apes)\",\"Colugos (Dermoptera)\"],\"rationale\":\"Purgatorius is a basal plesiadapiform euarchontan; modern primates and colugos are its closest living relatives.\",\"sources\":[{\"title\":\"Chester, S. G. B., et al. (2015). Oldest known euarchontan tarsals and affinities of Paleocene Purgatorius to Primates. PNAS, 112(5), 1487-1492.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Purgatorius\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Chester, S. G. B., et al. (2015). Oldest known euarchontan tarsals and affinities of Paleocene Purgatorius to Primates. PNAS, 112(5), 1487-1492.\",\"url\":\"https://en.wikipedia.org/wiki/Purgatorius\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.113Z",
-    "updatedAt": "2026-12-05T10:31:23.113Z"
+    "updatedAt": "2026-12-05T11:29:15.461Z"
   },
   {
     "id": 5495,
@@ -25941,13 +25941,13 @@
     "sizeNotes": "Measured 60 to 90 cm in total length (over half of which was its tail).",
     "sizeEstimate": "{\"length\":{\"value\":0.7,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.25,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":0.8,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/1b478251-122f-4f10-98f5-9794336e8ba0/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/1b478251-122f-4f10-98f5-9794336e8ba0\",\"license\":\"CC0 1.0 Universal Public Domain Dedication\",\"credit\":\"Christine Axon\",\"taxon\":\"Leptictidium auderiense\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Placental Mammals (Eutheria)\"],\"rationale\":\"Leptictida is an extinct order of early placental/eutherian mammals; living placentals are its closest extant relatives.\",\"sources\":[{\"title\":\"Maier, W. (1979). Macrocranion tupaiodon, an adapisoricid (?) insectivore from the Eocene of Grube Messel. Paläontologische Zeitschrift, 53.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Leptictidium\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Maier, W. (1979). Macrocranion tupaiodon, an adapisoricid (?) insectivore from the Eocene of Grube Messel. Paläontologische Zeitschrift, 53.\",\"url\":\"https://en.wikipedia.org/wiki/Leptictidium\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.160Z",
-    "updatedAt": "2026-12-05T10:31:23.160Z"
+    "updatedAt": "2026-12-05T11:29:15.506Z"
   },
   {
     "id": 5496,
@@ -25971,13 +25971,13 @@
     "sizeNotes": "Measured around 3.0 m in length and 1.75 m at the shoulder.",
     "sizeEstimate": "{\"length\":{\"value\":3,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.75,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":2500,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/0eb7a934-ed90-4463-8c91-8b3943cbc38c/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/0eb7a934-ed90-4463-8c91-8b3943cbc38c\",\"license\":\"CC BY-SA\",\"credit\":\"Antonio Rares Mihaila\",\"taxon\":\"Embrithopoda\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Elephants (Proboscidea)\",\"Manatees & Dugongs (Sirenia)\",\"Hyraxes (Hyracoidea)\"],\"rationale\":\"Embrithopods belong to Paenungulata within Afrotheria; elephants, sirenians, and hyraxes are their closest living relatives.\",\"sources\":[{\"title\":\"Andrews, C. W. (1906). A Descriptive Catalogue of the Tertiary Vertebrata of the Fayûm, Egypt. British Museum (Natural History).\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Arsinoitherium\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Andrews, C. W. (1906). A Descriptive Catalogue of the Tertiary Vertebrata of the Fayûm, Egypt. British Museum (Natural History).\",\"url\":\"https://en.wikipedia.org/wiki/Arsinoitherium\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.208Z",
-    "updatedAt": "2026-12-05T10:31:23.208Z"
+    "updatedAt": "2026-12-05T11:29:15.550Z"
   },
   {
     "id": 5497,
@@ -26001,13 +26001,13 @@
     "sizeNotes": "Roughly sheep-sized, standing 60 cm at the shoulder.",
     "sizeEstimate": "{\"length\":{\"value\":1.2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.6,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":30,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/5351260d-f2bf-47e0-b24d-2b73a856aec3/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/5351260d-f2bf-47e0-b24d-2b73a856aec3\",\"license\":\"CC BY\",\"credit\":\"Michael Tripoli\",\"taxon\":\"Mesohippus\",\"taxonMatch\":\"genus-level\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Horses, Zebras & Donkeys (Equus)\",\"Tapirs & Rhinoceroses (Perissodactyla)\"],\"rationale\":\"Mesohippus is an Oligocene equid perissodactyl directly on the lineage leading to modern horses.\",\"sources\":[{\"title\":\"MacFadden, B. J. (1992). Fossil Horses: Systematics, Paleobiology, and Evolution of the Family Equidae. Cambridge University Press.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Mesohippus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"MacFadden, B. J. (1992). Fossil Horses: Systematics, Paleobiology, and Evolution of the Family Equidae. Cambridge University Press.\",\"url\":\"https://en.wikipedia.org/wiki/Mesohippus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.255Z",
-    "updatedAt": "2026-12-05T10:31:23.255Z"
+    "updatedAt": "2026-12-05T11:29:15.595Z"
   },
   {
     "id": 5498,
@@ -26031,13 +26031,13 @@
     "sizeNotes": "Estimated body mass between 280 and 1,500 kg (polar bear to grizzly-plus scale).",
     "sizeEstimate": "{\"length\":{\"value\":2.5,\"unit\":\"m\",\"confidence\":\"estimated\"},\"height\":{\"value\":1.2,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":800,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/fd960681-c714-44a1-b81f-00a7c2a44e1f/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/fd960681-c714-44a1-b81f-00a7c2a44e1f\",\"license\":\"CC BY\",\"credit\":\"Michael Tripoli\",\"taxon\":\"Hyainailouridae\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Pangolins (Pholidota) & Carnivorans (Carnivora) within Ferae\"],\"rationale\":\"Hyaenodonts are extinct pan-carnivoran/feraean placental mammals; modern carnivorans and pangolins are their closest living relatives.\",\"sources\":[{\"title\":\"Borths, M. R., & Stevens, N. J. (2019). Simbakubwa kutokaafrika, gen. et sp. nov. (Hyainailourinae, Hyaenodonta, 'Creodonta', Mammalia), a gigantic carnivore from the earliest Miocene of Kenya. Journal of Vertebrate Paleontology, 39(1).\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Simbakubwa\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Borths, M. R., & Stevens, N. J. (2019). Simbakubwa kutokaafrika, gen. et sp. nov. (Hyainailourinae, Hyaenodonta, 'Creodonta', Mammalia), a gigantic carnivore from the earliest Miocene of Kenya. Journal of Vertebrate Paleontology, 39(1).\",\"url\":\"https://en.wikipedia.org/wiki/Simbakubwa\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.305Z",
-    "updatedAt": "2026-12-05T10:31:23.305Z"
+    "updatedAt": "2026-12-05T11:29:15.638Z"
   },
   {
     "id": 5499,
@@ -26061,13 +26061,13 @@
     "sizeNotes": "Stood about 2.1 m tall at the shoulder.",
     "sizeEstimate": "{\"length\":{\"value\":3,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":2.1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":900,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/44bb6e49-dfc5-45c9-b3c0-74d2db96fde6/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/44bb6e49-dfc5-45c9-b3c0-74d2db96fde6\",\"license\":\"CC BY\",\"credit\":\"Michael Tripoli\",\"taxon\":\"Perissodactyla\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Tapirs, Rhinoceroses & Horses (Perissodactyla)\"],\"rationale\":\"Chalicotheres are perissodactyls; modern horses, tapirs, and rhinoceroses are their closest living relatives.\",\"sources\":[{\"title\":\"Coombs, M. C. (1978). Reevaluation of Early Miocene North American Moropus (Perissodactyla, Chalicotheriidae, Schizotheriinae). Bulletin of Carnegie Museum of Natural History, 4.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Moropus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Coombs, M. C. (1978). Reevaluation of Early Miocene North American Moropus (Perissodactyla, Chalicotheriidae, Schizotheriinae). Bulletin of Carnegie Museum of Natural History, 4.\",\"url\":\"https://en.wikipedia.org/wiki/Moropus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.353Z",
-    "updatedAt": "2026-12-05T10:31:23.353Z"
+    "updatedAt": "2026-12-05T11:29:15.696Z"
   },
   {
     "id": 5500,
@@ -26091,13 +26091,13 @@
     "sizeNotes": "Roughly hippo-sized at 1.8 m long and ~200–400 kg.",
     "sizeEstimate": "{\"length\":{\"value\":1.8,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.9,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":300,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/1312a89c-25ac-4fb8-85cc-eebc84329c28/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/1312a89c-25ac-4fb8-85cc-eebc84329c28\",\"license\":\"CC0 1.0 Universal Public Domain Dedication\",\"credit\":\"Steven Traver\",\"taxon\":\"Desmostylus\",\"taxonMatch\":\"genus-level\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Horses, Tapirs & Rhinoceroses (Perissodactyla) or Elephants/Sirenians (Paenungulata)\"],\"rationale\":\"Desmostylians are placental mammals allied either with stem-Perissodactyla or Afrotheria (Paenungulata).\",\"sources\":[{\"title\":\"Hayashi, S., et al. (2013). Bone inner structure suggests increasing aquatic adaptations in Desmostylia (Mammalia, Afrotheria). PLOS ONE, 8(4), e59146.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Desmostylus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Hayashi, S., et al. (2013). Bone inner structure suggests increasing aquatic adaptations in Desmostylia (Mammalia, Afrotheria). PLOS ONE, 8(4), e59146.\",\"url\":\"https://en.wikipedia.org/wiki/Desmostylus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.402Z",
-    "updatedAt": "2026-12-05T10:31:23.402Z"
+    "updatedAt": "2026-12-05T11:29:15.743Z"
   },
   {
     "id": 5501,
@@ -26121,13 +26121,13 @@
     "sizeNotes": "Measured about 3.5 to 4.0 m in length and 1.3 m at the shoulder.",
     "sizeEstimate": "{\"length\":{\"value\":3.7,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.3,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":1800,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/47ece020-eef5-4951-9dfe-57d21f3b567c/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/47ece020-eef5-4951-9dfe-57d21f3b567c\",\"license\":\"CC BY\",\"credit\":\"Michael Tripoli\",\"taxon\":\"Teleoceras\",\"taxonMatch\":\"genus-level\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Rhinoceroses (Rhinocerotidae)\",\"Tapirs & Horses (Perissodactyla)\"],\"rationale\":\"Teleoceras is a true rhinoceros (Rhinocerotidae) within Perissodactyla.\",\"sources\":[{\"title\":\"Prothero, D. R. (2005). The Evolution of North American Rhinoceroses. Cambridge University Press.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Teleoceras\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Prothero, D. R. (2005). The Evolution of North American Rhinoceroses. Cambridge University Press.\",\"url\":\"https://en.wikipedia.org/wiki/Teleoceras\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.450Z",
-    "updatedAt": "2026-12-05T10:31:23.450Z"
+    "updatedAt": "2026-12-05T11:29:15.789Z"
   },
   {
     "id": 5502,
@@ -26151,13 +26151,13 @@
     "sizeNotes": "Roughly leopard- to lion-sized, around 1.8 m long.",
     "sizeEstimate": "{\"length\":{\"value\":1.8,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.85,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":130,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/d9b43ce6-8b5c-4cc3-afde-9d5814cfa8fb/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/d9b43ce6-8b5c-4cc3-afde-9d5814cfa8fb\",\"license\":\"CC0 1.0 Universal Public Domain Dedication\",\"credit\":\"Margot Michaud\",\"taxon\":\"Barbourofelis\",\"taxonMatch\":\"genus-level\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Cats (Felidae)\",\"Linsangs, Hyenas & Civets (Feliformia)\"],\"rationale\":\"Barbourofelids are extinct feliform carnivorans closely related to Felidae and Nimravidae.\",\"sources\":[{\"title\":\"Baskin, J. A. (1981). Barbourofelis (Nimravidae) and Nimravides (Felidae), with a description of two new species from the Late Miocene of Florida. Journal of Mammalogy, 62(1), 122-139.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Barbourofelis\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Baskin, J. A. (1981). Barbourofelis (Nimravidae) and Nimravides (Felidae), with a description of two new species from the Late Miocene of Florida. Journal of Mammalogy, 62(1), 122-139.\",\"url\":\"https://en.wikipedia.org/wiki/Barbourofelis\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.497Z",
-    "updatedAt": "2026-12-05T10:31:23.497Z"
+    "updatedAt": "2026-12-05T11:29:15.832Z"
   },
   {
     "id": 5503,
@@ -26181,13 +26181,13 @@
     "sizeNotes": "Roughly lion-sized at 2.0 m long and 100 to 240 kg.",
     "sizeEstimate": "{\"length\":{\"value\":2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":180,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/74f95b7a-e7b4-4e76-b80a-64958f27a346/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/74f95b7a-e7b4-4e76-b80a-64958f27a346\",\"license\":\"CC0 1.0 Universal Public Domain Dedication\",\"credit\":\"Margot Michaud\",\"taxon\":\"Felidae\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Cats (Felidae: Lions, Tigers, Jaguars & Domestic Cats)\"],\"rationale\":\"Machairodus is a true felid within Machairodontinae; modern Pantherinae and Felinae are its closest living relatives.\",\"sources\":[{\"title\":\"Antón, M., et al. (2004). Implications of the mastoid anatomy of larger extant felids for the evolution and predatory behaviour of sabretoothed cats. Zoological Journal of the Linnean Society, 140(2), 207-221.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Machairodus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Antón, M., et al. (2004). Implications of the mastoid anatomy of larger extant felids for the evolution and predatory behaviour of sabretoothed cats. Zoological Journal of the Linnean Society, 140(2), 207-221.\",\"url\":\"https://en.wikipedia.org/wiki/Machairodus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.544Z",
-    "updatedAt": "2026-12-05T10:31:23.544Z"
+    "updatedAt": "2026-12-05T11:29:15.877Z"
   },
   {
     "id": 5504,
@@ -26211,13 +26211,13 @@
     "sizeNotes": "Measured around 2.4 m in length and 100 to 125 kg (up to ~170 kg in largest individuals).",
     "sizeEstimate": "{\"length\":{\"value\":2.4,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.9,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":125,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/5bf63c39-34a3-4d8c-92b6-c364f3902fc0/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/5bf63c39-34a3-4d8c-92b6-c364f3902fc0\",\"license\":\"CC0 1.0 Universal Public Domain Dedication\",\"credit\":\"Margot Michaud\",\"taxon\":\"Canidae\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Dogs, Wolves & Foxes (Caninae / Canidae)\"],\"rationale\":\"Epicyon is a borophagine canid; modern wolves, foxes, and dogs (Caninae) are its closest living relatives.\",\"sources\":[{\"title\":\"Wang, X., Tedford, R. H., & Taylor, B. E. (1999). Phylogenetic systematics of the Borophaginae (Carnivora: Canidae). Bulletin of the AMNH, 243.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Epicyon\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Wang, X., Tedford, R. H., & Taylor, B. E. (1999). Phylogenetic systematics of the Borophaginae (Carnivora: Canidae). Bulletin of the AMNH, 243.\",\"url\":\"https://en.wikipedia.org/wiki/Epicyon\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.593Z",
-    "updatedAt": "2026-12-05T10:31:23.593Z"
+    "updatedAt": "2026-12-05T11:29:15.919Z"
   },
   {
     "id": 5505,
@@ -26241,13 +26241,13 @@
     "sizeNotes": "Stood up to 3.0 m tall and weighed around 500 to 600 kg.",
     "sizeEstimate": "{\"length\":{\"value\":2.2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":3,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":550,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/d965ccb6-6d6c-47ed-a0db-ea9d3c2cac15/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/d965ccb6-6d6c-47ed-a0db-ea9d3c2cac15\",\"license\":\"CC BY\",\"credit\":\"Julio Garza\",\"taxon\":\"Dromornis stirtoni\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Screamers & Waterfowl (Anseriformes: Screamers, Magpie Geese & Ducks)\"],\"rationale\":\"Dromornithids are giant extinct Galloanserae allied with Anseriformes.\",\"sources\":[{\"title\":\"Handley, W. D., et al. (2016). Sexual dimorphism in the late Miocene mihirung Dromornis stirtoni (Aves: Dromornithidae) from the Alcoota Local Fauna of central Australia. Journal of Vertebrate Paleontology, 36(5).\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Dromornis_stirtoni\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Handley, W. D., et al. (2016). Sexual dimorphism in the late Miocene mihirung Dromornis stirtoni (Aves: Dromornithidae) from the Alcoota Local Fauna of central Australia. Journal of Vertebrate Paleontology, 36(5).\",\"url\":\"https://en.wikipedia.org/wiki/Dromornis_stirtoni\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.641Z",
-    "updatedAt": "2026-12-05T10:31:23.641Z"
+    "updatedAt": "2026-12-05T11:29:15.963Z"
   },
   {
     "id": 5506,
@@ -26271,13 +26271,13 @@
     "sizeNotes": "Total length ~3.3 m (carapace up to 2.86 m) and estimated mass over 1,100 kg.",
     "sizeEstimate": "{\"length\":{\"value\":3.3,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.9,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":1145,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/b8daba4a-be30-4fd6-9457-e9f868eef84c/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/b8daba4a-be30-4fd6-9457-e9f868eef84c\",\"license\":\"CC BY\",\"credit\":\"Roberto Díaz Sibaja\",\"taxon\":\"Stupendemys geographicus\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"South American River Turtles (Podocnemididae: Arrau Turtle)\"],\"rationale\":\"Stupendemys is a side-necked pleurodire turtle within Podocnemididae; the living Arrau turtle (Podocnemis expansa) is its closest extant relative.\",\"sources\":[{\"title\":\"Cadena, E.-A., et al. (2020). The anatomy, paleobiology, and evolutionary relationships of the largest extinct side-necked turtle. Science Advances, 6(7), eaay4593.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Stupendemys\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Cadena, E.-A., et al. (2020). The anatomy, paleobiology, and evolutionary relationships of the largest extinct side-necked turtle. Science Advances, 6(7), eaay4593.\",\"url\":\"https://en.wikipedia.org/wiki/Stupendemys\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.693Z",
-    "updatedAt": "2026-12-05T10:31:23.693Z"
+    "updatedAt": "2026-12-05T11:29:16.010Z"
   },
   {
     "id": 5507,
@@ -26301,13 +26301,13 @@
     "sizeNotes": "Dolphin-sized cetacean around 2.1 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":2.1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.6,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":200,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/38ac2ac7-861c-4fef-b42c-582c7b3a129d/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/38ac2ac7-861c-4fef-b42c-582c7b3a129d\",\"license\":\"CC BY\",\"credit\":\"Armin Reindl\",\"taxon\":\"Odobenocetops\",\"taxonMatch\":\"genus-level\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Narwhals & Belugas (Monodontidae)\",\"Oceanic Dolphins (Delphinidae)\"],\"rationale\":\"Odobenocetops is an odontocete cetacean closely related to Monodontidae (narwhals and belugas).\",\"sources\":[{\"title\":\"de Muizon, C. (1993). Walrus-like feeding adaptation in a new cetacean from the Pliocene of Peru. Nature, 365, 745-748.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Odobenocetops\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"de Muizon, C. (1993). Walrus-like feeding adaptation in a new cetacean from the Pliocene of Peru. Nature, 365, 745-748.\",\"url\":\"https://en.wikipedia.org/wiki/Odobenocetops\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.741Z",
-    "updatedAt": "2026-12-05T10:31:23.741Z"
+    "updatedAt": "2026-12-05T11:29:16.053Z"
   },
   {
     "id": 5508,
@@ -26331,13 +26331,13 @@
     "sizeNotes": "Measured around 2.5 to 3.0 m in total length.",
     "sizeEstimate": "{\"length\":{\"value\":2.7,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.85,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":250,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/87bec87a-3583-4f39-9edd-e969cb70bf44/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/87bec87a-3583-4f39-9edd-e969cb70bf44\",\"license\":\"CC BY\",\"credit\":\"Zimices (Julián Bayona)\",\"taxon\":\"Nothrotheriidae\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Sloths (Folivora: Bradypus & Choloepus)\",\"Anteaters (Vermilingua)\"],\"rationale\":\"Thalassocnus is a nothrotheriid ground sloth within Pilosa; living tree sloths and anteaters are its closest extant relatives.\",\"sources\":[{\"title\":\"Amson, E., et al. (2014). Bone microstructure and aquatic adaptation in the extinct marine sloth Thalassocnus. Proceedings of the Royal Society B, 281, 20140192.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Thalassocnus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Amson, E., et al. (2014). Bone microstructure and aquatic adaptation in the extinct marine sloth Thalassocnus. Proceedings of the Royal Society B, 281, 20140192.\",\"url\":\"https://en.wikipedia.org/wiki/Thalassocnus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.786Z",
-    "updatedAt": "2026-12-05T10:31:23.786Z"
+    "updatedAt": "2026-12-05T11:29:16.100Z"
   },
   {
     "id": 5509,
@@ -26361,13 +26361,13 @@
     "sizeNotes": "Stood around 2.0 to 2.5 m tall and weighed roughly 150 kg.",
     "sizeEstimate": "{\"length\":{\"value\":1.9,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":2.3,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":150,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/5fad3e3e-1b8d-44a6-b537-f06e3135c444/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/5fad3e3e-1b8d-44a6-b537-f06e3135c444\",\"license\":\"CC0 1.0 Universal Public Domain Dedication\",\"credit\":\"PhyloPic Contributor\",\"taxon\":\"Titanis walleri\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Seriemas (Cariamidae)\",\"Falcons & Parrots (Australaves)\"],\"rationale\":\"Phorusrhacids belong to Cariamiformes; the living South American seriemas (Cariamidae) are their closest extant relatives.\",\"sources\":[{\"title\":\"MacFadden, B. J., et al. (2007). Revised age of the late Neogene terror bird (Titanis) in North America during the Great American Interchange. Geology, 35(2), 123-126.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Titanis\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"MacFadden, B. J., et al. (2007). Revised age of the late Neogene terror bird (Titanis) in North America during the Great American Interchange. Geology, 35(2), 123-126.\",\"url\":\"https://en.wikipedia.org/wiki/Titanis\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.835Z",
-    "updatedAt": "2026-12-05T10:31:23.835Z"
+    "updatedAt": "2026-12-05T11:29:16.145Z"
   },
   {
     "id": 5510,
@@ -26391,13 +26391,13 @@
     "sizeNotes": "Stood 2.3 to 3.0 m at the shoulder and weighed 4.5 to 8 tonnes.",
     "sizeEstimate": "{\"length\":{\"value\":4.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":2.8,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":6000,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/d2148673-831c-431f-b8ee-8f30dba24d16/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/d2148673-831c-431f-b8ee-8f30dba24d16\",\"license\":\"CC BY\",\"credit\":\"Asier Larramendi\",\"taxon\":\"Mammut americanum\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": "Quaternary extinction",
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Elephants (Elephantidae: Asian & African Elephants)\"],\"rationale\":\"Mammutidae is an extinct proboscidean family; living elephants (Elephantidae) are its closest extant relatives.\",\"sources\":[{\"title\":\"Karpinski, E., et al. (2020). American mastodon mitochondrial genomes suggest multiple dispersal events in response to Pleistocene climate oscillations. Nature Communications, 11, 4048.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/American_mastodon\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Karpinski, E., et al. (2020). American mastodon mitochondrial genomes suggest multiple dispersal events in response to Pleistocene climate oscillations. Nature Communications, 11, 4048.\",\"url\":\"https://en.wikipedia.org/wiki/American_mastodon\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.881Z",
-    "updatedAt": "2026-12-05T10:31:23.881Z"
+    "updatedAt": "2026-12-05T11:29:16.196Z"
   },
   {
     "id": 5511,
@@ -26451,13 +26451,13 @@
     "sizeNotes": "Small early dinosaur measuring about 1.5 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":1.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.55,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":10,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/714874fa-9247-42bd-bcc9-9d10f1acad56/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/714874fa-9247-42bd-bcc9-9d10f1acad56\",\"license\":\"CC BY\",\"credit\":\"Ricardo N. Martinez & Oscar A. Alcober\",\"taxon\":\"Saturnaliidae\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Saturnalia is a basal saurischian dinosaur; living birds and crocodilians represent extant Archosauria.\",\"sources\":[{\"title\":\"Langer, M. C., et al. (1999). A sauropodomorph dinosaur from the Upper Triassic (Carnian) of southern Brazil. Comptes Rendus de l'Académie des Sciences, 329, 511-517.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Saturnalia_(dinosaur)\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Langer, M. C., et al. (1999). A sauropodomorph dinosaur from the Upper Triassic (Carnian) of southern Brazil. Comptes Rendus de l'Académie des Sciences, 329, 511-517.\",\"url\":\"https://en.wikipedia.org/wiki/Saturnalia_(dinosaur)\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.979Z",
-    "updatedAt": "2026-12-05T10:31:23.979Z"
+    "updatedAt": "2026-12-05T11:29:16.240Z"
   },
   {
     "id": 5513,
@@ -26481,13 +26481,13 @@
     "sizeNotes": "Estimated at ~10 m long, 4.0 m tall at the back, and ~12 tonnes.",
     "sizeEstimate": "{\"length\":{\"value\":10,\"unit\":\"m\",\"confidence\":\"estimated\"},\"height\":{\"value\":4,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":12000,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/bfa1d180-f843-4094-83a2-cea662944e3f/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/bfa1d180-f843-4094-83a2-cea662944e3f\",\"license\":\"CC BY\",\"credit\":\"Cy Marchant\",\"taxon\":\"Saurischia\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Ledumahadi is a lessemsaurid sauropodomorph dinosaur; living birds and crocodilians are its closest extant archosaur relatives.\",\"sources\":[{\"title\":\"McPhee, B. W., et al. (2018). A giant dinosaur from the earliest Jurassic of South Africa and the transition to quadrupedality in early sauropodomorphs. Current Biology, 28(19), 3143-3151.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Ledumahadi\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"McPhee, B. W., et al. (2018). A giant dinosaur from the earliest Jurassic of South Africa and the transition to quadrupedality in early sauropodomorphs. Current Biology, 28(19), 3143-3151.\",\"url\":\"https://en.wikipedia.org/wiki/Ledumahadi\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.027Z",
-    "updatedAt": "2026-12-05T10:31:24.027Z"
+    "updatedAt": "2026-12-05T11:29:16.285Z"
   },
   {
     "id": 5514,
@@ -26511,13 +26511,13 @@
     "sizeNotes": "Measured about 5.0 to 6.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":5.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":2.2,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":1800,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/bbf60edb-4f94-433c-b3e8-5e1dbee65c06/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/bbf60edb-4f94-433c-b3e8-5e1dbee65c06\",\"license\":\"CC BY-SA\",\"credit\":\"Connor Ashbridge\",\"taxon\":\"Stegosauridae\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Lexovisaurus is a stegosaurid ornithischian dinosaur; living birds and crocodilians represent extant Archosauria.\",\"sources\":[{\"title\":\"Maidment, S. C. R., et al. (2008). Systematics and phylogeny of Stegosauria (Dinosauria: Ornithischia). Journal of Systematic Palaeontology, 6(4), 367-407.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Lexovisaurus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Maidment, S. C. R., et al. (2008). Systematics and phylogeny of Stegosauria (Dinosauria: Ornithischia). Journal of Systematic Palaeontology, 6(4), 367-407.\",\"url\":\"https://en.wikipedia.org/wiki/Lexovisaurus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.076Z",
-    "updatedAt": "2026-12-05T10:31:24.076Z"
+    "updatedAt": "2026-12-05T11:29:16.328Z"
   },
   {
     "id": 5515,
@@ -26541,13 +26541,13 @@
     "sizeNotes": "Total length ~70 cm.",
     "sizeEstimate": "{\"length\":{\"value\":0.7,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.25,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":0.8,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/8c90fb70-ec89-4cc7-9675-8e6f034e8d02/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/8c90fb70-ec89-4cc7-9675-8e6f034e8d02\",\"license\":\"CC BY-SA\",\"credit\":\"Emily Willoughby\",\"taxon\":\"Tianyulong confuciusi\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Tianyulong is a heterodontosaurid ornithischian dinosaur; birds and crocodilians are its closest living archosaur relatives.\",\"sources\":[{\"title\":\"Zheng, X.-T., et al. (2009). An Early Cretaceous heterodontosaurid dinosaur with filamentous integumentary structures. Nature, 458(7236), 333-336.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Tianyulong\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Zheng, X.-T., et al. (2009). An Early Cretaceous heterodontosaurid dinosaur with filamentous integumentary structures. Nature, 458(7236), 333-336.\",\"url\":\"https://en.wikipedia.org/wiki/Tianyulong\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.125Z",
-    "updatedAt": "2026-12-05T10:31:24.125Z"
+    "updatedAt": "2026-12-05T11:29:16.372Z"
   },
   {
     "id": 5516,
@@ -26571,13 +26571,13 @@
     "sizeNotes": "Measured roughly 10 to 15 m in length and 15 to 20 tonnes.",
     "sizeEstimate": "{\"length\":{\"value\":12,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":5.5,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":15000,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/2d448563-aede-4a54-a061-7382551214dd/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/2d448563-aede-4a54-a061-7382551214dd\",\"license\":\"CC BY-SA\",\"credit\":\"DiBgd (modified by T. Michael Keesey)\",\"taxon\":\"Euhelopus zdanskyi\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Euhelopus is a somphospondylan sauropod dinosaur; living birds and crocodilians represent extant Archosauria.\",\"sources\":[{\"title\":\"Wilson, J. A., & Upchurch, P. (2009). Redescription and phylogenetic affinities of Euhelopus zdanskyi (Dinosauria: Sauropoda) from the Early Cretaceous of China. Journal of Systematic Palaeontology, 7(2), 199-239.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Euhelopus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Wilson, J. A., & Upchurch, P. (2009). Redescription and phylogenetic affinities of Euhelopus zdanskyi (Dinosauria: Sauropoda) from the Early Cretaceous of China. Journal of Systematic Palaeontology, 7(2), 199-239.\",\"url\":\"https://en.wikipedia.org/wiki/Euhelopus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.175Z",
-    "updatedAt": "2026-12-05T10:31:24.175Z"
+    "updatedAt": "2026-12-05T11:29:16.418Z"
   },
   {
     "id": 5517,
@@ -26601,13 +26601,13 @@
     "sizeNotes": "Small basal neoceratopsian around 1.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.4,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":3,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/1e8f0d85-cecf-49e9-8a3f-876d96b2929f/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/1e8f0d85-cecf-49e9-8a3f-876d96b2929f\",\"license\":\"CC0 1.0 Universal Public Domain Dedication\",\"credit\":\"Scott Hartman\",\"taxon\":\"Ornithischia\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Liaoceratops is a basal neoceratopsian ornithischian; living birds and crocodilians represent extant Archosauria.\",\"sources\":[{\"title\":\"Xu, X., et al. (2002). A basal ceratopsian with transitional features from the Early Cretaceous of northwestern China. Nature, 416(6878), 314-317.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Liaoceratops\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Xu, X., et al. (2002). A basal ceratopsian with transitional features from the Early Cretaceous of northwestern China. Nature, 416(6878), 314-317.\",\"url\":\"https://en.wikipedia.org/wiki/Liaoceratops\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.222Z",
-    "updatedAt": "2026-12-05T10:31:24.222Z"
+    "updatedAt": "2026-12-05T11:29:16.462Z"
   },
   {
     "id": 5518,
@@ -26631,13 +26631,13 @@
     "sizeNotes": "Measured 1.65 to 2.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":1.8,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.65,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":20,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/f9e142f8-a58b-43d7-b241-26a6f755e5b6/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/f9e142f8-a58b-43d7-b241-26a6f755e5b6\",\"license\":\"CC BY-SA\",\"credit\":\"Emily Willoughby\",\"taxon\":\"Tianyuraptor ostromi\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Zhenyuanlong is a dromaeosaurid maniraptoran theropod closely related to birds.\",\"sources\":[{\"title\":\"Lü, J., & Brusatte, S. L. (2015). A large, short-armed, winged dromaeosaurid (Dinosauria: Theropoda) from the Early Cretaceous of China and its implications for feather evolution. Scientific Reports, 5, 11775.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Zhenyuanlong\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Lü, J., & Brusatte, S. L. (2015). A large, short-armed, winged dromaeosaurid (Dinosauria: Theropoda) from the Early Cretaceous of China and its implications for feather evolution. Scientific Reports, 5, 11775.\",\"url\":\"https://en.wikipedia.org/wiki/Zhenyuanlong\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.272Z",
-    "updatedAt": "2026-12-05T10:31:24.272Z"
+    "updatedAt": "2026-12-05T11:29:16.505Z"
   },
   {
     "id": 5519,
@@ -26661,13 +26661,13 @@
     "sizeNotes": "Measured ~1.32 m in total length and weighed roughly 4 kg.",
     "sizeEstimate": "{\"length\":{\"value\":1.32,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.4,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":4,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/be5d1a4b-c6e8-4dbc-a8d6-0680abf886af/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/be5d1a4b-c6e8-4dbc-a8d6-0680abf886af\",\"license\":\"CC BY-SA\",\"credit\":\"Emily Willoughby\",\"taxon\":\"Changyuraptor yangi\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Changyuraptor is a microraptorine dromaeosaurid theropod closely related to Avialae.\",\"sources\":[{\"title\":\"Han, G., et al. (2014). A new raptorial dinosaur with exceptionally long feathering provides insights into dromaeosaurid flight performance. Nature Communications, 5, 4382.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Changyuraptor\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Han, G., et al. (2014). A new raptorial dinosaur with exceptionally long feathering provides insights into dromaeosaurid flight performance. Nature Communications, 5, 4382.\",\"url\":\"https://en.wikipedia.org/wiki/Changyuraptor\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.318Z",
-    "updatedAt": "2026-12-05T10:31:24.318Z"
+    "updatedAt": "2026-12-05T11:29:16.549Z"
   },
   {
     "id": 5520,
@@ -26691,13 +26691,13 @@
     "sizeNotes": "Raven-sized paravian around 70 cm long.",
     "sizeEstimate": "{\"length\":{\"value\":0.7,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.3,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":0.8,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/57de7754-0867-4dc1-a3bf-0fd39fa24604/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/57de7754-0867-4dc1-a3bf-0fd39fa24604\",\"license\":\"CC BY\",\"credit\":\"Will Toosey\",\"taxon\":\"Rahonavis ostromi\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": "K-Pg extinction",
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Rahonavis is an unenlagiine dromaeosaurid or basal avialan theropod closely related to modern birds.\",\"sources\":[{\"title\":\"Forster, C. A., et al. (1998). The theropod ancestry of birds: new evidence from the Late Cretaceous of Madagascar. Science, 279(5358), 1915-1919.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Rahonavis\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Forster, C. A., et al. (1998). The theropod ancestry of birds: new evidence from the Late Cretaceous of Madagascar. Science, 279(5358), 1915-1919.\",\"url\":\"https://en.wikipedia.org/wiki/Rahonavis\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.366Z",
-    "updatedAt": "2026-12-05T10:31:24.366Z"
+    "updatedAt": "2026-12-05T11:29:16.595Z"
   },
   {
     "id": 5521,
@@ -26721,13 +26721,13 @@
     "sizeNotes": "Measured roughly 2.7 to 3.0 m long and 20 to 40 kg.",
     "sizeEstimate": "{\"length\":{\"value\":2.8,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.9,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":30,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/ffea6e71-4e42-407f-917d-1bb840bca9b0/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/ffea6e71-4e42-407f-917d-1bb840bca9b0\",\"license\":\"CC BY\",\"credit\":\"Cy Marchant\",\"taxon\":\"Suskityrannus hazelae\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Suskityrannus is a mid-Cretaceous tyrannosauroid theropod; living birds and crocodilians represent extant Archosauria.\",\"sources\":[{\"title\":\"Nesbitt, S. J., et al. (2019). A mid-Cretaceous tyrannosauroid and the origin of North American end-Cretaceous dinosaur assemblages. Nature Ecology & Evolution, 3, 892-899.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Suskityrannus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Nesbitt, S. J., et al. (2019). A mid-Cretaceous tyrannosauroid and the origin of North American end-Cretaceous dinosaur assemblages. Nature Ecology & Evolution, 3, 892-899.\",\"url\":\"https://en.wikipedia.org/wiki/Suskityrannus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.417Z",
-    "updatedAt": "2026-12-05T10:31:24.417Z"
+    "updatedAt": "2026-12-05T11:29:16.647Z"
   },
   {
     "id": 5522,
@@ -26751,13 +26751,13 @@
     "sizeNotes": "Measured around 6.0 to 7.0 m long (known from subadult/adult remains) and ~1.5 tonnes.",
     "sizeEstimate": "{\"length\":{\"value\":6.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":2.2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":1500,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/05303fb9-b143-487f-8efa-43dd8238c08b/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/05303fb9-b143-487f-8efa-43dd8238c08b\",\"license\":\"CC BY\",\"credit\":\"Ivan Iofrida\",\"taxon\":\"Deinodontidae\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Teratophoneus is a tyrannosaurid theropod; living birds and crocodilians represent extant Archosauria.\",\"sources\":[{\"title\":\"Carr, T. D., et al. (2011). Evidence for high taxonomic and morphologic tyrannosauroid diversity in the Late Cretaceous (Late Campanian) of the American Southwest. Naturwissenschaften, 98, 241-246.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Teratophoneus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Carr, T. D., et al. (2011). Evidence for high taxonomic and morphologic tyrannosauroid diversity in the Late Cretaceous (Late Campanian) of the American Southwest. Naturwissenschaften, 98, 241-246.\",\"url\":\"https://en.wikipedia.org/wiki/Teratophoneus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.462Z",
-    "updatedAt": "2026-12-05T10:31:24.462Z"
+    "updatedAt": "2026-12-05T11:29:16.696Z"
   },
   {
     "id": 5523,
@@ -26781,13 +26781,13 @@
     "sizeNotes": "Reached roughly 9.0 m in length and 2.5 to 3.3 tonnes.",
     "sizeEstimate": "{\"length\":{\"value\":9,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":2.9,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":3000,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/24f28bcd-7f8f-48ad-8e98-13dd52a853c4/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/24f28bcd-7f8f-48ad-8e98-13dd52a853c4\",\"license\":\"CC0 1.0 Universal Public Domain Dedication\",\"credit\":\"Christopher Chávez\",\"taxon\":\"Bistahieversor sealeyi\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Bistahieversor is a eutyrannosaurian theropod; living birds and crocodilians represent extant Archosauria.\",\"sources\":[{\"title\":\"Carr, T. D., & Williamson, T. E. (2010). Bistahieversor sealeyi, gen. et sp. nov., a new tyrannosauroid from New Mexico and the origin of deep snouts in Tyrannosauroidea. Journal of Vertebrate Paleontology, 30(1), 1-16.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Bistahieversor\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Carr, T. D., & Williamson, T. E. (2010). Bistahieversor sealeyi, gen. et sp. nov., a new tyrannosauroid from New Mexico and the origin of deep snouts in Tyrannosauroidea. Journal of Vertebrate Paleontology, 30(1), 1-16.\",\"url\":\"https://en.wikipedia.org/wiki/Bistahieversor\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.508Z",
-    "updatedAt": "2026-12-05T10:31:24.508Z"
+    "updatedAt": "2026-12-05T11:29:16.744Z"
   },
   {
     "id": 5524,
@@ -26811,13 +26811,13 @@
     "sizeNotes": "Measured around 5.5 to 6.2 m in length and ~700 kg.",
     "sizeEstimate": "{\"length\":{\"value\":6,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":700,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/1b609fd9-9de2-4b06-95c4-7ee3bb7d0cf8/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/1b609fd9-9de2-4b06-95c4-7ee3bb7d0cf8\",\"license\":\"CC BY-SA\",\"credit\":\"Jack Mayer Wood\",\"taxon\":\"Aucasaurus garridoi\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Aucasaurus is a brachyrostran abelisaurid theropod; living birds and crocodilians represent extant Archosauria.\",\"sources\":[{\"title\":\"Coria, R. A., Chiappe, L. M., & Dingus, L. (2002). A new close relative of Carnotaurus sastrei Bonaparte 1985 (Theropoda: Abelisauridae) from the Late Cretaceous of Patagonia. Journal of Vertebrate Paleontology, 22(2), 460-465.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Aucasaurus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Coria, R. A., Chiappe, L. M., & Dingus, L. (2002). A new close relative of Carnotaurus sastrei Bonaparte 1985 (Theropoda: Abelisauridae) from the Late Cretaceous of Patagonia. Journal of Vertebrate Paleontology, 22(2), 460-465.\",\"url\":\"https://en.wikipedia.org/wiki/Aucasaurus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.554Z",
-    "updatedAt": "2026-12-05T10:31:24.554Z"
+    "updatedAt": "2026-12-05T11:29:16.789Z"
   },
   {
     "id": 5525,
@@ -26841,13 +26841,13 @@
     "sizeNotes": "Small oviraptorid measuring 1.3 to 1.5 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":1.4,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.7,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":12,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/101a8c21-5211-4f7f-b083-4f3373095a03/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/101a8c21-5211-4f7f-b083-4f3373095a03\",\"license\":\"CC BY\",\"credit\":\"Ivan Iofrida\",\"taxon\":\"Oviraptoridae\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Conchoraptor is an oviraptorid maniraptoran theropod; living birds are its closest extant relatives.\",\"sources\":[{\"title\":\"Barsbold, R. (1986). Raubdinosaurier Oviraptoren. In Vorobyeva, E. I. (ed.), Herpetological Studies in the Mongolian People's Republic.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Conchoraptor\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Barsbold, R. (1986). Raubdinosaurier Oviraptoren. In Vorobyeva, E. I. (ed.), Herpetological Studies in the Mongolian People's Republic.\",\"url\":\"https://en.wikipedia.org/wiki/Conchoraptor\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.604Z",
-    "updatedAt": "2026-12-05T10:31:24.604Z"
+    "updatedAt": "2026-12-05T11:29:16.834Z"
   },
   {
     "id": 5526,
@@ -26871,13 +26871,13 @@
     "sizeNotes": "Measured around 1.2 to 1.8 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":1.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.75,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":15,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/101a8c21-5211-4f7f-b083-4f3373095a03/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/101a8c21-5211-4f7f-b083-4f3373095a03\",\"license\":\"CC BY\",\"credit\":\"Ivan Iofrida\",\"taxon\":\"Oviraptoridae\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Khaan is an oviraptorid maniraptoran theropod closely related to crown Aves.\",\"sources\":[{\"title\":\"Clark, J. M., Norell, M. A., & Barsbold, R. (2001). Two new oviraptorids (Theropoda: Oviraptorosauria), Upper Cretaceous Djadokhta Formation, Ukhaa Tolgod, Mongolia. Journal of Vertebrate Paleontology, 21(2), 209-213.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Khaan\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Clark, J. M., Norell, M. A., & Barsbold, R. (2001). Two new oviraptorids (Theropoda: Oviraptorosauria), Upper Cretaceous Djadokhta Formation, Ukhaa Tolgod, Mongolia. Journal of Vertebrate Paleontology, 21(2), 209-213.\",\"url\":\"https://en.wikipedia.org/wiki/Khaan\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.652Z",
-    "updatedAt": "2026-12-05T10:31:24.652Z"
+    "updatedAt": "2026-12-05T11:29:16.878Z"
   },
   {
     "id": 5527,
@@ -26901,13 +26901,13 @@
     "sizeNotes": "Estimated at 26 to 30 m in length and roughly 30 to 40 tonnes.",
     "sizeEstimate": "{\"length\":{\"value\":28,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":8.5,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":38000,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/bfa1d180-f843-4094-83a2-cea662944e3f/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/bfa1d180-f843-4094-83a2-cea662944e3f\",\"license\":\"CC BY\",\"credit\":\"Cy Marchant\",\"taxon\":\"Saurischia\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Futalognkosaurus is a titanosaurian sauropod dinosaur; living birds and crocodilians represent extant Archosauria.\",\"sources\":[{\"title\":\"Calvo, J. O., et al. (2007). A new Cretaceous terrestrial ecosystem from Gondwana with the description of a new sauropod dinosaur. Anais da Academia Brasileira de Ciências, 79(3), 529-541.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Futalognkosaurus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Calvo, J. O., et al. (2007). A new Cretaceous terrestrial ecosystem from Gondwana with the description of a new sauropod dinosaur. Anais da Academia Brasileira de Ciências, 79(3), 529-541.\",\"url\":\"https://en.wikipedia.org/wiki/Futalognkosaurus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.699Z",
-    "updatedAt": "2026-12-05T10:31:24.699Z"
+    "updatedAt": "2026-12-05T11:29:16.920Z"
   },
   {
     "id": 5528,
@@ -26931,13 +26931,13 @@
     "sizeNotes": "Measured around 6.0 m in length and ~1.1 to 1.5 tonnes.",
     "sizeEstimate": "{\"length\":{\"value\":6,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":2.2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":1300,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/770003e8-9c6c-4e93-a868-961c5bd9dcbf/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/770003e8-9c6c-4e93-a868-961c5bd9dcbf\",\"license\":\"CC0 1.0 Universal Public Domain Dedication\",\"credit\":\"Olof Moleman\",\"taxon\":\"Bactrosaurus johnsoni\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Bactrosaurus is a basal hadrosauroid ornithischian; living birds and crocodilians represent extant Archosauria.\",\"sources\":[{\"title\":\"Godefroit, P., et al. (1998). A new species of the basal hadrosaurid dinosaur Bactrosaurus from the Upper Cretaceous of Inner Mongolia. Bulletin de l'Institut Royal des Sciences Naturelles de Belgique, 68.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Bactrosaurus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Godefroit, P., et al. (1998). A new species of the basal hadrosaurid dinosaur Bactrosaurus from the Upper Cretaceous of Inner Mongolia. Bulletin de l'Institut Royal des Sciences Naturelles de Belgique, 68.\",\"url\":\"https://en.wikipedia.org/wiki/Bactrosaurus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.747Z",
-    "updatedAt": "2026-12-05T10:31:24.747Z"
+    "updatedAt": "2026-12-05T11:29:16.967Z"
   },
   {
     "id": 5529,
@@ -26961,13 +26961,13 @@
     "sizeNotes": "Measured around 6.0 m in length and ~2.0 tonnes.",
     "sizeEstimate": "{\"length\":{\"value\":6,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":2.1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":2000,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/dd76c334-dc6c-4fa6-b50b-3743f319767f/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/dd76c334-dc6c-4fa6-b50b-3743f319767f\",\"license\":\"CC BY\",\"credit\":\"Montana Rosslyn\",\"taxon\":\"Medusaceratops lokii\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Medusaceratops is a centrosaurine ceratopsid ornithischian; living birds and crocodilians represent extant Archosauria.\",\"sources\":[{\"title\":\"Ryan, M. J., Russell, A. P., & Hartman, S. (2010). A new chasmosaurine ceratopsid from the Judith River Formation, Montana. In New Perspectives on Horned Dinosaurs, Indiana University Press.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Medusaceratops\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Ryan, M. J., Russell, A. P., & Hartman, S. (2010). A new chasmosaurine ceratopsid from the Judith River Formation, Montana. In New Perspectives on Horned Dinosaurs, Indiana University Press.\",\"url\":\"https://en.wikipedia.org/wiki/Medusaceratops\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.793Z",
-    "updatedAt": "2026-12-05T10:31:24.793Z"
+    "updatedAt": "2026-12-05T11:29:17.012Z"
   },
   {
     "id": 5530,
@@ -26991,13 +26991,13 @@
     "sizeNotes": "Measured roughly 4.0 to 4.5 m in length and ~650 kg.",
     "sizeEstimate": "{\"length\":{\"value\":4.2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.3,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":650,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/1e8f0d85-cecf-49e9-8a3f-876d96b2929f/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/1e8f0d85-cecf-49e9-8a3f-876d96b2929f\",\"license\":\"CC0 1.0 Universal Public Domain Dedication\",\"credit\":\"Scott Hartman\",\"taxon\":\"Ornithischia\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Hungarosaurus is a nodosaurid thyreophoran ornithischian; living birds and crocodilians represent extant Archosauria.\",\"sources\":[{\"title\":\"Ősi, A. (2005). Hungarosaurus tormai, a new ankylosaur (Dinosauria) from the Upper Cretaceous of Hungary. Journal of Vertebrate Paleontology, 25(2), 370-383.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Hungarosaurus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Ősi, A. (2005). Hungarosaurus tormai, a new ankylosaur (Dinosauria) from the Upper Cretaceous of Hungary. Journal of Vertebrate Paleontology, 25(2), 370-383.\",\"url\":\"https://en.wikipedia.org/wiki/Hungarosaurus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.838Z",
-    "updatedAt": "2026-12-05T10:31:24.838Z"
+    "updatedAt": "2026-12-05T11:29:17.069Z"
   },
   {
     "id": 5531,
@@ -27021,13 +27021,13 @@
     "sizeNotes": "Measured around 5.0 to 6.0 m in length and ~2.0 tonnes.",
     "sizeEstimate": "{\"length\":{\"value\":5.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":2000,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/5a4242bc-a4c5-46cd-87a9-a0c5edd60064/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/5a4242bc-a4c5-46cd-87a9-a0c5edd60064\",\"license\":\"CC BY\",\"credit\":\"Definitely NOT Dilophosaurus\",\"taxon\":\"Ankylosauridae\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Anodontosaurus is an ankylosaurid ornithischian dinosaur; living birds and crocodilians represent extant Archosauria.\",\"sources\":[{\"title\":\"Arbour, V. M., & Currie, P. J. (2013). Euoplocephalus tutus and the diversity of ankylosaurid dinosaurs in the Late Cretaceous of Alberta, Canada, and Montana, USA. PLOS ONE, 8(5), e62421.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Anodontosaurus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Arbour, V. M., & Currie, P. J. (2013). Euoplocephalus tutus and the diversity of ankylosaurid dinosaurs in the Late Cretaceous of Alberta, Canada, and Montana, USA. PLOS ONE, 8(5), e62421.\",\"url\":\"https://en.wikipedia.org/wiki/Anodontosaurus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.884Z",
-    "updatedAt": "2026-12-05T10:31:24.884Z"
+    "updatedAt": "2026-12-05T11:29:17.114Z"
   },
   {
     "id": 5532,
@@ -27051,13 +27051,13 @@
     "sizeNotes": "Wingspan estimated at 2.5 to 3.0 m; body length ~1.9 m.",
     "sizeEstimate": "{\"length\":{\"value\":1.9,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.5,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":8,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/e6aca110-95b1-4c48-85b1-72646825c44d/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/e6aca110-95b1-4c48-85b1-72646825c44d\",\"license\":\"CC BY\",\"credit\":\"Armin Reindl\",\"taxon\":\"Dearc sgiathanach\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Pterosaurs are ornithodiran archosaurs closely related to dinosaurs (including birds) and crocodilians.\",\"sources\":[{\"title\":\"Jagielska, N., et al. (2022). A skeleton from the Middle Jurassic of Scotland illuminates an earlier origin of large pterosaurs. Current Biology, 32(6), 1446-1453.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Dearc\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Jagielska, N., et al. (2022). A skeleton from the Middle Jurassic of Scotland illuminates an earlier origin of large pterosaurs. Current Biology, 32(6), 1446-1453.\",\"url\":\"https://en.wikipedia.org/wiki/Dearc\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.930Z",
-    "updatedAt": "2026-12-05T10:31:24.930Z"
+    "updatedAt": "2026-12-05T11:29:17.164Z"
   },
   {
     "id": 5533,
@@ -27081,13 +27081,13 @@
     "sizeNotes": "Tiny insectivorous pterosaur with a ~40 cm wingspan.",
     "sizeEstimate": "{\"length\":{\"value\":0.15,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.08,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":0.05,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/ae215480-9b55-45c0-b99e-2d72f3a8650b/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/ae215480-9b55-45c0-b99e-2d72f3a8650b\",\"license\":\"CC BY\",\"credit\":\"jack liddle\",\"taxon\":\"Anurognathidae\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Dendrorhynchoides is an anurognathid pterosaur within Avemetatarsalia (Archosauria).\",\"sources\":[{\"title\":\"Hone, D. W. E., & Lü, J. (2010). A new specimen of Dendrorhynchoides (Pterosauria: Anurognathidae) with a long tail and the evolution of the anurognathid tail. Acta Geoscientica Sinica, 31(S1).\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Dendrorhynchoides\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Hone, D. W. E., & Lü, J. (2010). A new specimen of Dendrorhynchoides (Pterosauria: Anurognathidae) with a long tail and the evolution of the anurognathid tail. Acta Geoscientica Sinica, 31(S1).\",\"url\":\"https://en.wikipedia.org/wiki/Dendrorhynchoides\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.975Z",
-    "updatedAt": "2026-12-05T10:31:24.975Z"
+    "updatedAt": "2026-12-05T11:29:17.209Z"
   },
   {
     "id": 5534,
@@ -27111,13 +27111,13 @@
     "sizeNotes": "Wingspan ranged from 65 cm in juveniles up to 2.35 m in adults.",
     "sizeEstimate": "{\"length\":{\"value\":1.1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.65,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":8,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/3393418a-9ae3-4c01-a4c5-53adddc8c860/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/3393418a-9ae3-4c01-a4c5-53adddc8c860\",\"license\":\"CC BY\",\"credit\":\"Gareth Monger\",\"taxon\":\"Tapejaridae\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Caiuajara is a tapejarid pterosaur within Ornithodira (Archosauria).\",\"sources\":[{\"title\":\"Manzig, P. C., et al. (2014). Discovery of a rare pterosaur bone bed in a Cretaceous desert with insights on ontogeny and behavior of flying reptiles. PLOS ONE, 9(8), e100005.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Caiuajara\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Manzig, P. C., et al. (2014). Discovery of a rare pterosaur bone bed in a Cretaceous desert with insights on ontogeny and behavior of flying reptiles. PLOS ONE, 9(8), e100005.\",\"url\":\"https://en.wikipedia.org/wiki/Caiuajara\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.021Z",
-    "updatedAt": "2026-12-05T10:31:25.021Z"
+    "updatedAt": "2026-12-05T11:29:17.267Z"
   },
   {
     "id": 5535,
@@ -27141,13 +27141,13 @@
     "sizeNotes": "Subadult wingspan ~5 m; giant adult neck vertebrae indicate ~10 m wingspan.",
     "sizeEstimate": "{\"length\":{\"value\":4.5,\"unit\":\"m\",\"confidence\":\"estimated\"},\"height\":{\"value\":4.8,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":220,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/1ae974b0-0e75-4767-aa7f-7f1da39cbe47/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/1ae974b0-0e75-4767-aa7f-7f1da39cbe47\",\"license\":\"CC BY\",\"credit\":\"jack liddle\",\"taxon\":\"Cryodrakon boreas\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Cryodrakon is an azhdarchid pterosaur within Ornithodira (Archosauria).\",\"sources\":[{\"title\":\"Hone, D. W. E., Habib, M. B., & Therrien, F. (2019). Cryodrakon boreas, gen. et sp. nov., a Late Cretaceous Canadian azhdarchid pterosaur. Journal of Vertebrate Paleontology, 39(3).\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Cryodrakon\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Hone, D. W. E., Habib, M. B., & Therrien, F. (2019). Cryodrakon boreas, gen. et sp. nov., a Late Cretaceous Canadian azhdarchid pterosaur. Journal of Vertebrate Paleontology, 39(3).\",\"url\":\"https://en.wikipedia.org/wiki/Cryodrakon\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.066Z",
-    "updatedAt": "2026-12-05T10:31:25.066Z"
+    "updatedAt": "2026-12-05T11:29:17.317Z"
   },
   {
     "id": 5536,
@@ -27171,13 +27171,13 @@
     "sizeNotes": "Medium-sized pterosaur with a 3.5 to 4.0 m wingspan.",
     "sizeEstimate": "{\"length\":{\"value\":1.5,\"unit\":\"m\",\"confidence\":\"estimated\"},\"height\":{\"value\":1.2,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":18,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/44c82592-4a98-4f54-bd0e-68d6fc236950/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/44c82592-4a98-4f54-bd0e-68d6fc236950\",\"license\":\"CC BY\",\"credit\":\"Cy Marchant\",\"taxon\":\"Pterosauria\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Bakonydraco is a Cretaceous azhdarchoid pterosaur within Archosauria.\",\"sources\":[{\"title\":\"Ősi, A., Weishampel, D. B., & Jianu, C. M. (2005). First evidence of azhdarchid pterosaurs from the Late Cretaceous of Hungary. Acta Palaeontologica Polonica, 50(4), 777-787.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Bakonydraco\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Ősi, A., Weishampel, D. B., & Jianu, C. M. (2005). First evidence of azhdarchid pterosaurs from the Late Cretaceous of Hungary. Acta Palaeontologica Polonica, 50(4), 777-787.\",\"url\":\"https://en.wikipedia.org/wiki/Bakonydraco\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.113Z",
-    "updatedAt": "2026-12-05T10:31:25.113Z"
+    "updatedAt": "2026-12-05T11:29:17.365Z"
   },
   {
     "id": 5537,
@@ -27201,13 +27201,13 @@
     "sizeNotes": "Wingspan estimated at 5.0 to 7.0 m.",
     "sizeEstimate": "{\"length\":{\"value\":2.5,\"unit\":\"m\",\"confidence\":\"estimated\"},\"height\":{\"value\":2.4,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":45,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/44c82592-4a98-4f54-bd0e-68d6fc236950/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/44c82592-4a98-4f54-bd0e-68d6fc236950\",\"license\":\"CC BY\",\"credit\":\"Cy Marchant\",\"taxon\":\"Pterosauria\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Birds (Neornithes)\",\"Crocodilians (Crocodylia)\"],\"rationale\":\"Aerotitan is an azhdarchid pterosaur within Ornithodira (Archosauria).\",\"sources\":[{\"title\":\"Novas, F. E., et al. (2012). First record of an azhdarchid pterosaur from the Late Cretaceous of South America. Cretaceous Research, 38, 128-133.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Aerotitan\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Novas, F. E., et al. (2012). First record of an azhdarchid pterosaur from the Late Cretaceous of South America. Cretaceous Research, 38, 128-133.\",\"url\":\"https://en.wikipedia.org/wiki/Aerotitan\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.160Z",
-    "updatedAt": "2026-12-05T10:31:25.160Z"
+    "updatedAt": "2026-12-05T11:29:17.412Z"
   },
   {
     "id": 5538,
@@ -27231,13 +27231,13 @@
     "sizeNotes": "Small marine reptile measuring 15 to 30 cm in length.",
     "sizeEstimate": "{\"length\":{\"value\":0.28,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.05,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":0.2,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/d2acf3a6-3474-4ab5-ac95-6a2aaeaf56c7/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/d2acf3a6-3474-4ab5-ac95-6a2aaeaf56c7\",\"license\":\"CC0 1.0 Universal Public Domain Dedication\",\"credit\":\"Jonathan Pople\",\"taxon\":\"Keichousaurus hui\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Turtles (Testudines)\",\"Lizards, Snakes & Tuatara (Lepidosauria)\"],\"rationale\":\"Keichousaurus is a pachypleurosaur sauropterygian reptile; turtles and lepidosaurs represent living diapsid relatives.\",\"sources\":[{\"title\":\"Cheng, Y.-N., Wu, X.-C., & Ji, Q. (2004). Triassic marine reptiles gave birth to live young. Nature, 432, 383-386.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Keichousaurus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Cheng, Y.-N., Wu, X.-C., & Ji, Q. (2004). Triassic marine reptiles gave birth to live young. Nature, 432, 383-386.\",\"url\":\"https://en.wikipedia.org/wiki/Keichousaurus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.205Z",
-    "updatedAt": "2026-12-05T10:31:25.205Z"
+    "updatedAt": "2026-12-05T11:29:17.455Z"
   },
   {
     "id": 5539,
@@ -27261,13 +27261,13 @@
     "sizeNotes": "Measured around 2.75 to 3.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":2.8,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":150,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/a57b8ba8-df17-4421-8bd7-f9ecbb3145c7/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/a57b8ba8-df17-4421-8bd7-f9ecbb3145c7\",\"license\":\"CC BY\",\"credit\":\"Cy Marchant\",\"taxon\":\"Atopodentatus unicus\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Turtles (Testudines)\",\"Lizards, Snakes & Tuatara (Lepidosauria)\"],\"rationale\":\"Atopodentatus is a basal sauropterygian marine reptile within Sauria.\",\"sources\":[{\"title\":\"Chun, L., et al. (2016). The earliest herbivorous marine reptile and its remarkable jaw apparatus. Science Advances, 2(5), e1501659.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Atopodentatus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Chun, L., et al. (2016). The earliest herbivorous marine reptile and its remarkable jaw apparatus. Science Advances, 2(5), e1501659.\",\"url\":\"https://en.wikipedia.org/wiki/Atopodentatus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.251Z",
-    "updatedAt": "2026-12-05T10:31:25.251Z"
+    "updatedAt": "2026-12-05T11:29:17.501Z"
   },
   {
     "id": 5540,
@@ -27291,13 +27291,13 @@
     "sizeNotes": "Measured around 5.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.9,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":800,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/421e3fc4-176b-4f15-a63b-14933722788c/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/421e3fc4-176b-4f15-a63b-14933722788c\",\"license\":\"CC BY\",\"credit\":\"Will Toosey\",\"taxon\":\"Attenborosaurus conybeari\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Turtles (Testudines)\",\"Lizards, Snakes & Tuatara (Lepidosauria)\"],\"rationale\":\"Attenborosaurus is an early Jurassic basal pliosaurid plesiosaur within Sauropterygia.\",\"sources\":[{\"title\":\"Bakker, R. T. (1993). Plesiosaur extinction cycles—events that mark the beginning, middle and end of the Cretaceous. Geological Association of Canada Special Paper, 39.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Attenborosaurus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Bakker, R. T. (1993). Plesiosaur extinction cycles—events that mark the beginning, middle and end of the Cretaceous. Geological Association of Canada Special Paper, 39.\",\"url\":\"https://en.wikipedia.org/wiki/Attenborosaurus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.300Z",
-    "updatedAt": "2026-12-05T10:31:25.300Z"
+    "updatedAt": "2026-12-05T11:29:17.547Z"
   },
   {
     "id": 5541,
@@ -27321,13 +27321,13 @@
     "sizeNotes": "Measured about 5.2 to 6.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":5.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":900,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/40db43fb-581f-4743-8c79-bec7ff2ced43/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/40db43fb-581f-4743-8c79-bec7ff2ced43\",\"license\":\"CC BY\",\"credit\":\"Scott Hartman\",\"taxon\":\"Plesiosauria\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Turtles (Testudines)\",\"Lizards, Snakes & Tuatara (Lepidosauria)\"],\"rationale\":\"Muraenosaurus is a cryptoclidid plesiosaur within Sauropterygia.\",\"sources\":[{\"title\":\"Andrews, C. W. (1910). A Descriptive Catalogue of the Marine Reptiles of the Oxford Clay, Part I. British Museum (Natural History).\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Muraenosaurus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Andrews, C. W. (1910). A Descriptive Catalogue of the Marine Reptiles of the Oxford Clay, Part I. British Museum (Natural History).\",\"url\":\"https://en.wikipedia.org/wiki/Muraenosaurus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.349Z",
-    "updatedAt": "2026-12-05T10:31:25.349Z"
+    "updatedAt": "2026-12-05T11:29:17.595Z"
   },
   {
     "id": 5542,
@@ -27351,13 +27351,13 @@
     "sizeNotes": "Measured up to 7.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":7,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.5,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":2000,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/06970367-6deb-419d-a0b5-5a8c64527e68/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/06970367-6deb-419d-a0b5-5a8c64527e68\",\"license\":\"CC BY\",\"credit\":\"Russell Engelman (modified from McGowan and Motani 2003)\",\"taxon\":\"Ophthalmosauridae\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Reptiles (Sauropsida: Turtles, Lepidosaurs & Archosaurs)\"],\"rationale\":\"Platypterygius is a derived ophthalmosaurid ichthyosaur within Diapsida.\",\"sources\":[{\"title\":\"Kear, B. P., Boles, W. E., & Smith, E. T. (2003). Unusual gut contents in a Cretaceous ichthyosaur. Proceedings of the Royal Society B, 270(S2), S206-S208.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Platypterygius\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Kear, B. P., Boles, W. E., & Smith, E. T. (2003). Unusual gut contents in a Cretaceous ichthyosaur. Proceedings of the Royal Society B, 270(S2), S206-S208.\",\"url\":\"https://en.wikipedia.org/wiki/Platypterygius\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.396Z",
-    "updatedAt": "2026-12-05T10:31:25.396Z"
+    "updatedAt": "2026-12-05T11:29:17.789Z"
   },
   {
     "id": 5543,
@@ -27381,13 +27381,13 @@
     "sizeNotes": "Measured 8.5 to 10.0 m in total length.",
     "sizeEstimate": "{\"length\":{\"value\":9,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.8,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":7000,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/421e3fc4-176b-4f15-a63b-14933722788c/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/421e3fc4-176b-4f15-a63b-14933722788c\",\"license\":\"CC BY\",\"credit\":\"Will Toosey\",\"taxon\":\"Pliosauridae\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Turtles (Testudines)\",\"Lizards, Snakes & Tuatara (Lepidosauria)\"],\"rationale\":\"Brachauchenius is a brachauchenine pliosaurid plesiosaur within Sauropterygia.\",\"sources\":[{\"title\":\"Albright, L. B., III, Gillette, D. D., & Titus, A. L. (2007). Plesiosaurs from the Upper Cretaceous (Cenomanian–Turonian) Tropic Shale of southern Utah, Part 1: New records of the pliosaur Brachauchenius lucasi. Journal of Vertebrate Paleontology, 27(1), 31-40.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Brachauchenius\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Albright, L. B., III, Gillette, D. D., & Titus, A. L. (2007). Plesiosaurs from the Upper Cretaceous (Cenomanian–Turonian) Tropic Shale of southern Utah, Part 1: New records of the pliosaur Brachauchenius lucasi. Journal of Vertebrate Paleontology, 27(1), 31-40.\",\"url\":\"https://en.wikipedia.org/wiki/Brachauchenius\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.441Z",
-    "updatedAt": "2026-12-05T10:31:25.441Z"
+    "updatedAt": "2026-12-05T11:29:17.835Z"
   },
   {
     "id": 5544,
@@ -27411,13 +27411,13 @@
     "sizeNotes": "Estimated at 6.0 to 9.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":8,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.7,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":6000,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/421e3fc4-176b-4f15-a63b-14933722788c/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/421e3fc4-176b-4f15-a63b-14933722788c\",\"license\":\"CC BY\",\"credit\":\"Will Toosey\",\"taxon\":\"Pliosauridae\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Turtles (Testudines)\",\"Lizards, Snakes & Tuatara (Lepidosauria)\"],\"rationale\":\"Megacephalosaurus is a brachauchenine pliosaurid plesiosaur within Sauropterygia.\",\"sources\":[{\"title\":\"Schumacher, B. A., Carpenter, K., & Everhart, M. J. (2013). A new Cretaceous pliosaurid (Reptilia, Plesiosauria) from the Carlile Shale (Middle Turonian) of Russell County, Kansas. Journal of Vertebrate Paleontology, 33(3), 613-628.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Megacephalosaurus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Schumacher, B. A., Carpenter, K., & Everhart, M. J. (2013). A new Cretaceous pliosaurid (Reptilia, Plesiosauria) from the Carlile Shale (Middle Turonian) of Russell County, Kansas. Journal of Vertebrate Paleontology, 33(3), 613-628.\",\"url\":\"https://en.wikipedia.org/wiki/Megacephalosaurus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.486Z",
-    "updatedAt": "2026-12-05T10:31:25.486Z"
+    "updatedAt": "2026-12-05T11:29:17.882Z"
   },
   {
     "id": 5545,
@@ -27441,13 +27441,13 @@
     "sizeNotes": "Measured around 3.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":3,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.65,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":250,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/59ce4fbe-6a78-42cd-b168-fb03cf8d176d/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/59ce4fbe-6a78-42cd-b168-fb03cf8d176d\",\"license\":\"CC0 1.0 Universal Public Domain Dedication\",\"credit\":\"Arthur S. Brum\",\"taxon\":\"Polycotylidae\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Turtles (Testudines)\",\"Lizards, Snakes & Tuatara (Lepidosauria)\"],\"rationale\":\"Trinacromerum is a polycotylid plesiosaur within Sauropterygia.\",\"sources\":[{\"title\":\"O'Keefe, F. R. (2001). A cladistic analysis and taxonomic revision of the Plesiosauria (Reptilia: Sauropterygia). Acta Zoologica Fennica, 213.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Trinacromerum\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"O'Keefe, F. R. (2001). A cladistic analysis and taxonomic revision of the Plesiosauria (Reptilia: Sauropterygia). Acta Zoologica Fennica, 213.\",\"url\":\"https://en.wikipedia.org/wiki/Trinacromerum\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.532Z",
-    "updatedAt": "2026-12-05T10:31:25.532Z"
+    "updatedAt": "2026-12-05T11:29:17.934Z"
   },
   {
     "id": 5546,
@@ -27471,13 +27471,13 @@
     "sizeNotes": "Adults measured around 4.7 to 5.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":4.8,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.95,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":700,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/59ce4fbe-6a78-42cd-b168-fb03cf8d176d/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/59ce4fbe-6a78-42cd-b168-fb03cf8d176d\",\"license\":\"CC0 1.0 Universal Public Domain Dedication\",\"credit\":\"Arthur S. Brum\",\"taxon\":\"Polycotylidae\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Turtles (Testudines)\",\"Lizards, Snakes & Tuatara (Lepidosauria)\"],\"rationale\":\"Polycotylus is a polycotylid plesiosaur within Sauropterygia.\",\"sources\":[{\"title\":\"O'Keefe, F. R., & Chiappe, L. M. (2011). Viviparity and K-selected life history in a Mesozoic marine plesiosaur (Reptilia, Sauropterygia). Science, 333(6044), 870-873.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Polycotylus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"O'Keefe, F. R., & Chiappe, L. M. (2011). Viviparity and K-selected life history in a Mesozoic marine plesiosaur (Reptilia, Sauropterygia). Science, 333(6044), 870-873.\",\"url\":\"https://en.wikipedia.org/wiki/Polycotylus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.578Z",
-    "updatedAt": "2026-12-05T10:31:25.578Z"
+    "updatedAt": "2026-12-05T11:29:17.979Z"
   },
   {
     "id": 5547,
@@ -27501,13 +27501,13 @@
     "sizeNotes": "Measured around 10.8 m in total length.",
     "sizeEstimate": "{\"length\":{\"value\":10.8,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.8,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":3500,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/89ef48b6-76e5-48cd-96d0-d6f5be3100e8/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/89ef48b6-76e5-48cd-96d0-d6f5be3100e8\",\"license\":\"CC BY\",\"credit\":\"Chris Forbes\",\"taxon\":\"Elasmosauridae\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Turtles (Testudines)\",\"Lizards, Snakes & Tuatara (Lepidosauria)\"],\"rationale\":\"Thalassomedon is an elasmosaurid plesiosaur within Sauropterygia.\",\"sources\":[{\"title\":\"Welles, S. P. (1943). Elasmosaurid plesiosaurs with description of new material from California and Colorado. Memoirs of the University of California, 13(3), 125-254.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Thalassomedon\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Welles, S. P. (1943). Elasmosaurid plesiosaurs with description of new material from California and Colorado. Memoirs of the University of California, 13(3), 125-254.\",\"url\":\"https://en.wikipedia.org/wiki/Thalassomedon\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.625Z",
-    "updatedAt": "2026-12-05T10:31:25.625Z"
+    "updatedAt": "2026-12-05T11:29:18.022Z"
   },
   {
     "id": 5548,
@@ -27531,13 +27531,13 @@
     "sizeNotes": "Measured roughly 7.8 to 8.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":8,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.4,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":2000,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/89ef48b6-76e5-48cd-96d0-d6f5be3100e8/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/89ef48b6-76e5-48cd-96d0-d6f5be3100e8\",\"license\":\"CC BY\",\"credit\":\"Chris Forbes\",\"taxon\":\"Elasmosauridae\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": "K-Pg extinction",
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Turtles (Testudines)\",\"Lizards, Snakes & Tuatara (Lepidosauria)\"],\"rationale\":\"Hydrotherosaurus is an elasmosaurid plesiosaur within Sauropterygia.\",\"sources\":[{\"title\":\"Welles, S. P. (1943). Elasmosaurid plesiosaurs with description of new material from California and Colorado. Memoirs of the University of California, 13(3).\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Hydrotherosaurus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Welles, S. P. (1943). Elasmosaurid plesiosaurs with description of new material from California and Colorado. Memoirs of the University of California, 13(3).\",\"url\":\"https://en.wikipedia.org/wiki/Hydrotherosaurus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.672Z",
-    "updatedAt": "2026-12-05T10:31:25.672Z"
+    "updatedAt": "2026-12-05T11:29:18.065Z"
   },
   {
     "id": 5549,
@@ -27561,13 +27561,13 @@
     "sizeNotes": "Measured around 6.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":6,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":1000,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/5d6d9f55-3d55-4f9b-ad95-e07bad213d1e/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/5d6d9f55-3d55-4f9b-ad95-e07bad213d1e\",\"license\":\"CC BY-SA\",\"credit\":\"Dmitry Bogdanov (original drawing)\",\"taxon\":\"Mosasauridae\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Monitor Lizards (Varanidae)\",\"Snakes (Serpentes)\",\"Iguanians (Iguania)\"],\"rationale\":\"Mosasaurs are marine squamate reptiles; modern monitor lizards and snakes are their closest extant relatives.\",\"sources\":[{\"title\":\"Russell, D. A. (1975). A new species of Globidens from South Dakota, and a review of globidentine mosasaurs. Fieldiana Geology, 33(13), 235-256.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Globidens\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Russell, D. A. (1975). A new species of Globidens from South Dakota, and a review of globidentine mosasaurs. Fieldiana Geology, 33(13), 235-256.\",\"url\":\"https://en.wikipedia.org/wiki/Globidens\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.721Z",
-    "updatedAt": "2026-12-05T10:31:25.721Z"
+    "updatedAt": "2026-12-05T11:29:18.114Z"
   },
   {
     "id": 5550,
@@ -27591,13 +27591,13 @@
     "sizeNotes": "Measured around 7.0 to 10.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":8,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.3,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":2500,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/b20f473b-03a1-4267-a9b6-879022456f7d/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/b20f473b-03a1-4267-a9b6-879022456f7d\",\"license\":\"CC BY\",\"credit\":\"Craig Dylke\",\"taxon\":\"Taniwhasaurus\",\"taxonMatch\":\"genus-level\"}",
     "extinctionEvent": "K-Pg extinction",
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Monitor Lizards (Varanidae)\",\"Snakes (Serpentes)\"],\"rationale\":\"Taniwhasaurus is a tylosaurine mosasaurid squamate closely related to living monitor lizards and snakes.\",\"sources\":[{\"title\":\"Caldwell, M. W., et al. (2005). Redescriptions of Taniwhasaurus oweni (Mosasauridae, Squamata) from the Late Cretaceous of New Zealand. Journal of Vertebrate Paleontology, 25(3).\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Taniwhasaurus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Caldwell, M. W., et al. (2005). Redescriptions of Taniwhasaurus oweni (Mosasauridae, Squamata) from the Late Cretaceous of New Zealand. Journal of Vertebrate Paleontology, 25(3).\",\"url\":\"https://en.wikipedia.org/wiki/Taniwhasaurus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.768Z",
-    "updatedAt": "2026-12-05T10:31:25.768Z"
+    "updatedAt": "2026-12-05T11:29:18.163Z"
   },
   {
     "id": 5551,
@@ -27621,13 +27621,13 @@
     "sizeNotes": "Measured 2.0 to 3.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":2.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.6,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":90,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/2f52370e-b3db-461f-809b-b47f494d6440/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/2f52370e-b3db-461f-809b-b47f494d6440\",\"license\":\"CC0 1.0 Universal Public Domain Dedication\",\"credit\":\"PhyloPic Contributor\",\"taxon\":\"Pachycormidae\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Ray-Finned Fishes (Neopterygii: Bowfins, Gars & Teleosts)\"],\"rationale\":\"Pachycormiforms are stem-teleost or basal neopterygian ray-finned fishes.\",\"sources\":[{\"title\":\"Friedman, M., et al. (2010). 100-million-year dynasty of giant planktivorous bony fishes in the Mesozoic seas. Science, 327(5968), 990-993.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Protosphyraena\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Friedman, M., et al. (2010). 100-million-year dynasty of giant planktivorous bony fishes in the Mesozoic seas. Science, 327(5968), 990-993.\",\"url\":\"https://en.wikipedia.org/wiki/Protosphyraena\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.814Z",
-    "updatedAt": "2026-12-05T10:31:25.814Z"
+    "updatedAt": "2026-12-05T11:29:18.207Z"
   },
   {
     "id": 5552,
@@ -27651,13 +27651,13 @@
     "sizeNotes": "Typically 1.0 to 1.5 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":1.3,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.28,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":12,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/00ae8a88-2582-4fef-918b-22edaf5dc178/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/00ae8a88-2582-4fef-918b-22edaf5dc178\",\"license\":\"CC0 1.0 Universal Public Domain Dedication\",\"credit\":\"Craig Dylke\",\"taxon\":\"Enchodus\",\"taxonMatch\":\"genus-level\"}",
     "extinctionEvent": "K-Pg extinction",
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Lancetfishes & Lizardfishes (Aulopiformes)\"],\"rationale\":\"Enchodus is an extinct marine teleost within Aulopiformes.\",\"sources\":[{\"title\":\"Goody, P. C. (1976). Enchodus (Teleostei: Enchodontidae) from the Upper Cretaceous Pierre Shale of Wyoming and South Dakota. Palaeontographica Abteilung A, 152.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Enchodus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Goody, P. C. (1976). Enchodus (Teleostei: Enchodontidae) from the Upper Cretaceous Pierre Shale of Wyoming and South Dakota. Palaeontographica Abteilung A, 152.\",\"url\":\"https://en.wikipedia.org/wiki/Enchodus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.862Z",
-    "updatedAt": "2026-12-05T10:31:25.862Z"
+    "updatedAt": "2026-12-05T11:29:18.251Z"
   },
   {
     "id": 5553,
@@ -27681,13 +27681,13 @@
     "sizeNotes": "Measured around 5.0 to 6.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":5.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.2,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":900,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/dd5306a0-2f44-41c9-84be-28340eb76887/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/dd5306a0-2f44-41c9-84be-28340eb76887\",\"license\":\"CC BY\",\"credit\":\"Gareth Monger\",\"taxon\":\"Bonnerichthys gladius\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Ray-Finned Fishes (Neopterygii: Bowfins, Gars & Teleosts)\"],\"rationale\":\"Bonnerichthys is a giant suspension-feeding pachycormiform fish within Actinopterygii.\",\"sources\":[{\"title\":\"Friedman, M., et al. (2010). 100-million-year dynasty of giant planktivorous bony fishes in the Mesozoic seas. Science, 327(5968), 990-993.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Bonnerichthys\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Friedman, M., et al. (2010). 100-million-year dynasty of giant planktivorous bony fishes in the Mesozoic seas. Science, 327(5968), 990-993.\",\"url\":\"https://en.wikipedia.org/wiki/Bonnerichthys\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.910Z",
-    "updatedAt": "2026-12-05T10:31:25.910Z"
+    "updatedAt": "2026-12-05T11:29:18.297Z"
   },
   {
     "id": 5554,
@@ -27711,13 +27711,13 @@
     "sizeNotes": "Shell diameter up to 1.8–2.55 m; estimated mass ~1,455 kg in life.",
     "sizeEstimate": "{\"length\":{\"value\":2.55,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":2.55,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":1450,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/217ae837-3e0d-4033-bea5-c18c48b67cab/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/217ae837-3e0d-4033-bea5-c18c48b67cab\",\"license\":\"CC BY-SA\",\"credit\":\"Neale Monks\",\"taxon\":\"Ammonitida\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Coleoids (Squids, Octopuses & Cuttlefish)\",\"Nautiluses (Nautilida)\"],\"rationale\":\"Ammonites are extinct cephalopod mollusks more closely related to modern coleoids than to nautiluses.\",\"sources\":[{\"title\":\"Ifrim, C., et al. (2021). Ontogeny, evolution and palaeogeographic distribution of the world's largest ammonite Parapuzosia (P.) seppenradensis. PLOS ONE, 16(11), e0258510.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Parapuzosia_seppenradensis\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Ifrim, C., et al. (2021). Ontogeny, evolution and palaeogeographic distribution of the world's largest ammonite Parapuzosia (P.) seppenradensis. PLOS ONE, 16(11), e0258510.\",\"url\":\"https://en.wikipedia.org/wiki/Parapuzosia_seppenradensis\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.958Z",
-    "updatedAt": "2026-12-05T10:31:25.958Z"
+    "updatedAt": "2026-12-05T11:29:18.340Z"
   },
   {
     "id": 5555,
@@ -27741,13 +27741,13 @@
     "sizeNotes": "Measured about 2.6 m in length and ~280–390 kg.",
     "sizeEstimate": "{\"length\":{\"value\":2.6,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.7,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":320,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/93276321-eb5f-4df7-86f2-9e6d7e6adf4c/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/93276321-eb5f-4df7-86f2-9e6d7e6adf4c\",\"license\":\"CC BY-SA\",\"credit\":\"Nobu Tamura\",\"taxon\":\"Maiacetus inuus\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Whales & Dolphins (Cetacea)\",\"Hippopotamuses (Hippopotamidae)\"],\"rationale\":\"Maiacetus is a protocetid archaeocete whale within Cetartiodactyla (Artiodactyla).\",\"sources\":[{\"title\":\"Gingerich, P. D., et al. (2009). New protocetid whale from the middle Eocene of Pakistan: birth on land, precocial development, and sexual dimorphism. PLOS ONE, 4(2), e4366.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Maiacetus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Gingerich, P. D., et al. (2009). New protocetid whale from the middle Eocene of Pakistan: birth on land, precocial development, and sexual dimorphism. PLOS ONE, 4(2), e4366.\",\"url\":\"https://en.wikipedia.org/wiki/Maiacetus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:26.004Z",
-    "updatedAt": "2026-12-05T10:31:26.004Z"
+    "updatedAt": "2026-12-05T11:29:18.385Z"
   },
   {
     "id": 5556,
@@ -27771,13 +27771,13 @@
     "sizeNotes": "Measured roughly 2.5 to 3.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":2.7,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.75,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":400,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/423cece7-2723-4a11-82a2-98206aa255c6/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/423cece7-2723-4a11-82a2-98206aa255c6\",\"license\":\"CC BY\",\"credit\":\"Nobu Tamura (vectorized by T. Michael Keesey)\",\"taxon\":\"Rodhocetus kasrani\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Whales & Dolphins (Cetacea)\",\"Hippopotamuses (Hippopotamidae)\"],\"rationale\":\"Rodhocetus is a protocetid archaeocete whale within Artiodactyla.\",\"sources\":[{\"title\":\"Gingerich, P. D., et al. (2001). Origin of whales from early artiodactyls: hands and feet of Eocene Protocetidae from Pakistan. Science, 293(5538), 2239-2242.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Rodhocetus\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Gingerich, P. D., et al. (2001). Origin of whales from early artiodactyls: hands and feet of Eocene Protocetidae from Pakistan. Science, 293(5538), 2239-2242.\",\"url\":\"https://en.wikipedia.org/wiki/Rodhocetus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:26.050Z",
-    "updatedAt": "2026-12-05T10:31:26.050Z"
+    "updatedAt": "2026-12-05T11:29:18.430Z"
   },
   {
     "id": 5557,
@@ -27801,13 +27801,13 @@
     "sizeNotes": "Measured around 6.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":6,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":1500,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/534e9b5c-330b-4944-91dd-86b25276a67d/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/534e9b5c-330b-4944-91dd-86b25276a67d\",\"license\":\"CC BY\",\"credit\":\"Michael Tripoli\",\"taxon\":\"Basilosauridae\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Living Whales & Dolphins (Cetacea)\",\"Hippopotamuses (Hippopotamidae)\"],\"rationale\":\"Zygorhiza is a basilosaurid pelagecete whale closely bracketing crown Cetacea.\",\"sources\":[{\"title\":\"Kellogg, R. (1936). A review of the Archaeoceti. Carnegie Institution of Washington Publication, 482.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Zygorhiza\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Kellogg, R. (1936). A review of the Archaeoceti. Carnegie Institution of Washington Publication, 482.\",\"url\":\"https://en.wikipedia.org/wiki/Zygorhiza\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:26.101Z",
-    "updatedAt": "2026-12-05T10:31:26.101Z"
+    "updatedAt": "2026-12-05T11:29:18.475Z"
   },
   {
     "id": 5558,
@@ -27831,13 +27831,13 @@
     "sizeNotes": "Stood around 1.5 m tall.",
     "sizeEstimate": "{\"length\":{\"value\":1.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":65,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/98a393bd-66cc-456a-a893-cc29133ff97a/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/98a393bd-66cc-456a-a893-cc29133ff97a\",\"license\":\"CC BY\",\"credit\":\"Michael Tripoli\",\"taxon\":\"pan-Spheniscidae\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Penguins (Spheniscidae)\",\"Albatrosses & Petrels (Procellariiformes)\"],\"rationale\":\"Icadyptes is a stem-penguin within Sphenisciformes.\",\"sources\":[{\"title\":\"Clarke, J. A., et al. (2007). Paleogene equatorial penguins challenge the proposed relationship between biogeography, diversity, and Cenozoic climate change. PNAS, 104(28), 11545-11550.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Icadyptes\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Clarke, J. A., et al. (2007). Paleogene equatorial penguins challenge the proposed relationship between biogeography, diversity, and Cenozoic climate change. PNAS, 104(28), 11545-11550.\",\"url\":\"https://en.wikipedia.org/wiki/Icadyptes\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:26.147Z",
-    "updatedAt": "2026-12-05T10:31:26.147Z"
+    "updatedAt": "2026-12-05T11:29:18.523Z"
   },
   {
     "id": 5559,
@@ -27861,13 +27861,13 @@
     "sizeNotes": "Measured approximately 7.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":7,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.5,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":4500,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/7477b80a-c2a4-4044-8e20-f20377e3ffff/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/7477b80a-c2a4-4044-8e20-f20377e3ffff\",\"license\":\"CC BY\",\"credit\":\"SeismicShrimp\",\"taxon\":\"Physeteroidea\",\"taxonMatch\":\"generic approximation, not species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Sperm Whale (Physeter macrocephalus)\",\"Pygmy & Dwarf Sperm Whales (Kogia)\"],\"rationale\":\"Brygmophyseter is a stem-physeteroid odontocete cetacean within Artiodactyla.\",\"sources\":[{\"title\":\"Kimura, T., Hasegawa, Y., & Barnes, L. G. (2006). Fossil sperm whales (Cetacea, Physeteridae) from Gunma and Ibaraki prefectures, Japan. Bulletin of the Gunma Museum of Natural History, 10.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Brygmophyseter\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Kimura, T., Hasegawa, Y., & Barnes, L. G. (2006). Fossil sperm whales (Cetacea, Physeteridae) from Gunma and Ibaraki prefectures, Japan. Bulletin of the Gunma Museum of Natural History, 10.\",\"url\":\"https://en.wikipedia.org/wiki/Brygmophyseter\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:26.195Z",
-    "updatedAt": "2026-12-05T10:31:26.195Z"
+    "updatedAt": "2026-12-05T11:29:18.566Z"
   },
   {
     "id": 5560,
@@ -27891,13 +27891,13 @@
     "sizeNotes": "Measured roughly 3.9 to 4.5 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":4.1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.9,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":1000,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/5d70d6ac-6d05-4d68-8b2d-928e89ec53af/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/5d70d6ac-6d05-4d68-8b2d-928e89ec53af\",\"license\":\"CC0 1.0 Universal Public Domain Dedication\",\"credit\":\"Jagged Fang Designs\",\"taxon\":\"Acrophyseter deinodon\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": null,
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Modern Sperm Whale (Physeter macrocephalus)\",\"Pygmy & Dwarf Sperm Whales (Kogia)\"],\"rationale\":\"Acrophyseter is a macroraptorial stem-physeteroid whale within Cetacea (Artiodactyla).\",\"sources\":[{\"title\":\"Lambert, O., Bianucci, G., & de Muizon, C. (2008). A new stem-sperm whale (Cetacea, Odontoceti, Physeteroidea) from the Latest Miocene of Peru. Comptes Rendus Palevol, 7(6), 361-369.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Acrophyseter\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Lambert, O., Bianucci, G., & de Muizon, C. (2008). A new stem-sperm whale (Cetacea, Odontoceti, Physeteroidea) from the Latest Miocene of Peru. Comptes Rendus Palevol, 7(6), 361-369.\",\"url\":\"https://en.wikipedia.org/wiki/Acrophyseter\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:26.241Z",
-    "updatedAt": "2026-12-05T10:31:26.241Z"
+    "updatedAt": "2026-12-05T11:29:18.610Z"
   },
   {
     "id": 5561,
@@ -27921,12 +27921,12 @@
     "sizeNotes": "Measured around 2.5 m in length and ~1,000 kg.",
     "sizeEstimate": "{\"length\":{\"value\":2.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.4,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":1000,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
-    "comparisonSilhouette": null,
+    "comparisonSilhouette": "{\"url\":\"https://images.phylopic.org/images/331da08e-99ce-4dbc-9a4a-c83143e6df82/vector.svg\",\"sourceUrl\":\"https://www.phylopic.org/images/331da08e-99ce-4dbc-9a4a-c83143e6df82\",\"license\":\"CC BY-SA\",\"credit\":\"Zimices\",\"taxon\":\"Palorchestes azael\",\"taxonMatch\":\"species-specific\"}",
     "extinctionEvent": "Quaternary extinction",
     "closestLivingRelatives": "{\"status\":\"established\",\"groups\":[\"Wombats (Vombatidae)\",\"Koala (Phascolarctidae)\",\"Kangaroos (Macropodidae)\"],\"rationale\":\"Palorchestes is a vombatiform diprotodont marsupial; wombats and koalas are its closest living relatives.\",\"sources\":[{\"title\":\"Richards, H. L., et al. (2019). Forelimb morphology and function in the extinct Australian marsupial Palorchestes azael. PLOS ONE, 14(9), e0221824.\",\"url_or_doi\":\"https://en.wikipedia.org/wiki/Palorchestes\"}],\"verified\":true}",
     "sources": "[{\"citation\":\"Richards, H. L., et al. (2019). Forelimb morphology and function in the extinct Australian marsupial Palorchestes azael. PLOS ONE, 14(9), e0221824.\",\"url\":\"https://en.wikipedia.org/wiki/Palorchestes\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:26.286Z",
-    "updatedAt": "2026-12-05T10:31:26.286Z"
+    "updatedAt": "2026-12-05T11:29:18.654Z"
   }
 ]
