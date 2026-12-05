@@ -11717,7 +11717,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/9/9f/Koolasuchus_and_dicynodonts_JWArtworks.png\",\"type\":\"art\",\"credit\":\"Sten Porse (CC BY-SA 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Koolasuchus_and_dicynodonts_JWArtworks.png\"}]",
     "discoveryHistory": "Discovered in 1989 in Victoria, Australia, and formally named in 1997 by Anne Warren, Thomas Rich, and Patricia Vickers-Rich.",
-    "interestingFacts": "[\"The youngest known temnospondyl amphibian, surviving 100 million years after most relatives vanished.\",\"Thrived in frigid, high-latitude Australian rivers too cold for Cretaceous crocodilians to compete.\",\"Named as the official state fossil emblem of Victoria, Australia, in 2022.\"]",
+    "interestingFacts": "[\"The youngest known temnospondyl amphibian, surviving one hundred million years after most of its close relatives vanished from the global ecosystem.\",\"Estimated at 4.0 to 5.0 m in length based on its massive 65 cm lower jaws, representing a giant aquatic ambush predator within its range.\",\"Thrived in frigid, high-latitude Australian rivers too cold for Cretaceous crocodilians to compete, displaying high physiological tolerance.\",\"Discovered in 1989 in Victoria, Australia, and formally named in 1997 by Anne Warren, Thomas Rich, and Patricia Vickers-Rich, later becoming a state fossil.\"]",
     "sizeNotes": "Estimated at 4.0 to 5.0 m in length based on its 65 cm lower jaws.",
     "sizeEstimate": "{\"length\":{\"value\":4.5,\"unit\":\"m\",\"confidence\":\"estimated\"},\"height\":{\"value\":0.45,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":500,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -11727,7 +11727,7 @@
     "sources": "[{\"citation\":\"Warren, A. A., Rich, T. H., & Vickers-Rich, P. (1997). The last last labyrinthodonts? Palaeontographica Abteilung A, 247, 1-24.\",\"url\":\"https://en.wikipedia.org/wiki/Koolasuchus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.726Z",
-    "updatedAt": "2026-12-05T11:29:15.097Z"
+    "updatedAt": "2026-12-05T11:38:32.427Z"
   },
   {
     "id": 5487,
@@ -11747,7 +11747,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/d/d0/Jeholornis_prima.jpg\",\"type\":\"art\",\"credit\":\"McBlackneck (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Jeholornis_prima.jpg\"}]",
     "discoveryHistory": "Named in 2002 by Zhonghe Zhou and Fucheng Zhang from Liaoning Province, China; over 100 specimens are now known.",
-    "interestingFacts": "[\"Combined modern-looking wings with a long, bony dinosaurian tail tipped with a fan of feathers.\",\"Preserved stomach contents provide the earliest direct evidence of seed-eating (granivory) in birds.\",\"Possessed a small, nearly toothless snout suited for pecking seeds.\"]",
+    "interestingFacts": "[\"Combined modern-looking wings with a long, bony dinosaurian tail tipped with a fan of feathers, presenting a transitional avian skeletal structure.\",\"Possessed a small, nearly toothless snout suited for pecking seeds, supported by preserved stomach contents providing earliest direct granivory evidence.\",\"Roughly turkey-sized at 80 cm total length, utilizing its diverse morphology for a lifestyle bridging ground-dwelling dinosaurian traits and flight.\",\"Named in 2002 by Zhonghe Zhou and Fucheng Zhang from Liaoning Province, China, with over 100 specimens known from the fossil-rich Jehol Biota.\"]",
     "sizeNotes": "Roughly turkey-sized at 80 cm total length (much of it tail).",
     "sizeEstimate": "{\"length\":{\"value\":0.8,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.3,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":1.5,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -11757,7 +11757,7 @@
     "sources": "[{\"citation\":\"Zhou, Z., & Zhang, F. (2002). A long-tailed, seed-eating bird from the Early Cretaceous of China. Nature, 418(6896), 405-409.\",\"url\":\"https://en.wikipedia.org/wiki/Jeholornis\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.773Z",
-    "updatedAt": "2026-12-05T11:29:15.145Z"
+    "updatedAt": "2026-12-05T11:38:32.477Z"
   },
   {
     "id": 5488,
@@ -11777,7 +11777,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/f/f4/Yanornis_recon.png\",\"type\":\"art\",\"credit\":\"Entelognathus (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Yanornis_recon.png\"}]",
     "discoveryHistory": "Described in 2001 by Zhonghe Zhou and Fucheng Zhang from the Jehol Biota of northeastern China.",
-    "interestingFacts": "[\"Featured a toothed beak with around 10 upper teeth and 20 lower teeth for gripping slippery fish.\",\"Had a U-shaped wishbone (furcula) and well-developed keeled sternum for strong powered flight.\",\"Stomach contents show it switched seasonally between fish and seeds.\"]",
+    "interestingFacts": "[\"Featured a toothed beak with around 10 upper teeth and 20 lower teeth for gripping slippery fish, alongside a U-shaped wishbone and keeled sternum.\",\"Coastal and lakeside fish-eater; specimens preserve whole fish in the crop alongside gizzard stones that assisted with mechanical food breakdown.\",\"Roughly chicken-sized, about 30 cm long, exhibiting robust pectoral adaptations for strong powered flight and aquatic surface mobility.\",\"Described in 2001 by Zhonghe Zhou and Fucheng Zhang from the Jehol Biota of northeastern China, shedding light on early Cretaceous bird diversity.\"]",
     "sizeNotes": "Roughly chicken-sized, about 30 cm long.",
     "sizeEstimate": "{\"length\":{\"value\":0.3,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.25,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":0.6,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -11787,7 +11787,7 @@
     "sources": "[{\"citation\":\"Zhou, Z., Clarke, J., Zhang, F., & Wings, O. (2004). Gastroliths in Yanornis: an indication of the earliest radical diet-switching and gizzard plasticity in the lineage leading to living birds? Naturwissenschaften, 91, 571-574.\",\"url\":\"https://en.wikipedia.org/wiki/Yanornis\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.822Z",
-    "updatedAt": "2026-12-05T11:29:15.195Z"
+    "updatedAt": "2026-12-05T11:38:32.528Z"
   },
   {
     "id": 5489,
@@ -11807,7 +11807,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/3/35/Palaeoart_of_Ptychodus_mortoni.png\",\"type\":\"art\",\"credit\":\"Gojira Moment (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Palaeoart_of_Ptychodus_mortoni.png\"}]",
     "discoveryHistory": "Named by Louis Agassiz in 1843; articulated skeletons described in 2024 from Mexico confirmed its mackerel-shark body plan.",
-    "interestingFacts": "[\"Possessed up to 550 massive, ridged crushing teeth arranged in tight interlocking rows.\",\"Was one of the largest durophagous (shell-crushing) sharks ever to evolve.\",\"2024 complete skeletons from Vallecillo, Mexico, proved it was an active pelagic lamniform shark.\"]",
+    "interestingFacts": "[\"Possessed up to 550 massive, ridged crushing teeth arranged in tight interlocking rows to form a specialized pavement across both jaws.\",\"Durophagous predator that crushed giant inoceramid clams and ammonites, standing as one of the largest shell-crushing sharks ever to evolve.\",\"Reached up to 9.7 m in length based on recent articulated specimens, showing an active pelagic lamniform shark body plan previously unrecognized.\",\"Named by Louis Agassiz in 1843, with fully articulated skeletons described in 2024 from Mexico revealing crucial new details about its biology.\"]",
     "sizeNotes": "Reached up to 9.7 m in length based on 2024 articulated specimens.",
     "sizeEstimate": "{\"length\":{\"value\":9.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.8,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":4500,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -11817,7 +11817,7 @@
     "sources": "[{\"citation\":\"Vullo, R., et al. (2024). Exceptionally preserved shark fossils from Mexico elucidate the long-standing enigma of the Cretaceous elasmobranch Ptychodus. Proceedings of the Royal Society B, 291, 20240262.\",\"url\":\"https://en.wikipedia.org/wiki/Ptychodus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.870Z",
-    "updatedAt": "2026-12-05T11:29:15.240Z"
+    "updatedAt": "2026-12-05T11:38:32.578Z"
   },
   {
     "id": 5490,
@@ -11837,7 +11837,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/1/1f/Aquilolamna_milarcae_restoration.jpg\",\"type\":\"art\",\"credit\":\"Apokryltaros (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Aquilolamna_milarcae_restoration.jpg\"}]",
     "discoveryHistory": "Discovered in 2012 in Vallecillo, Nuevo León, Mexico, and formally described by Romain Vullo and colleagues in 2021.",
-    "interestingFacts": "[\"Nicknamed the 'eagle shark' because its pectoral fin span (1.9 m) exceeded its body length (1.66 m).\",\"Evolved manta-ray-like underwater gliding wings 30 million years before manta rays appeared.\",\"Known from a nearly complete articulated skeleton preserving faint skin impressions.\"]",
+    "interestingFacts": "[\"Nicknamed the eagle shark because its pectoral fin span of 1.9 m exceeded its body length of 1.66 m, featuring extremely elongated fin cartilages.\",\"Planktonic filter feeder that glided slowly through open Late Cretaceous seas with an open mouth, harvesting microscopic suspended organisms.\",\"Evolved manta-ray-like underwater gliding wings thirty million years before true manta rays appeared, displaying remarkable evolutionary convergence.\",\"Discovered in 2012 in Vallecillo, Nuevo Leon, Mexico, and formally described by Romain Vullo and colleagues in 2021 from exceptional limestone slabs.\"]",
     "sizeNotes": "Holotype measures 1.66 m in length with a 1.90 m fin span.",
     "sizeEstimate": "{\"length\":{\"value\":1.66,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.35,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":40,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -11847,7 +11847,7 @@
     "sources": "[{\"citation\":\"Vullo, R., et al. (2021). Manta-like planktivorous sharks in Late Cretaceous oceans. Science, 371(6535), 1253-1256.\",\"url\":\"https://en.wikipedia.org/wiki/Aquilolamna\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.920Z",
-    "updatedAt": "2026-12-05T11:29:15.286Z"
+    "updatedAt": "2026-12-05T11:38:32.628Z"
   },
   {
     "id": 5491,
@@ -11867,7 +11867,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/e/e7/Ichthyornis_restoration.jpeg\",\"type\":\"art\",\"credit\":\"El fosilmaníaco (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Ichthyornis_restoration.jpeg\"}]",
     "discoveryHistory": "Discovered in 1870 in Kansas and named by Othniel Charles Marsh in 1872; celebrated by Charles Darwin as key transitional evidence.",
-    "interestingFacts": "[\"Possessed a modern avian wing and deeply keeled breastbone alongside sharp, backward-curving teeth.\",\"3D CT reconstructions (Field et al., 2018; Benito et al., 2022) revealed a small keratinous beak tip in front of its toothed jaws.\",\"Coexisted with Pteranodon and giant mosasaurs over the Western Interior Seaway.\"]",
+    "interestingFacts": "[\"Possessed a modern avian wing and deeply keeled breastbone alongside sharp, backward-curving teeth lining its specialized jaw margins.\",\"Gull-like marine plunge-diver and surface-skimmer feeding on small fish in the Western Interior Seaway during the late Cretaceous period.\",\"Three-dimensional CT reconstructions revealed a small keratinous beak tip positioned directly in front of its fully toothed jaws for fine manipulation.\",\"Discovered in 1870 in Kansas and named by Othniel Charles Marsh in 1872, celebrated by Charles Darwin as key transitional evidence for evolution.\"]",
     "sizeNotes": "Roughly pigeon- to gull-sized, around 24 cm in length with a 43 cm wingspan.",
     "sizeEstimate": "{\"length\":{\"value\":0.24,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":0.4,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -11877,7 +11877,7 @@
     "sources": "[{\"citation\":\"Field, D. J., et al. (2018). Complete Ichthyornis skull illuminates mosaic assembly of the avian head. Nature, 557, 96-100.\",\"url\":\"https://en.wikipedia.org/wiki/Ichthyornis\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.966Z",
-    "updatedAt": "2026-12-05T11:29:15.330Z"
+    "updatedAt": "2026-12-05T11:38:32.680Z"
   },
   {
     "id": 5492,
@@ -11897,7 +11897,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/3/3e/Vegavis_restoration.jpg\",\"type\":\"art\",\"credit\":\"El fosilmaníaco (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Vegavis_restoration.jpg\"}]",
     "discoveryHistory": "Collected on Vega Island, Antarctica, in 1992 and formally described by Julia Clarke and colleagues in 2005.",
-    "interestingFacts": "[\"Preserved a fossilized syrinx (avian vocal organ), indicating it could produce duck- or goose-like honking calls.\",\"Provides crucial fossil proof that crown-group modern birds lived alongside non-avian dinosaurs just before the K-Pg asteroid impact.\",\"Inhabited cool temperate coastal waters of Late Cretaceous Antarctica.\"]",
+    "interestingFacts": "[\"Vegavis iaai preserves a slender skeletal framework adapted for aquatic propulsion, with elongated posterior limb elements and a fused pygostyle typical of modern waterbirds.\",\"As a foot-propelled diving specialist, its dental absence was compensated by a horny beak used to capture small fish, aquatic invertebrates, and tender coastal vegetation.\",\"Biomechanical analysis indicates powerful hindlimb paddling capabilities, enabling efficient subsurface navigation and rapid escape maneuvers in cold marine environments.\",\"Discovered on Vega Island, Antarctica, its exceptionally rare fossilized syrinx provides vital vocal evidence and proves crown-group birds survived the terminal Cretaceous.\"]",
     "sizeNotes": "Duck-sized diving bird roughly 60 cm in length.",
     "sizeEstimate": "{\"length\":{\"value\":0.6,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.35,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":1.2,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -11907,7 +11907,7 @@
     "sources": "[{\"citation\":\"Clarke, J. A., et al. (2005). Definitive fossil evidence for the extant avian radiation in the Cretaceous. Nature, 433, 305-308.\",\"url\":\"https://en.wikipedia.org/wiki/Vegavis\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.014Z",
-    "updatedAt": "2026-12-05T11:29:15.373Z"
+    "updatedAt": "2026-12-05T11:38:32.731Z"
   },
   {
     "id": 5493,
@@ -11927,7 +11927,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/b/bb/Balaur_bondoc.jpg\",\"type\":\"art\",\"credit\":\"Ferahgo the Assassin (Emily Willoughby, e.deinonychus@gmail.com) http://emilywilloughby.com/ (CC BY-SA 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Balaur_bondoc.jpg\"}]",
     "discoveryHistory": "Discovered in 2009 in the Hațeg Basin of Transylvania, Romania, and named by Zoltán Csiki and colleagues in 2010.",
-    "interestingFacts": "[\"Possessed two enlarged sickle-shaped claws on each foot instead of one.\",\"Its fused, stocky leg bones and broad pelvis were adapted for strength rather than speed on prehistoric Hațeg Island.\",\"Initially classified as a dromaeosaurid, later studies suggest it may be a flightless, secondarily terrestrial avialan.\"]",
+    "interestingFacts": "[\"Balaur bondoc displays a robust pelvic girdle, fused metatarsals, and unusual double sickle claws on each foot, departing sharply from typical dromaeosaurid anatomy.\",\"Isotopic and morphological indicators suggest a versatile omnivorous or herbivorous diet, utilizing its powerful jaws and heavy build for an atypical insular feeding niche.\",\"Its compact, heavily fused leg bones sacrificed running speed for sheer muscle strength, reflecting an endemic adaptation to the isolated landscape of prehistoric Hațeg Island.\",\"Unearthed in Romania and originally misidentified, it remains a focal point for debates regarding flightlessness and secondary terrestrial evolution among late avialans.\"]",
     "sizeNotes": "Measured around 1.8 to 2.1 m in total length.",
     "sizeEstimate": "{\"length\":{\"value\":2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.7,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":15,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -11937,7 +11937,7 @@
     "sources": "[{\"citation\":\"Csiki, Z., et al. (2010). An aberrant island-dwelling theropod dinosaur from the Late Cretaceous of Romania. PNAS, 107(35), 15357-15361.\",\"url\":\"https://en.wikipedia.org/wiki/Balaur_bondoc\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.061Z",
-    "updatedAt": "2026-12-05T11:29:15.418Z"
+    "updatedAt": "2026-12-05T11:38:32.782Z"
   },
   {
     "id": 5515,
@@ -11957,7 +11957,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/8/8b/Tianyulong_confuciusi.jpg\",\"type\":\"art\",\"credit\":\"Paul C. Sereno (CC BY 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Tianyulong_confuciusi.jpg\"}]",
     "discoveryHistory": "Described in 2009 by Xiao-Ting Zheng and colleagues from a well-preserved specimen in the Shandong Tianyu Museum of Nature.",
-    "interestingFacts": "[\"Preserved long, hollow, hair-like filamentous integument ('protofeathers') along its back, neck, and tail.\",\"Demonstrated that feather-like filaments existed across Ornithischia as well as Theropoda, pushing their origin deeper into dinosaur ancestry.\",\"Was tiny—only about 70 cm long including its long tail.\"]",
+    "interestingFacts": "[\"Tianyulong confuciusi was a tiny ornithischian measuring about 70 centimeters long, preserving long, hollow, hair-like filamentous protofeathers along its back and tail.\",\"Its heterodont dentition included specialized cheek teeth for shearing plant material alongside enlarged, prominent canine-like tusks utilized in defense or foraging.\",\"Its lightweight, slender frame and long tail supported agile bipedal movement across terrestrial habitats to evade larger contemporary predators of the Yixian biome.\",\"Described in 2009 from the Shandong Tianyu Museum, it proved that feather-like integumentary filaments were distributed broadly among basal ornithischian dinosaurs.\"]",
     "sizeNotes": "Total length ~70 cm.",
     "sizeEstimate": "{\"length\":{\"value\":0.7,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.25,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":0.8,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -11967,7 +11967,7 @@
     "sources": "[{\"citation\":\"Zheng, X.-T., et al. (2009). An Early Cretaceous heterodontosaurid dinosaur with filamentous integumentary structures. Nature, 458(7236), 333-336.\",\"url\":\"https://en.wikipedia.org/wiki/Tianyulong\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.125Z",
-    "updatedAt": "2026-12-05T11:29:16.372Z"
+    "updatedAt": "2026-12-05T11:38:33.898Z"
   },
   {
     "id": 5516,
@@ -11987,7 +11987,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/9/90/EuhelopusDB2.jpg\",\"type\":\"art\",\"credit\":\"DiBgd at English Wikipedia (CC BY-SA 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:EuhelopusDB2.jpg\"}]",
     "discoveryHistory": "Excavated in Shandong, China, in 1923 by Otto Zdansky and originally named Helopus by Carl Wiman in 1929 (renamed Euhelopus in 1956).",
-    "interestingFacts": "[\"Had 17 elongated neck vertebrae—more than most sauropods—and slightly longer forelimbs than hindlimbs.\",\"The first dinosaur scientifically described from China by Swedish paleontologists.\",\"Its fossils are housed at the Museum of Evolution in Uppsala, Sweden.\"]",
+    "interestingFacts": "[\"Euhelopus zdanskyi possessed an exceptionally elongated neck featuring 17 vertebrae, alongside forelimbs that were noticeably longer than its hindlimbs.\",\"Its skull housed broad, spoon-shaped teeth adapted for stripping conifer foliage and high-browsing across canopies as a specialized macronarian sauropod herbivore.\",\"Its towering stature and massive 15 to 20 tonne body required a graviportal, four-legged gait supported by massive limb bones to distribute immense skeletal loads.\",\"Excavated in Shandong, China, in 1923 by Otto Zdansky, it holds historical significance as the first dinosaur scientifically described from Chinese fossil deposits.\"]",
     "sizeNotes": "Measured roughly 10 to 15 m in length and 15 to 20 tonnes.",
     "sizeEstimate": "{\"length\":{\"value\":12,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":5.5,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":15000,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -11997,7 +11997,7 @@
     "sources": "[{\"citation\":\"Wilson, J. A., & Upchurch, P. (2009). Redescription and phylogenetic affinities of Euhelopus zdanskyi (Dinosauria: Sauropoda) from the Early Cretaceous of China. Journal of Systematic Palaeontology, 7(2), 199-239.\",\"url\":\"https://en.wikipedia.org/wiki/Euhelopus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.175Z",
-    "updatedAt": "2026-12-05T11:29:16.418Z"
+    "updatedAt": "2026-12-05T11:38:33.949Z"
   },
   {
     "id": 5517,
@@ -12017,7 +12017,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/2/20/Liaoceratops_BW.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura (http://spinops.blogspot.com) (CC BY 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Liaoceratops_BW.jpg\"}]",
     "discoveryHistory": "Described in 2002 by Xu Xing, Peter Makovicky, and colleagues from complete skulls in the Yixian Formation.",
-    "interestingFacts": "[\"One of the earliest known neoceratopsians, weighing only around 2 to 3 kg—about the size of a rabbit or small dog.\",\"Possessed a tiny incipient neck frill and cheek horns long before giant horned dinosaurs like Triceratops.\",\"Showed that the split between psittacosaurids and neoceratopsians happened earlier than previously thought.\"]",
+    "interestingFacts": "[\"Liaoceratops yanzigouensis was a tiny basal neoceratopsian weighing only 2 to 3 kilograms, possessing an incipient neck frill and small, developing cheek horns.\",\"Its skull featured a deep, narrow, parrot-like rostral beak adapted for selectively cropping tough ferns, cycads, and other low-growing Cretaceous vegetation.\",\"It could alternate between bipedal running and quadrupedal stances, using its agile build to forage efficiently and evade small predators in the Yixian ecosystem.\",\"Described in 2002 from complete skulls in the Yixian Formation, it revealed that the evolutionary split between psittacosaurids and neoceratopsians occurred early.\"]",
     "sizeNotes": "Small basal neoceratopsian around 1.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.4,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":3,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -12027,7 +12027,7 @@
     "sources": "[{\"citation\":\"Xu, X., et al. (2002). A basal ceratopsian with transitional features from the Early Cretaceous of northwestern China. Nature, 416(6878), 314-317.\",\"url\":\"https://en.wikipedia.org/wiki/Liaoceratops\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.222Z",
-    "updatedAt": "2026-12-05T11:29:16.462Z"
+    "updatedAt": "2026-12-05T11:38:33.996Z"
   },
   {
     "id": 5518,
@@ -12047,7 +12047,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/f/f7/Zhenyuanlong_life_restoration_%28white_background%29.jpg\",\"type\":\"art\",\"credit\":\"Emily Willoughby (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Zhenyuanlong_life_restoration_(white_background).jpg\"}]",
     "discoveryHistory": "Described in 2015 by Junchang Lü and Stephen Brusatte from a nearly complete, feathered skeleton in Liaoning.",
-    "interestingFacts": "[\"Possessed full, modern-style pennaceous flight feathers forming large wings despite having very short arms too heavy for powered flight.\",\"Demonstrated that large, complex wings evolved in dromaeosaurids for display, brooding, or gliding—not just flight.\",\"Also bore a broad fan of long vaned feathers along its tail.\"]",
+    "interestingFacts": "[\"Zhenyuanlong suni possessed a nearly complete feathered skeleton featuring broad wings with fully developed, modern-style pennaceous flight feathers on short arms.\",\"As an agile dromaeosaurid predator, its jaws and dentition were adapted for hunting small terrestrial vertebrates, including lizards, mammals, and early birds.\",\"Despite possessing large, complex wings, its short arm proportions and heavy body mass precluded powered flight, pointing to roles in display, brooding, or gliding.\",\"Described in 2015 by Junchang Lü and Stephen Brusatte from Liaoning, it also preserved a broad fan of long vaned feathers extending along the length of its tail.\"]",
     "sizeNotes": "Measured 1.65 to 2.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":1.8,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.65,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":20,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -12057,7 +12057,7 @@
     "sources": "[{\"citation\":\"Lü, J., & Brusatte, S. L. (2015). A large, short-armed, winged dromaeosaurid (Dinosauria: Theropoda) from the Early Cretaceous of China and its implications for feather evolution. Scientific Reports, 5, 11775.\",\"url\":\"https://en.wikipedia.org/wiki/Zhenyuanlong\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.272Z",
-    "updatedAt": "2026-12-05T11:29:16.505Z"
+    "updatedAt": "2026-12-05T11:38:34.044Z"
   },
   {
     "id": 5519,
@@ -12077,7 +12077,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/d/d8/Changyuraptor.png\",\"type\":\"art\",\"credit\":\"Emily Willoughby (e.deinonychus@gmail.com, http://emilywilloughby.com) (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Changyuraptor.png\"}]",
     "discoveryHistory": "Described in 2014 by Gang Han, Luis Chiappe, and colleagues from a complete feathered slab in Liaoning.",
-    "interestingFacts": "[\"The largest known four-winged microraptorine dinosaur at 1.3 m long.\",\"Bore 30 cm long tail feathers—the longest feathers known on any non-avian dinosaur—acting as a pitch-control stabilizer during landing.\",\"Featured long asymmetric flight feathers on both its arms and its legs.\"]",
+    "interestingFacts": "[\"Changyuraptor yangi was the largest known four-winged microraptorine dinosaur, measuring about 1.32 meters in total length and bearing asymmetric flight feathers.\",\"Its carnivorous diet consisted of fish, small birds, and mammals, which it ambushed by launching surprise aerial attacks from elevated perches in forested terrain.\",\"It featured 30-centimeter tail feathers that functioned as an aerodynamic pitch-control stabilizer, reducing descent speed and ensuring safe landings after glides.\",\"Described in 2014 by Gang Han and colleagues from an exceptionally well-preserved feathered slab in Liaoning, providing key insights into early paravian gliding.\"]",
     "sizeNotes": "Measured ~1.32 m in total length and weighed roughly 4 kg.",
     "sizeEstimate": "{\"length\":{\"value\":1.32,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.4,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":4,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
@@ -12087,7 +12087,7 @@
     "sources": "[{\"citation\":\"Han, G., et al. (2014). A new raptorial dinosaur with exceptionally long feathering provides insights into dromaeosaurid flight performance. Nature Communications, 5, 4382.\",\"url\":\"https://en.wikipedia.org/wiki/Changyuraptor\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.318Z",
-    "updatedAt": "2026-12-05T11:29:16.549Z"
+    "updatedAt": "2026-12-05T11:38:34.093Z"
   },
   {
     "id": 5520,
@@ -12107,7 +12107,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/3/3d/Rahonavis_NT.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura (http://spinops.blogspot.com) (CC BY 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Rahonavis_NT.jpg\"}]",
     "discoveryHistory": "Discovered in 1995 in northwestern Madagascar and named by Catherine Forster and colleagues in 1998.",
-    "interestingFacts": "[\"Preserved quill knobs along its forearm ulna, proving it bore large flight feathers.\",\"Combined bird-like wings with a raised sickle-shaped killing claw on its second toe.\",\"Initially named Rahona, then renamed Rahonavis after the genus name was found preoccupied by a moth.\"]",
+    "interestingFacts": "[\"Rahonavis ostromi was a raven-sized paravian that preserved distinct quill knobs along its forearm ulna, confirming the presence of large, functional flight feathers.\",\"It combined avian-style wing adaptations with a heavily curved, retractable sickle-shaped killing claw on its second toe for subduing struggling prey items.\",\"Its anatomical mix supported active aerial locomotion alongside terrestrial agility, allowing it to hunt insects and small vertebrates in forested island habitats.\",\"Discovered in 1995 in northwestern Madagascar and named in 1998, its generic name was later adjusted from Rahona due to taxonomic preoccupation with a moth.\"]",
     "sizeNotes": "Raven-sized paravian around 70 cm long.",
     "sizeEstimate": "{\"length\":{\"value\":0.7,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.3,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":0.8,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -12117,7 +12117,7 @@
     "sources": "[{\"citation\":\"Forster, C. A., et al. (1998). The theropod ancestry of birds: new evidence from the Late Cretaceous of Madagascar. Science, 279(5358), 1915-1919.\",\"url\":\"https://en.wikipedia.org/wiki/Rahonavis\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.366Z",
-    "updatedAt": "2026-12-05T11:29:16.595Z"
+    "updatedAt": "2026-12-05T11:38:34.142Z"
   },
   {
     "id": 5521,
@@ -12137,7 +12137,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/8/89/Suskityrannus_TambaJH.jpg\",\"type\":\"art\",\"credit\":\"Palaeotaku (CC BY 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Suskityrannus_TambaJH.jpg\"}]",
     "discoveryHistory": "Discovered in New Mexico in 1997–1998 (one specimen by Sterling Nesbitt as a teenager) and formally named in 2019.",
-    "interestingFacts": "[\"Stood barely 1 meter tall at the hip—about the size of a coyote—yet already possessed the pinched 'arctometatarsalian' foot of giant tyrannosaurs.\",\"Fills a critical 20-million-year gap in mid-Cretaceous North American tyrannosaur evolution.\",\"Coexisted with Nothronychus and Zuniceratops.\"]",
+    "interestingFacts": "[\"Suskityrannus hazelae stood about 1 meter tall at the hip and weighed up to 40 kilograms, already possessing the pinched arctometatarsalian foot of giant tyrannosaurs.\",\"Its slender jaws and sharp, serrated teeth were optimized for snapping up fast-moving prey, including lizards, small mammals, and juvenile ornithischian dinosaurs.\",\"Its long, slender hindlimbs indicate exceptional running speeds and cursorial adaptation, enabling it to outmaneuver competitors in dynamic Cretaceous landscapes.\",\"Discovered in New Mexico and formally named in 2019, its fossils successfully fill a critical 20-million-year gap in mid-Cretaceous North American tyrannosauroid history.\"]",
     "sizeNotes": "Measured roughly 2.7 to 3.0 m long and 20 to 40 kg.",
     "sizeEstimate": "{\"length\":{\"value\":2.8,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.9,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":30,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
@@ -12147,7 +12147,7 @@
     "sources": "[{\"citation\":\"Nesbitt, S. J., et al. (2019). A mid-Cretaceous tyrannosauroid and the origin of North American end-Cretaceous dinosaur assemblages. Nature Ecology & Evolution, 3, 892-899.\",\"url\":\"https://en.wikipedia.org/wiki/Suskityrannus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.417Z",
-    "updatedAt": "2026-12-05T11:29:16.647Z"
+    "updatedAt": "2026-12-05T11:38:34.190Z"
   },
   {
     "id": 5522,
@@ -12167,7 +12167,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/e/e3/Teratophoneus_NT.jpg\",\"type\":\"art\",\"credit\":\"NobuTamura email:nobu.tamura@yahoo.com palaeocritti (CC BY-SA 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Teratophoneus_NT.jpg\"}]",
     "discoveryHistory": "Named in 2011 by Thomas Carr and colleagues from Grand Staircase–Escalante National Monument in southern Utah.",
-    "interestingFacts": "[\"Had a noticeably shorter, deeper snout than northern tyrannosaurids like Albertosaurus or Daspletosaurus.\",\"A 2017 bonebed discovery revealed multiple individuals together, suggesting possible social grouping.\",\"Was the dominant predator of the lush Kaiparowits ecosystem alongside Parasaurolophus and Kosmoceratops.\"]",
+    "interestingFacts": "[\"Possessed a noticeably shorter and much deeper snout compared to northern tyrannosaurids like Albertosaurus, housing a robust skull architecture suited for immense bite forces.\",\"Served as a large tyrannosaurid apex predator preying upon hadrosaurs and ceratopsians, utilizing powerful jaws to dispatch large herbivorous prey across southern Laramidia.\",\"Equipped with long, muscular hindlimbs and specialized sensory adaptations, allowing it to efficiently track, pursue, and ambush large prey within its dynamic ecosystem.\",\"Named in 2011 by Thomas Carr and colleagues from the Kaiparowits Formation of southern Utah, with a 2017 bonebed discovery indicating possible social grouping behavior.\"]",
     "sizeNotes": "Measured around 6.0 to 7.0 m long (known from subadult/adult remains) and ~1.5 tonnes.",
     "sizeEstimate": "{\"length\":{\"value\":6.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":2.2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":1500,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -12177,7 +12177,7 @@
     "sources": "[{\"citation\":\"Carr, T. D., et al. (2011). Evidence for high taxonomic and morphologic tyrannosauroid diversity in the Late Cretaceous (Late Campanian) of the American Southwest. Naturwissenschaften, 98, 241-246.\",\"url\":\"https://en.wikipedia.org/wiki/Teratophoneus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.462Z",
-    "updatedAt": "2026-12-05T11:29:16.696Z"
+    "updatedAt": "2026-12-05T11:38:34.238Z"
   },
   {
     "id": 5523,
@@ -12197,7 +12197,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/9/99/Bistahieversor_sealeyi_life_restoration.jpg\",\"type\":\"art\",\"credit\":\"Petrodactylus (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Bistahieversor_sealeyi_life_restoration.jpg\"}]",
     "discoveryHistory": "Discovered in the Bisti/De-Na-Zin Wilderness of New Mexico and named by Thomas Carr and Thomas Williamson in 2010.",
-    "interestingFacts": "[\"Featured 64 teeth and an extra opening above the eye, distinguishing it from true Tyrannosaurus.\",\"Its deep, robust snout was built to withstand the stresses of struggling large prey.\",\"Demonstrated that giant deep-snouted tyrannosauroids evolved in southern North America prior to T. rex.\"]",
+    "interestingFacts": "[\"Featured 64 teeth and a unique extra opening located just above the eye socket, distinguishing its cranial skeleton from the anatomy of true North American Tyrannosaurus.\",\"Its deep and robust snout was structurally reinforced to withstand the extreme biomechanical stresses generated when struggling against large, dangerous herbivorous prey.\",\"Demonstrated how giant, deep-snouted tyrannosauroids successfully evolved in the southern regions of North America long before the rise of the iconic apex predator T. rex.\",\"Discovered in the Bisti/De-Na-Zin Wilderness of New Mexico and officially named by paleontologists Thomas Carr and Thomas Williamson in the scientific literature of 2010.\"]",
     "sizeNotes": "Reached roughly 9.0 m in length and 2.5 to 3.3 tonnes.",
     "sizeEstimate": "{\"length\":{\"value\":9,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":2.9,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":3000,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
@@ -12207,7 +12207,7 @@
     "sources": "[{\"citation\":\"Carr, T. D., & Williamson, T. E. (2010). Bistahieversor sealeyi, gen. et sp. nov., a new tyrannosauroid from New Mexico and the origin of deep snouts in Tyrannosauroidea. Journal of Vertebrate Paleontology, 30(1), 1-16.\",\"url\":\"https://en.wikipedia.org/wiki/Bistahieversor\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.508Z",
-    "updatedAt": "2026-12-05T11:29:16.744Z"
+    "updatedAt": "2026-12-05T11:38:34.287Z"
   },
   {
     "id": 5524,
@@ -12227,7 +12227,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/2/22/Aucasaurus_dinosaur.png\",\"type\":\"art\",\"credit\":\"Mariana Ruiz LadyofHats (Public domain)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Aucasaurus_dinosaur.png\"}]",
     "discoveryHistory": "Discovered in 1999 at Auca Mahuevo, Argentina, and named by Rodolfo Coria, Luis Chiappe, and Lowell Dingus in 2002.",
-    "interestingFacts": "[\"Known from one of the most complete abelisaurid skeletons ever found, preserving even its tiny, fingerless arms.\",\"Closely related to Carnotaurus, but had low brow ridges rather than large bull-like horns.\",\"Its long, muscular legs and stiff tail made it a swift pursuit predator.\"]",
+    "interestingFacts": "[\"Known from one of the most complete abelisaurid skeletons ever recovered globally, notably preserving its remarkably tiny, stubby, and entirely fingerless forelimbs.\",\"Operated as a fast-running abelisaurid predator that hunted titanosaur sauropods and ornithopods, utilizing slashing jaws and rapid acceleration in Patagonian habitats.\",\"Exhibited long, muscular legs and a stiffened tail that combined to make it a swift pursuit hunter, relying on sharp agility and acute binocular vision adaptations.\",\"Discovered in 1999 at the famous Auca Mahuevo nesting site in Argentina and named by Rodolfo Coria, Luis Chiappe, and Lowell Dingus in a 2002 academic publication.\"]",
     "sizeNotes": "Measured around 5.5 to 6.2 m in length and ~700 kg.",
     "sizeEstimate": "{\"length\":{\"value\":6,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":700,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
@@ -12237,7 +12237,7 @@
     "sources": "[{\"citation\":\"Coria, R. A., Chiappe, L. M., & Dingus, L. (2002). A new close relative of Carnotaurus sastrei Bonaparte 1985 (Theropoda: Abelisauridae) from the Late Cretaceous of Patagonia. Journal of Vertebrate Paleontology, 22(2), 460-465.\",\"url\":\"https://en.wikipedia.org/wiki/Aucasaurus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.554Z",
-    "updatedAt": "2026-12-05T11:29:16.789Z"
+    "updatedAt": "2026-12-05T11:38:34.336Z"
   },
   {
     "id": 5525,
@@ -12257,7 +12257,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/1/17/Conchoraptor_Restoration.png\",\"type\":\"art\",\"credit\":\"PaleoNeolitic (CC BY 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Conchoraptor_Restoration.png\"}]",
     "discoveryHistory": "Named by Rinchen Barsbold in 1986 from the Red Beds of Hermiin Tsav in the Gobi Desert, Mongolia.",
-    "interestingFacts": "[\"Unlike its crested relatives Oviraptor and Citipati, Conchoraptor completely lacked a bony head crest.\",\"Possessed pneumatic cavities in its ear region that may have enhanced low-frequency hearing.\",\"Endocasts suggest bird-like brain proportions and keen balance.\"]",
+    "interestingFacts": "[\"Unlike its prominent crested relatives such as Oviraptor and Citipati, this species completely lacked any bony head crest on its specialized parrot-beaked skull.\",\"Its toothless, parrot-like jaw structure suggests a specialized trophic ecology, potentially adapted for crushing hard-shelled mollusks, dinosaur eggs, seeds, or small prey.\",\"Possessed specialized pneumatic cavities located within the ear region that may have significantly enhanced low-frequency auditory perception and spatial balance.\",\"Named by eminent paleontologist Rinchen Barsbold in 1986 based on fossil specimens recovered from the famous Red Beds of Hermiin Tsav within the Gobi Desert of Mongolia.\"]",
     "sizeNotes": "Small oviraptorid measuring 1.3 to 1.5 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":1.4,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.7,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":12,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -12267,7 +12267,7 @@
     "sources": "[{\"citation\":\"Barsbold, R. (1986). Raubdinosaurier Oviraptoren. In Vorobyeva, E. I. (ed.), Herpetological Studies in the Mongolian People's Republic.\",\"url\":\"https://en.wikipedia.org/wiki/Conchoraptor\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.604Z",
-    "updatedAt": "2026-12-05T11:29:16.834Z"
+    "updatedAt": "2026-12-05T11:38:34.387Z"
   },
   {
     "id": 5526,
@@ -12287,7 +12287,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/8/83/Khaan_mckennai_profile1.jpg\",\"type\":\"art\",\"credit\":\"Wikimedia Commons contributor (CC BY 2.5)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Khaan_mckennai_profile1.jpg\"}]",
     "discoveryHistory": "Excavated at Ukhaa Tolgod in the Gobi Desert and named by James Clark, Mark Norell, and Rinchen Barsbold in 2001.",
-    "interestingFacts": "[\"Two individuals nicknamed 'Sid' and 'Nancy' were preserved side-by-side, showing anatomical differences interpreted as sexual dimorphism.\",\"Lacked a tall head crest, giving its skull a sleeker, parrot-like profile.\",\"One of the best-preserved small oviraptorids from the Gobi Desert.\"]",
+    "interestingFacts": "[\"The skull lacked any tall bony head crest, presenting a sleek, streamlined, and toothless parrot-like profile with deep lateral fenestrae and lightweight pneumatic bones.\",\"Fed on a specialized diet of desert plants, seeds, insects, and small lizards, utilizing its precise beak to forage efficiently across the arid Djadokhta sand dunes.\",\"Brain endocasts indicate remarkably bird-like proportion ratios and acute neurological adaptations for exceptional balance, agility, and keen visual-spatial coordination.\",\"Excavated at the remarkably rich fossil locality of Ukhaa Tolgod in the Gobi Desert, being formally named by James Clark, Mark Norell, and Rinchen Barsbold in 2001.\"]",
     "sizeNotes": "Measured around 1.2 to 1.8 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":1.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.75,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":15,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -12297,7 +12297,7 @@
     "sources": "[{\"citation\":\"Clark, J. M., Norell, M. A., & Barsbold, R. (2001). Two new oviraptorids (Theropoda: Oviraptorosauria), Upper Cretaceous Djadokhta Formation, Ukhaa Tolgod, Mongolia. Journal of Vertebrate Paleontology, 21(2), 209-213.\",\"url\":\"https://en.wikipedia.org/wiki/Khaan\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.652Z",
-    "updatedAt": "2026-12-05T11:29:16.878Z"
+    "updatedAt": "2026-12-05T11:38:34.437Z"
   },
   {
     "id": 5527,
@@ -12317,7 +12317,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/2/28/Futalognkosaurus_BW.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura (http://spinops.blogspot.com) (CC BY 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Futalognkosaurus_BW.jpg\"}]",
     "discoveryHistory": "Excavated in Neuquén, Argentina, between 2000 and 2007 and named by Jorge Calvo and colleagues in 2007.",
-    "interestingFacts": "[\"Preserved nearly 70% of its skeleton—unusually complete for a giant 26–30 m titanosaur.\",\"Its massive neck vertebrae were over a meter wide and deep.\",\"Found in a river deposit alongside fossil leaves, fish, and megaraptoran teeth.\"]",
+    "interestingFacts": "[\"Preserved nearly seventy percent of its complete skeletal anatomy, an exceptionally rare occurrence for a colossal titanosaur measuring between twenty-six and thirty meters.\",\"Employed a colossal neck composed of massive vertebrae exceeding a meter in width and depth to browse high upon conifers and angiosperms in lush riverine forest zones.\",\"Supported immense body mass estimated at thirty to forty tonnes using columnar limb bones adapted for slow, deliberate locomotion across extensive South American floodplains.\",\"Excavated meticulously in Neuquén, Argentina, between the years 2000 and 2007, where it was found alongside fossilized leaves, fish remains, and shed megaraptoran teeth.\"]",
     "sizeNotes": "Estimated at 26 to 30 m in length and roughly 30 to 40 tonnes.",
     "sizeEstimate": "{\"length\":{\"value\":28,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":8.5,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":38000,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -12327,7 +12327,7 @@
     "sources": "[{\"citation\":\"Calvo, J. O., et al. (2007). A new Cretaceous terrestrial ecosystem from Gondwana with the description of a new sauropod dinosaur. Anais da Academia Brasileira de Ciências, 79(3), 529-541.\",\"url\":\"https://en.wikipedia.org/wiki/Futalognkosaurus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.699Z",
-    "updatedAt": "2026-12-05T11:29:16.920Z"
+    "updatedAt": "2026-12-05T11:38:34.489Z"
   },
   {
     "id": 5528,
@@ -12347,7 +12347,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/0/06/Bactrosaurus_johnsoni.jpg\",\"type\":\"art\",\"credit\":\"Ghedoghedo (CC BY-SA 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Bactrosaurus_johnsoni.jpg\"}]",
     "discoveryHistory": "Collected in Inner Mongolia in 1923 during the Central Asiatic Expeditions and named by Charles W. Gilmore in 1933.",
-    "interestingFacts": "[\"Named 'club lizard' for the thick, club-shaped neural spines rising from its back vertebrae.\",\"Represents a key transitional stage between basal iguanodontians and true duck-billed hadrosaurids.\",\"Known from multiple growth stages, from juveniles to 6 m adults.\"]",
+    "interestingFacts": "[\"Featured a transitional skeletal architecture that bridges the morphological gap between basal iguanodontians and true advanced duck-billed hadrosaurid ornithischians.\",\"Processed tough, abrasive Cretaceous vegetation using efficient dental batteries packed with numerous grinding teeth designed for continuous wear and replacement cycles.\",\"Demonstrated bipedal-to-quadrupedal locomotor capabilities across various growth stages, with robust limb bones capable of supporting growing subadult and adult body masses.\",\"Collected initially in Inner Mongolia during the historic Central Asiatic Expeditions of 1923 and subsequently named by American vertebrate paleontologist Charles W. Gilmore.\"]",
     "sizeNotes": "Measured around 6.0 m in length and ~1.1 to 1.5 tonnes.",
     "sizeEstimate": "{\"length\":{\"value\":6,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":2.2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":1300,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
@@ -12357,7 +12357,7 @@
     "sources": "[{\"citation\":\"Godefroit, P., et al. (1998). A new species of the basal hadrosaurid dinosaur Bactrosaurus from the Upper Cretaceous of Inner Mongolia. Bulletin de l'Institut Royal des Sciences Naturelles de Belgique, 68.\",\"url\":\"https://en.wikipedia.org/wiki/Bactrosaurus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.747Z",
-    "updatedAt": "2026-12-05T11:29:16.967Z"
+    "updatedAt": "2026-12-05T11:38:34.537Z"
   },
   {
     "id": 5529,
@@ -12377,7 +12377,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/8/87/Medusaceratops_NT.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura (https://spinops.blogspot.com) (CC BY-SA 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Medusaceratops_NT.jpg\"}]",
     "discoveryHistory": "Excavated from the Mansfield Bonebed in Montana and formally named by Michael Ryan, Anthony Russell, and Scott Hartman in 2010.",
-    "interestingFacts": "[\"Named for the thick, snake-like curved hooks curling outward along the top rim of its neck frill.\",\"Originally confused with Albertaceratops before detailed study showed it was a distinct centrosaurine.\",\"Known from a rich monodominant bonebed indicating herding behavior.\"]",
+    "interestingFacts": "[\"Characterized by the presence of thick, distinctive snake-like curved hooks that curl outward along the top rim of its broad, elaborate bony neck frill structure.\",\"Functioned as a low-browsing herd herbivore that sheared tough, fibrous plants using a sharp rhamphotheca beak combined with vertical rows of slicing cheek teeth.\",\"Relied on quadrupedal locomotion with heavily muscled forelimbs and hindlimbs designed to support substantial body weight while navigating dynamic floodplain environments.\",\"Excavated from the prolific Mansfield Bonebed in Montana and formally described by Michael Ryan, Anthony Russell, and Scott Hartman in 2010 to clarify centrosaurine evolution.\"]",
     "sizeNotes": "Measured around 6.0 m in length and ~2.0 tonnes.",
     "sizeEstimate": "{\"length\":{\"value\":6,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":2.1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":2000,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -12387,7 +12387,7 @@
     "sources": "[{\"citation\":\"Ryan, M. J., Russell, A. P., & Hartman, S. (2010). A new chasmosaurine ceratopsid from the Judith River Formation, Montana. In New Perspectives on Horned Dinosaurs, Indiana University Press.\",\"url\":\"https://en.wikipedia.org/wiki/Medusaceratops\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.793Z",
-    "updatedAt": "2026-12-05T11:29:17.012Z"
+    "updatedAt": "2026-12-05T11:38:34.585Z"
   },
   {
     "id": 5530,
@@ -12407,7 +12407,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/6/64/Hungarosaurus_-.jpg\",\"type\":\"art\",\"credit\":\"Elekes Andor (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Hungarosaurus_-.jpg\"}]",
     "discoveryHistory": "Discovered in an open-pit bauxite mine at Iharkút in the Bakony Mountains of Hungary and named by Attila Ősi in 2005.",
-    "interestingFacts": "[\"The best-known ankylosaur from Europe, represented by at least four partial skeletons and hundreds of bones.\",\"Had relatively long, slender legs compared to North American nodosaurs, suggesting a more agile build.\",\"Lived on the subtropical islands of the European Archipelago alongside Bakonydraco.\"]",
+    "interestingFacts": "[\"Represented by at least four partial skeletons and hundreds of isolated elements, making it the most completely known ankylosaurian dinosaur discovered in Europe.\",\"Browsed low-level ferns, soft shrubs, and ground vegetation using a broad muzzle and specialized tooth morphology adapted for shearing soft Mesozoic island flora.\",\"Exhibited relatively long, slender limbs compared to its bulky North American nodosaurid counterparts, suggesting a more agile and swift terrestrial locomotor style.\",\"Inhabited the subtropical islands of the ancient European Archipelago alongside azhdarchoid pterosaurs like Bakonydraco, discovered within an open-pit bauxite mine in Hungary.\"]",
     "sizeNotes": "Measured roughly 4.0 to 4.5 m in length and ~650 kg.",
     "sizeEstimate": "{\"length\":{\"value\":4.2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.3,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":650,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -12417,7 +12417,7 @@
     "sources": "[{\"citation\":\"Ősi, A. (2005). Hungarosaurus tormai, a new ankylosaur (Dinosauria) from the Upper Cretaceous of Hungary. Journal of Vertebrate Paleontology, 25(2), 370-383.\",\"url\":\"https://en.wikipedia.org/wiki/Hungarosaurus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.838Z",
-    "updatedAt": "2026-12-05T11:29:17.069Z"
+    "updatedAt": "2026-12-05T11:38:34.635Z"
   },
   {
     "id": 5531,
@@ -12437,7 +12437,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/c/c0/Anodontosaurus_LM.png\",\"type\":\"art\",\"credit\":\"Levi bernardo (CC BY-SA 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Anodontosaurus_LM.png\"}]",
     "discoveryHistory": "Named by Charles Mortram Sternberg in 1929 from Alberta, Canada; later studies by Victoria Arbour confirmed it as a distinct genus from Euoplocephalus.",
-    "interestingFacts": "[\"Despite its name ('toothless lizard'), it did have teeth—they had simply fallen out of the holotype skull before fossilization.\",\"Wielded a wide, rounded bony tail club used to defend against tyrannosaurids like Albertosaurus.\",\"Its skull bore distinctive broad, flat triangular horns and dense armored tiles.\"]",
+    "interestingFacts": "[\"Its skull featured distinctive broad, flat triangular horns and a dense shield of armored osteoderm tiles covering the head and neck for heavy structural defense.\",\"Operated as a low-level armored grazer and browser, cropping soft herbaceous vegetation across the wet, forested floodplains of the late Cretaceous Horseshoe Canyon Formation.\",\"Wielded a heavy, wide, and rounded bony tail club swung by powerful caudal musculature to actively deter large apex tyrannosaurids such as contemporary Albertosaurus.\",\"Originally named by Charles Mortram Sternberg in 1929 from Alberta deposits, with later taxonomic revisions by Victoria Arbour confirming its status distinct from Euoplocephalus.\"]",
     "sizeNotes": "Measured around 5.0 to 6.0 m in length and ~2.0 tonnes.",
     "sizeEstimate": "{\"length\":{\"value\":5.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":2000,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -12447,7 +12447,7 @@
     "sources": "[{\"citation\":\"Arbour, V. M., & Currie, P. J. (2013). Euoplocephalus tutus and the diversity of ankylosaurid dinosaurs in the Late Cretaceous of Alberta, Canada, and Montana, USA. PLOS ONE, 8(5), e62421.\",\"url\":\"https://en.wikipedia.org/wiki/Anodontosaurus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.884Z",
-    "updatedAt": "2026-12-05T11:29:17.114Z"
+    "updatedAt": "2026-12-05T11:38:34.685Z"
   },
   {
     "id": 5534,
@@ -12467,7 +12467,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/f/fb/Caiuajara_and_Gueragama.jpg\",\"type\":\"art\",\"credit\":\"Tiago R. Simões, Everton Wilner, Michael W. Caldwell, Luiz C. Weinschütz &amp; Alexander W. A. Kellner (CC BY 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Caiuajara_and_Gueragama.jpg\"}]",
     "discoveryHistory": "Discovered in 1971 in Cruzeiro do Oeste, Paraná, Brazil, and formally named in 2014 from a bonebed preserving over 47 individuals.",
-    "interestingFacts": "[\"Preserved in a massive multi-generational bonebed spanning juveniles to adults—proving gregarious, flocking behavior.\",\"Its tall cranial crest grew dramatically larger and more steeply angled as individuals matured.\",\"Inhabited an inland desert oasis rather than a coastal marine habitat.\"]",
+    "interestingFacts": "[\"Exhibits a tall, prominent cranial crest that grew dramatically larger, higher, and more steeply angled as individuals matured from juveniles to full adulthood.\",\"The toothless, beak-like jaws suggest a frugivorous or omnivorous diet, utilizing specialized jaw mechanics to process tough vegetation or seeds near inland waters.\",\"Skeletal proportions demonstrate typical tapejarid flight mechanics, though fossilized trackways and bonebeds indicate a primarily terrestrial, social lifestyle.\",\"Preserved in an extraordinarily dense bonebed spanning over 47 individuals, providing rare, unequivocal evidence of gregarious, multi-generational flocking behavior.\"]",
     "sizeNotes": "Wingspan ranged from 65 cm in juveniles up to 2.35 m in adults.",
     "sizeEstimate": "{\"length\":{\"value\":1.1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.65,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":8,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -12477,7 +12477,7 @@
     "sources": "[{\"citation\":\"Manzig, P. C., et al. (2014). Discovery of a rare pterosaur bone bed in a Cretaceous desert with insights on ontogeny and behavior of flying reptiles. PLOS ONE, 9(8), e100005.\",\"url\":\"https://en.wikipedia.org/wiki/Caiuajara\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.021Z",
-    "updatedAt": "2026-12-05T11:29:17.267Z"
+    "updatedAt": "2026-12-05T11:38:34.833Z"
   },
   {
     "id": 5535,
@@ -12497,7 +12497,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/b/b7/Cryodrakon.jpg\",\"type\":\"art\",\"credit\":\"PaleoEquii (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Cryodrakon.jpg\"}]",
     "discoveryHistory": "Fossils collected in Dinosaur Provincial Park, Alberta, were long referred to Quetzalcoatlus until David Hone, Michael Habib, and François Therrien named Cryodrakon in 2019.",
-    "interestingFacts": "[\"One of the largest flying animals of all time, with large adults reaching a ~10 m wingspan.\",\"Had slightly sturdier, shorter neck vertebrae than Quetzalcoatlus northropi.\",\"Coexisted with Gorgosaurus, Styracosaurus, and Corythosaurus.\"]",
+    "interestingFacts": "[\"Showcases robust, slightly sturdier and shorter neck vertebrae compared to related azhdarchids, yet still capable of supporting a colossal adult wingspan near 10 meters.\",\"Functioned as an apex terrestrial-stalking predator that patrolled floodplains, using its long spear-like beak to hunt small dinosaurs, mammals, and other vertebrates.\",\"Built for soaring flight across vast continental interiors, utilizing thermal updrafts before transitioning to energetic, high-stride terrestrial walking for hunting.\",\"Described in 2019 from Alberta specimens previously assigned to Quetzalcoatlus, confirming that giant azhdarchids inhabited diverse Late Cretaceous North American ecosystems.\"]",
     "sizeNotes": "Subadult wingspan ~5 m; giant adult neck vertebrae indicate ~10 m wingspan.",
     "sizeEstimate": "{\"length\":{\"value\":4.5,\"unit\":\"m\",\"confidence\":\"estimated\"},\"height\":{\"value\":4.8,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":220,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -12507,7 +12507,7 @@
     "sources": "[{\"citation\":\"Hone, D. W. E., Habib, M. B., & Therrien, F. (2019). Cryodrakon boreas, gen. et sp. nov., a Late Cretaceous Canadian azhdarchid pterosaur. Journal of Vertebrate Paleontology, 39(3).\",\"url\":\"https://en.wikipedia.org/wiki/Cryodrakon\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.066Z",
-    "updatedAt": "2026-12-05T11:29:17.317Z"
+    "updatedAt": "2026-12-05T11:38:34.882Z"
   },
   {
     "id": 5536,
@@ -12527,7 +12527,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/1/10/Bakonydraco_BW.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura (http://spinops.blogspot.com) (CC BY 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Bakonydraco_BW.jpg\"}]",
     "discoveryHistory": "Discovered at Iharkút in the Bakony Mountains of Hungary and named by Attila Ősi and colleagues in 2005.",
-    "interestingFacts": "[\"The first pterosaur ever named from Hungary, known from dozens of lower jaws and wing bones.\",\"Had a relatively short, pointed, toothless beak compared to giant long-necked azhdarchids.\",\"Shared its island ecosystem with Hungarosaurus and Rhabdodon.\"]",
+    "interestingFacts": "[\"Characterized by a relatively short, pointed, and entirely toothless beak that contrasts sharply with the extremely elongated jaws of contemporary giant azhdarchids.\",\"Morphological adaptations in the jaw apparatus point toward a versatile diet involving fish, insects, or plant matter on restricted European island environments.\",\"The forelimb bones exhibit robust structural adaptations typical of azhdarchoids, balancing efficient soaring capabilities with capable terrestrial locomotion on land.\",\"Discovered at the Iharkút locality in the Bakony Mountains of Hungary, representing the first named pterosaur from the country alongside armored dinosaurs and birds.\"]",
     "sizeNotes": "Medium-sized pterosaur with a 3.5 to 4.0 m wingspan.",
     "sizeEstimate": "{\"length\":{\"value\":1.5,\"unit\":\"m\",\"confidence\":\"estimated\"},\"height\":{\"value\":1.2,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":18,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -12537,7 +12537,7 @@
     "sources": "[{\"citation\":\"Ősi, A., Weishampel, D. B., & Jianu, C. M. (2005). First evidence of azhdarchid pterosaurs from the Late Cretaceous of Hungary. Acta Palaeontologica Polonica, 50(4), 777-787.\",\"url\":\"https://en.wikipedia.org/wiki/Bakonydraco\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.113Z",
-    "updatedAt": "2026-12-05T11:29:17.365Z"
+    "updatedAt": "2026-12-05T11:38:34.933Z"
   },
   {
     "id": 5537,
@@ -12557,7 +12557,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/e/eb/Aerotitan_sudamericanus.png\",\"type\":\"art\",\"credit\":\"Connor Ashbridge (CC BY 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Aerotitan_sudamericanus.png\"}]",
     "discoveryHistory": "Discovered in Río Negro Province, Patagonia, and formally described by Fernando Novas and colleagues in 2012.",
-    "interestingFacts": "[\"The first unambiguous azhdarchid pterosaur named from South America.\",\"Possessed an elongated, toothless, spear-like snout with a distinctive ridge.\",\"Lived alongside giant Patagonian titanosaurs and abelisaurids near the end of the Cretaceous.\"]",
+    "interestingFacts": "[\"Exhibits an elongated, toothless, spear-like snout reinforced by a distinctive dorsal ridge, anchoring its classification as a specialized apex continental predator.\",\"The postcranial skeleton reflects typical azhdarchid trophic adaptations for targeting small vertebrates, juvenile dinosaurs, and mammals across open floodplains.\",\"Aerodynamic and skeletal metrics suggest powerful soaring capabilities combined with long-legged terrestrial stalking across expansive prehistoric river basins and plains.\",\"Discovered in Río Negro Province, Patagonia, and named in 2012 by Fernando Novas, marking the first definitive azhdarchid pterosaur formally identified in South America.\"]",
     "sizeNotes": "Wingspan estimated at 5.0 to 7.0 m.",
     "sizeEstimate": "{\"length\":{\"value\":2.5,\"unit\":\"m\",\"confidence\":\"estimated\"},\"height\":{\"value\":2.4,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":45,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -12567,7 +12567,7 @@
     "sources": "[{\"citation\":\"Novas, F. E., et al. (2012). First record of an azhdarchid pterosaur from the Late Cretaceous of South America. Cretaceous Research, 38, 128-133.\",\"url\":\"https://en.wikipedia.org/wiki/Aerotitan\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.160Z",
-    "updatedAt": "2026-12-05T11:29:17.412Z"
+    "updatedAt": "2026-12-05T11:38:34.980Z"
   },
   {
     "id": 5542,
@@ -12587,7 +12587,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/3/35/Platypterigius_longmani_DB.jpg\",\"type\":\"art\",\"credit\":\"Bogdanov dmitrchel@mail.ru (CC BY 2.5)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Platypterigius_longmani_DB.jpg\"}]",
     "discoveryHistory": "Described by Heber Longman in 1922 as Ichthyosaurus australis and assigned to Platypterygius longmani by Mary Wade in 1990.",
-    "interestingFacts": "[\"One of the last surviving ichthyosaurs, patrolling the Eromanga Inland Sea of Cretaceous Australia.\",\"Had exceptionally broad, sturdy front flippers with extra finger bones.\",\"Fossilized stomach contents show it even ate hatchling sea turtles and coastal birds.\"]",
+    "interestingFacts": "[\"Platypterygius longmani featured an exceptionally hydrodynamic body shape and exceptionally broad, sturdy front flippers packed with a high number of extra finger bones to withstand severe hydrodynamic stress.\",\"As a fast-swimming marine predator in the Eromanga Inland Sea, its jaws were packed with robust conical teeth designed for seizing slippery prey, with fossilized stomach contents confirming diets of fish and marine turtles.\",\"The species utilized specialized sub-carangiform or thunniform locomotion powered by its stiff caudal fin, while highly evolved sclerotic rings in the large eye sockets supported acute vision in deep or murky waters.\",\"Standing as one of the very last surviving ichthyosaurs before their complete extinction, its well-preserved Australian fossil remains provide critical evolutionary insights into high-latitude Cretaceous marine ecosystems.\"]",
     "sizeNotes": "Measured up to 7.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":7,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.5,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":2000,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -12597,7 +12597,7 @@
     "sources": "[{\"citation\":\"Kear, B. P., Boles, W. E., & Smith, E. T. (2003). Unusual gut contents in a Cretaceous ichthyosaur. Proceedings of the Royal Society B, 270(S2), S206-S208.\",\"url\":\"https://en.wikipedia.org/wiki/Platypterygius\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.396Z",
-    "updatedAt": "2026-12-05T11:29:17.789Z"
+    "updatedAt": "2026-12-05T11:38:35.215Z"
   },
   {
     "id": 5543,
@@ -12617,7 +12617,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/7/78/Brachauchenius_lucasi2DB.jpg\",\"type\":\"art\",\"credit\":\"Dmitry Bogdanov (CC BY 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Brachauchenius_lucasi2DB.jpg\"}]",
     "discoveryHistory": "Named by Samuel Wendell Williston in 1903 from a large skull and skeleton found in Ottawa County, Kansas.",
-    "interestingFacts": "[\"One of the last giant short-necked pliosaurs before mosasaurs took over as apex marine predators.\",\"Possessed a massive, elongated triangular skull over 1.5 m long.\",\"Had only 13 neck vertebrae—far fewer than long-necked elasmosaurs.\"]",
+    "interestingFacts": "[\"Brachauchenius lucasi possessed a massive, heavily built skeleton featuring a remarkably large and elongated triangular skull measuring over 1.5 meters in length coupled with a relatively short neck of only 13 vertebrae.\",\"Operating as an apex marine predator within the Western Interior Seaway, its powerful jaws and robust teeth enabled it to capture and dismember large fish, sharks, sea turtles, and even smaller plesiosaurs.\",\"Biomechanical analyses of its short, rigid neck and massive paddle-like limbs indicate it relied on powerful burst swimming and immense bite force rather than the stealthy maneuvering of long-necked elasmosaurids.\",\"This species represents one of the last giant short-necked pliosaurs to prowl Earth's oceans before mosasaurs completely replaced them, leaving behind exceptionally complete skeletal remains in Cretaceous strata of Kansas.\"]",
     "sizeNotes": "Measured 8.5 to 10.0 m in total length.",
     "sizeEstimate": "{\"length\":{\"value\":9,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.8,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":7000,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -12627,7 +12627,7 @@
     "sources": "[{\"citation\":\"Albright, L. B., III, Gillette, D. D., & Titus, A. L. (2007). Plesiosaurs from the Upper Cretaceous (Cenomanian–Turonian) Tropic Shale of southern Utah, Part 1: New records of the pliosaur Brachauchenius lucasi. Journal of Vertebrate Paleontology, 27(1), 31-40.\",\"url\":\"https://en.wikipedia.org/wiki/Brachauchenius\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.441Z",
-    "updatedAt": "2026-12-05T11:29:17.835Z"
+    "updatedAt": "2026-12-05T11:38:35.263Z"
   },
   {
     "id": 5544,
@@ -12647,7 +12647,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/d/de/Megacephalosaurus_eulerti.jpg\",\"type\":\"art\",\"credit\":\"SpinoDragon145 (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Megacephalosaurus_eulerti.jpg\"}]",
     "discoveryHistory": "Excavated in 1950 in Russell County, Kansas, and formally named as a distinct genus by Bruce Schumacher, Kenneth Carpenter, and Michael Everhart in 2013.",
-    "interestingFacts": "[\"Possessed the largest skull of any known North American plesiosaur, measuring up to 1.75 m long.\",\"Was one of the very last giant pliosaurs in Earth's history.\",\"Long misidentified as Brachauchenius until 2013.\"]",
+    "interestingFacts": "[\"Megacephalosaurus eulerti sported the largest skull known for any North American plesiosaur, with massive cranial architecture stretching up to 1.75 meters in length and featuring robust bone walls to anchor major jaw muscles.\",\"The animal operated as a top-tier marine predator, employing its heavy, conical teeth to firmly seize and dispatch large, agile fish, marine turtles, and contemporary marine reptiles patrolling the shallow inland seas.\",\"Propelled by four large, wing-like flippers operating in underwater flight, its rigid body plan maximized thrust and stability during high-speed pursuits while sensory pits on the skull detected vibrational cues in water.\",\"Long misidentified within historical literature as Brachauchenius until formally redescribed in 2013, it stands among the very last giant pliosaurs of the Mesozoic era, documenting the terminal phase of pliosaurian evolution.\"]",
     "sizeNotes": "Estimated at 6.0 to 9.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":8,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.7,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":6000,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -12657,7 +12657,7 @@
     "sources": "[{\"citation\":\"Schumacher, B. A., Carpenter, K., & Everhart, M. J. (2013). A new Cretaceous pliosaurid (Reptilia, Plesiosauria) from the Carlile Shale (Middle Turonian) of Russell County, Kansas. Journal of Vertebrate Paleontology, 33(3), 613-628.\",\"url\":\"https://en.wikipedia.org/wiki/Megacephalosaurus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.486Z",
-    "updatedAt": "2026-12-05T11:29:17.882Z"
+    "updatedAt": "2026-12-05T11:38:35.309Z"
   },
   {
     "id": 5545,
@@ -12677,7 +12677,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/e/e9/Trinacromerum_BW.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura (http://spinops.blogspot.com) (CC BY 2.5)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Trinacromerum_BW.jpg\"}]",
     "discoveryHistory": "Named by Francis Whittemore Cragin in 1888 from Cretaceous marine chalks in Kansas.",
-    "interestingFacts": "[\"Had a streamlined body, short neck, and long, narrow jaws—convergently resembling a marine dolphin.\",\"Its four large, wing-like flippers enabled rapid underwater 'flight' at high speeds.\",\"One of the most agile and widespread polycotylid plesiosaurs of the Western Interior Seaway.\"]",
+    "interestingFacts": "[\"Trinacromerum bentonianum was characterized by a streamlined, fusiform body, a very short neck, and an elongated, narrow snout lined with numerous slender teeth that convergently resembled the anatomy of modern dolphins.\",\"As a fast-swimming, penguin-like marine pursuer, it hunted small, agile schooling fish by sweeping its narrow jaws rapidly through the water column to snap up prey with pinpoint accuracy and minimal hydrodynamic drag.\",\"Its four large, highly specialized wing-like flippers generated rapid underwater flight mechanics, allowing the animal to achieve remarkable burst speeds and tight turning radiuses within the dynamic pelagic environment.\",\"Representing one of the most agile and widespread polycotylid plesiosaurs of the Western Interior Seaway, its fossil record within North American chalk deposits yields exceptional taphonomic preservation of soft tissue outlines.\"]",
     "sizeNotes": "Measured around 3.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":3,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.65,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":250,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -12687,7 +12687,7 @@
     "sources": "[{\"citation\":\"O'Keefe, F. R. (2001). A cladistic analysis and taxonomic revision of the Plesiosauria (Reptilia: Sauropterygia). Acta Zoologica Fennica, 213.\",\"url\":\"https://en.wikipedia.org/wiki/Trinacromerum\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.532Z",
-    "updatedAt": "2026-12-05T11:29:17.934Z"
+    "updatedAt": "2026-12-05T11:38:35.356Z"
   },
   {
     "id": 5546,
@@ -12707,7 +12707,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/2/23/Polycotylus_NT.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura http://paleoexhibit.blogspot.com/ http://spinops.blogspot.com/ (CC BY-SA 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Polycotylus_NT.jpg\"}]",
     "discoveryHistory": "Named by Edward Drinker Cope in 1869; a 2011 study of a specimen from Kansas revealed a pregnant female with a single large fetus.",
-    "interestingFacts": "[\"A fossilized pregnant mother carrying a single huge fetus (over 1.5 m long) proved plesiosaurs gave live birth and likely invested in parental care.\",\"Had a short neck and broad, powerful flippers built for speed.\",\"Coexisted with giant mosasaurs and Pteranodon in the Niobrara Sea.\"]",
+    "interestingFacts": "[\"Polycotylus latipinnis exhibited a streamlined body plan featuring a short neck and exceptionally broad, powerful flippers optimized for rapid stabilization and agile propulsion through open marine waters.\",\"Operating as a swift pelagic hunter, it targeted agile prey including squid, ammonites, and schooling fishes, utilizing its sharp marginal teeth and rapid strike capability to secure soft-bodied cephalopods.\",\"Physiological adaptations for open ocean survival included high-efficiency thermal regulation and powerful limb girdles capable of enduring continuous swimming stresses across vast pelagic migration routes.\",\"A monumental 2011 discovery of a fossilized pregnant female containing a single massive fetus over 1.5 meters long conclusively proved that advanced plesiosaurs gave live birth and invested heavily in parental care.\"]",
     "sizeNotes": "Adults measured around 4.7 to 5.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":4.8,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.95,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":700,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -12717,7 +12717,7 @@
     "sources": "[{\"citation\":\"O'Keefe, F. R., & Chiappe, L. M. (2011). Viviparity and K-selected life history in a Mesozoic marine plesiosaur (Reptilia, Sauropterygia). Science, 333(6044), 870-873.\",\"url\":\"https://en.wikipedia.org/wiki/Polycotylus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.578Z",
-    "updatedAt": "2026-12-05T11:29:17.979Z"
+    "updatedAt": "2026-12-05T11:38:35.405Z"
   },
   {
     "id": 5547,
@@ -12737,7 +12737,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/6/63/Thalassomedon_haningtoni.jpg\",\"type\":\"art\",\"credit\":\"DiBgd (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Thalassomedon_haningtoni.jpg\"}]",
     "discoveryHistory": "Discovered in 1939 in Baca County, Colorado, and named by Samuel Paul Welles in 1943.",
-    "interestingFacts": "[\"Measured nearly 11 m long, with over half its length made up of a 5.9 m neck containing 62 vertebrae.\",\"Preserved dozens of stomach stones (gastroliths) used for buoyancy or grinding fish.\",\"Its 47 cm skull was armed with long, interlocking needle-like teeth.\"]",
+    "interestingFacts": "[\"Thalassomedon haningtoni reached lengths approaching 11 meters, with more than half of its total length attributed to an extraordinarily long 5.9-meter neck containing an astonishing 62 cervical vertebrae.\",\"Equipped with a 47-centimeter skull armed with long, interlocking needle-like teeth, it functioned as a stealthy ambush predator that swept its elongated neck to surprise schools of fish from afar.\",\"The preservation of dozens of polished stomach stones, or gastroliths, within its abdominal cavity suggests these mineral masses aided in internal ballast regulation or the mechanical breakdown of ingested food.\",\"Recovered from Cretaceous marine deposits in Baca County, Colorado, this elasmosaurid provides profound insights into the extreme morphological specialization and paleobiological limits of extreme long-necked marine reptiles.\"]",
     "sizeNotes": "Measured around 10.8 m in total length.",
     "sizeEstimate": "{\"length\":{\"value\":10.8,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.8,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":3500,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -12747,7 +12747,7 @@
     "sources": "[{\"citation\":\"Welles, S. P. (1943). Elasmosaurid plesiosaurs with description of new material from California and Colorado. Memoirs of the University of California, 13(3), 125-254.\",\"url\":\"https://en.wikipedia.org/wiki/Thalassomedon\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.625Z",
-    "updatedAt": "2026-12-05T11:29:18.022Z"
+    "updatedAt": "2026-12-05T11:38:35.456Z"
   },
   {
     "id": 5548,
@@ -12767,7 +12767,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/8/89/Hydrotherosaurus_NT.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura email:nobu.tamura@yahoo.com http://spinops.blogspot.com/ (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Hydrotherosaurus_NT.jpg\"}]",
     "discoveryHistory": "Discovered in Fresno County, California, and named by Samuel Paul Welles in 1943 in honor of UCMP benefactor Annie Alexander.",
-    "interestingFacts": "[\"Possessed 60 neck vertebrae and a sleek, small head.\",\"One of the most complete Late Cretaceous elasmosaurid skeletons known from the Pacific margin.\",\"Lived right up to the end of the Cretaceous period.\"]",
+    "interestingFacts": "[\"Hydrotherosaurus alexandrae featured an impressive skeletal anatomy characterized by 60 elongated neck vertebrae supporting a sleek, diminutive head atop an exceptionally long and flexible hydrodynamic torso.\",\"Its delicate yet effective dentition and flexible neck allowed it to target pelagic fish and soft-bodied cephalopods inhabiting the productive coastal waters along the ancient Pacific margin of North America.\",\"Locomotion was driven by four synchronized, paddle-like flippers that moved in an aquatic rowing or flying motion, while its extensive tail and streamlined trunk reduced drag during sustained cruising behaviors.\",\"Discovered in Fresno County, California, and named in honor of UCMP benefactor Annie Alexander, it remains one of the most complete Late Cretaceous elasmosaurid skeletons known from Pacific coastal deposits.\"]",
     "sizeNotes": "Measured roughly 7.8 to 8.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":8,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.4,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":2000,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -12777,7 +12777,7 @@
     "sources": "[{\"citation\":\"Welles, S. P. (1943). Elasmosaurid plesiosaurs with description of new material from California and Colorado. Memoirs of the University of California, 13(3).\",\"url\":\"https://en.wikipedia.org/wiki/Hydrotherosaurus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.672Z",
-    "updatedAt": "2026-12-05T11:29:18.065Z"
+    "updatedAt": "2026-12-05T11:38:35.504Z"
   },
   {
     "id": 5549,
@@ -12797,7 +12797,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/8/88/Globidens_paleoart.jpg\",\"type\":\"art\",\"credit\":\"Corbin Rainbolt (CC BY 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Globidens_paleoart.jpg\"}]",
     "discoveryHistory": "Named by Dale Russell in 1975 from well-preserved cranial material in South Dakota.",
-    "interestingFacts": "[\"Instead of sharp, conical fish-catching teeth, its jaws were packed with rounded, mushroom-shaped crushing teeth.\",\"Had a robust, heavily muscled skull capable of cracking hard mollusk shells.\",\"Avoided direct competition with fish-eating mosasaurs like Tylosaurus by specializing on armored prey.\"]",
+    "interestingFacts": "[\"Globidens dakotensis possessed a robust, heavily muscled skull designed to withstand immense crushing pressures, coupled with a jaw apparatus uniquely modified away from standard pointed reptile teeth.\",\"Instead of sharp, conical fish-catching teeth, its jaws were densely packed with rounded, mushroom-shaped crushing teeth specifically adapted for pulverizing the hard shells of ammonites and large sea turtles.\",\"Its massive lower jaw adductor musculature generated incredible bite forces, allowing this mosasaur to specialize on armored durophagous prey that other contemporaneous marine predators could not effectively consume.\",\"By occupying this specialized durophagous trophic niche, it successfully avoided direct competition with fish-eating mosasaurs like Tylosaurus, highlighting the complex ecological partitioning within Late Cretaceous seas.\"]",
     "sizeNotes": "Measured around 6.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":6,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":1000,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -12807,7 +12807,7 @@
     "sources": "[{\"citation\":\"Russell, D. A. (1975). A new species of Globidens from South Dakota, and a review of globidentine mosasaurs. Fieldiana Geology, 33(13), 235-256.\",\"url\":\"https://en.wikipedia.org/wiki/Globidens\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.721Z",
-    "updatedAt": "2026-12-05T11:29:18.114Z"
+    "updatedAt": "2026-12-05T11:38:35.555Z"
   },
   {
     "id": 5550,
@@ -12827,7 +12827,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/9/99/Taniwhasaurus.jpg\",\"type\":\"art\",\"credit\":\"Dmitry Bogdanov (Public domain)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Taniwhasaurus.jpg\"}]",
     "discoveryHistory": "Named by James Hector in 1874 from Haumuri Bluff, New Zealand, after the Māori water spirit 'Taniwha'.",
-    "interestingFacts": "[\"A Southern Hemisphere sister taxon to the North American giant Tylosaurus.\",\"Also known from Late Cretaceous deposits in Antarctica and Japan.\",\"Featured a toothless bony ram at the tip of its snout.\"]",
+    "interestingFacts": "[\"Taniwhasaurus oweni displayed typical tylosaurine skeletal traits, most notably featuring a distinctive, toothless bony ram at the very tip of its elongated snout used for ramming or stunning prey.\",\"As a large Southern Hemisphere apex predator, it utilized its robust jaws and recurved marginal teeth to capture a wide array of marine vertebrates including fish, other plesiosaurs, and assorted marine reptiles.\",\"Its powerful vertebral column and elongated body plan provided tremendous propulsive force for high-speed predatory strikes, matching the ecological role of northern tylosaurs in southern marine realms.\",\"Originally named by James Hector in 1874 after the legendary Māori water spirit Taniwha, its fossil occurrences across New Zealand, Antarctica, and Japan highlight a remarkably wide geographic distribution in southern oceans.\"]",
     "sizeNotes": "Measured around 7.0 to 10.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":8,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.3,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":2500,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -12837,7 +12837,7 @@
     "sources": "[{\"citation\":\"Caldwell, M. W., et al. (2005). Redescriptions of Taniwhasaurus oweni (Mosasauridae, Squamata) from the Late Cretaceous of New Zealand. Journal of Vertebrate Paleontology, 25(3).\",\"url\":\"https://en.wikipedia.org/wiki/Taniwhasaurus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.768Z",
-    "updatedAt": "2026-12-05T11:29:18.163Z"
+    "updatedAt": "2026-12-05T11:38:35.603Z"
   },
   {
     "id": 5551,
@@ -12857,7 +12857,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/b/b7/Protosphyraena_perniciosa.png\",\"type\":\"art\",\"credit\":\"Fishboy86164577 (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Protosphyraena_perniciosa.png\"}]",
     "discoveryHistory": "Named by Edward Drinker Cope in 1874 from the Niobrara Chalk of Kansas.",
-    "interestingFacts": "[\"Resembled a modern swordfish, but belonged to an extinct ray-finned fish group (Pachycormiformes).\",\"Possessed remarkably long, saber-like, serrated pectoral fins spanning nearly 1 m each.\",\"Armed with large, laterally flattened fang-like teeth for slicing prey.\"]",
+    "interestingFacts": "[\"Protosphyraena perniciosa possessed a pointed rostral bill and remarkably long, saber-like, serrated pectoral fins that spanned nearly one meter each, creating an exceptionally hydrodynamic and rigid skeletal profile.\",\"Operating as a fast-swimming pelagic predator, it slashed through dense schools of fish using large, laterally flattened, fang-like teeth designed to inflict devastating wounds on sizable marine prey.\",\"Its high-aspect-ratio caudal fin and specialized fin geometries enabled sustained high-speed cruising and rapid acceleration, mirroring the ecological design of modern billfishes despite belonging to an extinct group.\",\"Though belonging to the extinct pachycormiform ray-finned fish lineage rather than true teleost billfishes, its well-preserved remains from the Niobrara Chalk illustrate remarkable convergent evolution in Cretaceous pelagic zones.\"]",
     "sizeNotes": "Measured 2.0 to 3.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":2.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.6,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":90,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -12867,7 +12867,7 @@
     "sources": "[{\"citation\":\"Friedman, M., et al. (2010). 100-million-year dynasty of giant planktivorous bony fishes in the Mesozoic seas. Science, 327(5968), 990-993.\",\"url\":\"https://en.wikipedia.org/wiki/Protosphyraena\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.814Z",
-    "updatedAt": "2026-12-05T11:29:18.207Z"
+    "updatedAt": "2026-12-05T11:38:35.654Z"
   },
   {
     "id": 5552,
@@ -12887,7 +12887,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/f/fc/Enchodus_petrosus.png\",\"type\":\"art\",\"credit\":\"Fishboy86164577 (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Enchodus_petrosus.png\"}]",
     "discoveryHistory": "Named by Edward Drinker Cope in 1874; one of the most common fossil vertebrates in North American Late Cretaceous marine chalks.",
-    "interestingFacts": "[\"Famous for its pair of disproportionately huge fangs at the front of both upper and lower jaws.\",\"Served as a vital prey item for mosasaurs, plesiosaurs, Xiphactinus, and seabirds.\",\"Belonged to Aulopiformes, the same order as modern lizardfishes and deep-sea lancetfishes.\"]",
+    "interestingFacts": "[\"Enchodus petrosus is instantly distinguished by a prominent pair of disproportionately huge palatine and dentary fangs at the front of both upper and lower jaws.\",\"The saber-like dentition functioned to impale and secure elusive soft-bodied prey such as squid and smaller schooling teleosts in ancient pelagic marine settings.\",\"Undulating body movements and streamlined proportions provided rapid burst acceleration, allowing this predatory fish to ambush prey in open water columns.\",\"Thriving widely across North American Late Cretaceous chalk seas, it served as a crucial mid-trophic predator before falling prey to giant marine reptiles.\"]",
     "sizeNotes": "Typically 1.0 to 1.5 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":1.3,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.28,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":12,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -12897,7 +12897,7 @@
     "sources": "[{\"citation\":\"Goody, P. C. (1976). Enchodus (Teleostei: Enchodontidae) from the Upper Cretaceous Pierre Shale of Wyoming and South Dakota. Palaeontographica Abteilung A, 152.\",\"url\":\"https://en.wikipedia.org/wiki/Enchodus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.862Z",
-    "updatedAt": "2026-12-05T11:29:18.251Z"
+    "updatedAt": "2026-12-05T11:38:35.703Z"
   },
   {
     "id": 5553,
@@ -12917,7 +12917,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/7/71/Bonnerichthys_gladius.jpg\",\"type\":\"art\",\"credit\":\"DiBgd (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Bonnerichthys_gladius.jpg\"}]",
     "discoveryHistory": "Named in 2010 by Matt Friedman and colleagues from specimens collected by the Bonner family in Kansas.",
-    "interestingFacts": "[\"Revealed that giant filter-feeding bony fishes (analogous to modern whale sharks and baleen whales) thrived for over 100 million years in Mesozoic seas.\",\"Reached 5 to 6 m in length while feeding exclusively on plankton.\",\"Its toothless jaws and long pectoral fins were previously misattributed to swordfish-like Protosphyraena.\"]",
+    "interestingFacts": "[\"Bonnerichthys gladius possessed remarkably wide, toothless jaws paired with elongated pectoral fins that were historically misidentified as swordfish fragments.\",\"It utilized specialized wide-gape gill rakers to strain massive volumes of planktonic organisms from the water column, operating as a suspension feeder.\",\"Continuous slow cruising through warm epicontinental seas enabled this giant bony fish to sustain its massive filter-feeding requirements with high energy efficiency.\",\"Its discovery proved that giant planktivorous bony fishes flourished in Mesozoic oceans for over one hundred million years alongside marine reptiles and sharks.\"]",
     "sizeNotes": "Measured around 5.0 to 6.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":5.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.2,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":900,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -12927,7 +12927,7 @@
     "sources": "[{\"citation\":\"Friedman, M., et al. (2010). 100-million-year dynasty of giant planktivorous bony fishes in the Mesozoic seas. Science, 327(5968), 990-993.\",\"url\":\"https://en.wikipedia.org/wiki/Bonnerichthys\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.910Z",
-    "updatedAt": "2026-12-05T11:29:18.297Z"
+    "updatedAt": "2026-12-05T11:38:35.752Z"
   },
   {
     "id": 5554,
@@ -12947,7 +12947,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/f/f3/Parapuzosia_seppenradensis_1.jpg\",\"type\":\"art\",\"credit\":\"Gunnar Ries (CC BY-SA 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Parapuzosia_seppenradensis_1.jpg\"}]",
     "discoveryHistory": "Discovered in 1895 in a quarry at Seppenrade, Germany, and named by Hermann Landois in 1895.",
-    "interestingFacts": "[\"The largest known ammonite species on Earth—the holotype shell measures 1.74 m across, and with its missing living chamber would have reached ~2.55 m in diameter.\",\"Its shell alone weighed hundreds of kilograms when filled with water and tissue.\",\"2021 studies suggest giant Parapuzosia evolved huge sizes partly as a defense against mosasaurs.\"]",
+    "interestingFacts": "[\"Parapuzosia seppenradensis attained an enormous shell diameter reaching up to two and a half meters, making it the largest documented ammonite species known.\",\"As a slow-cruising pelagic carnivore, it hunted crustaceans, small fishes, and smaller cephalopods across ancient shallow epicontinental marine platforms.\",\"Buoyancy was regulated through complex internal septa chambers, while defensive shell growth protected it from the crushing jaws of contemporary predators.\",\"Recent paleontological studies indicate that these gigantic ammonites evolved exceptionally massive shell proportions primarily as a deterrent against mosasaurs.\"]",
     "sizeNotes": "Shell diameter up to 1.8–2.55 m; estimated mass ~1,455 kg in life.",
     "sizeEstimate": "{\"length\":{\"value\":2.55,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":2.55,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":1450,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -12957,6 +12957,6 @@
     "sources": "[{\"citation\":\"Ifrim, C., et al. (2021). Ontogeny, evolution and palaeogeographic distribution of the world's largest ammonite Parapuzosia (P.) seppenradensis. PLOS ONE, 16(11), e0258510.\",\"url\":\"https://en.wikipedia.org/wiki/Parapuzosia_seppenradensis\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.958Z",
-    "updatedAt": "2026-12-05T11:29:18.340Z"
+    "updatedAt": "2026-12-05T11:38:35.800Z"
   }
 ]

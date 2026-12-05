@@ -6017,7 +6017,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/6/68/Hybodus_hauffianus.png\",\"type\":\"art\",\"credit\":\"Gasmasque (CC BY 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Hybodus_hauffianus.png\"}]",
     "discoveryHistory": "Exceptionally complete specimens preserving skin, cartilage, and stomach contents (over 200 belemnites) were excavated at Holzmaden by Bernhard Hauff.",
-    "interestingFacts": "[\"Featured a prominent serrated spine in front of each dorsal fin for defense.\",\"Males possessed hooked cephalic spines on top of their heads.\",\"Stomach contents from Holzmaden prove it preyed heavily on Jurassic belemnites.\"]",
+    "interestingFacts": "[\"Featured a prominent serrated spine in front of each dorsal fin for active defense, alongside males possessing hooked cephalic spines on top of their heads.\",\"Opportunistic marine predator equipped with both sharp front teeth for capturing fish and squid, and blunt rear teeth for crushing hard shells.\",\"Measured about 2.0 m in length, displaying a streamlined, active swimming lifestyle typical of successful Jurassic coastal cartilaginous fishes.\",\"Exceptionally complete specimens preserving skin, cartilage, and stomach contents including over 200 belemnites were excavated at Holzmaden by Bernhard Hauff.\"]",
     "sizeNotes": "Measured about 2.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.45,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":75,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -6027,7 +6027,7 @@
     "sources": "[{\"citation\":\"Maisey, J. G. (1987). Cranial anatomy of the Lower Jurassic shark Hybodus reticulatus. American Museum Novitates, 2878.\",\"url\":\"https://en.wikipedia.org/wiki/Hybodus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.675Z",
-    "updatedAt": "2026-12-05T11:29:15.046Z"
+    "updatedAt": "2026-12-05T11:38:32.377Z"
   },
   {
     "id": 5513,
@@ -6047,7 +6047,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/4/49/Ledumahadi_NT.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura Email:nobu.tamura@yahoo.com http://spinops.blogspot.com/ http://paleoexhibit.blogspot.com/ (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Ledumahadi_NT.jpg\"}]",
     "discoveryHistory": "Excavated in the Free State Province of South Africa and named by Blair McPhee and colleagues in 2018.",
-    "interestingFacts": "[\"At ~12 tonnes, it was likely the largest land animal on Earth during the Early Jurassic.\",\"Walked on four limbs with slightly flexed, crouching forelimbs rather than the straight columnar legs of true sauropods.\",\"Demonstrates that dinosaurs evolved multi-ton gigantism multiple times before true sauropods dominated.\"]",
+    "interestingFacts": "[\"Ledumahadi mafube exhibited massive skeletal proportions with heavily built limbs, standing approximately 4.0 meters tall at the back and weighing roughly 12 tonnes.\",\"As a high-bulk herbivore, its robust dentition and digestive apparatus were adapted for processing tough conifers and cycads across Early Jurassic South Africa.\",\"It ambulated on four limbs with slightly flexed, crouching forelimbs rather than the straight columnar pillars characteristic of later, gigantic sauropod dinosaurs.\",\"Excavated in the Free State Province of South Africa, it demonstrates that multi-ton gigantism evolved independently among early sauropodomorph lineages.\"]",
     "sizeNotes": "Estimated at ~10 m long, 4.0 m tall at the back, and ~12 tonnes.",
     "sizeEstimate": "{\"length\":{\"value\":10,\"unit\":\"m\",\"confidence\":\"estimated\"},\"height\":{\"value\":4,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":12000,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
@@ -6057,7 +6057,7 @@
     "sources": "[{\"citation\":\"McPhee, B. W., et al. (2018). A giant dinosaur from the earliest Jurassic of South Africa and the transition to quadrupedality in early sauropodomorphs. Current Biology, 28(19), 3143-3151.\",\"url\":\"https://en.wikipedia.org/wiki/Ledumahadi\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.027Z",
-    "updatedAt": "2026-12-05T11:29:16.285Z"
+    "updatedAt": "2026-12-05T11:38:33.798Z"
   },
   {
     "id": 5514,
@@ -6077,7 +6077,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/d/dd/Lexovisaurus.png\",\"type\":\"art\",\"credit\":\"D2Hills (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Lexovisaurus.png\"}]",
     "discoveryHistory": "Originally named Omosaurus durobrivensis by Richard Lydekker in 1893 and placed in Lexovisaurus by Robert Hoffstetter in 1957.",
-    "interestingFacts": "[\"One of the oldest known stegosaurs from the Middle Jurassic of Europe.\",\"Featured narrow, flat back plates and a pair of long, pointed shoulder (parascapular) spikes.\",\"Its fossils were washed into marine Oxford Clay deposits, preserving them alongside plesiosaurs.\"]",
+    "interestingFacts": "[\"Lexovisaurus durobrivensis featured narrow, flat osteoderm plates along its back accompanied by a distinctive pair of long, pointed parascapular shoulder spikes.\",\"As a low-browsing herbivore, its weak jaws and small, leaf-shaped teeth were specialized for cropping ferns, cycads, and other low-lying Jurassic vegetation.\",\"Its quadrupedal locomotion relied on robust, pillar-like hindlimbs and shorter forelimbs, trading speed for stability while navigating dense riparian habitats.\",\"Originally named by Richard Lydekker in 1893, its fossils were preserved within marine Oxford Clay deposits alongside contemporary marine reptiles like plesiosaurs.\"]",
     "sizeNotes": "Measured about 5.0 to 6.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":5.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":2.2,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":1800,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -6087,7 +6087,7 @@
     "sources": "[{\"citation\":\"Maidment, S. C. R., et al. (2008). Systematics and phylogeny of Stegosauria (Dinosauria: Ornithischia). Journal of Systematic Palaeontology, 6(4), 367-407.\",\"url\":\"https://en.wikipedia.org/wiki/Lexovisaurus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.076Z",
-    "updatedAt": "2026-12-05T11:29:16.328Z"
+    "updatedAt": "2026-12-05T11:38:33.848Z"
   },
   {
     "id": 5532,
@@ -6107,7 +6107,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/9/96/Dearc_restoration.jpg\",\"type\":\"art\",\"credit\":\"El fosilmaníaco (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Dearc_restoration.jpg\"}]",
     "discoveryHistory": "Discovered in 2017 on the Isle of Skye, Scotland, by Amelia Penny and described by Natalia Jagielska and Stephen Brusatte in 2022.",
-    "interestingFacts": "[\"The largest known Jurassic pterosaur, with a wingspan exceeding 2.5 m despite being a subadult.\",\"Exceptionally 3D-preserved skeleton showing large optic lobes for sharp aerial vision.\",\"Proved that pterosaurs reached large body sizes well before the Cretaceous.\"]",
+    "interestingFacts": "[\"The skeleton exhibits exceptionally three-dimensional preservation featuring elongated wing phalanges and a robust shoulder girdle supporting its impressive subadult frame.\",\"The slender jaws are lined with interlocking conical teeth specialized for snatching slippery fishes and soft-bodied cephalopods from coastal waters.\",\"Anatomical analysis reveals remarkably large optic lobes within the skull, indicating highly acute visual faculties essential for targeted marine surface foraging.\",\"Discovered in 2017 on the Isle of Skye, Scotland, this taxon fundamentally redefined our understanding of Middle Jurassic pterosaur gigantism before the Cretaceous.\"]",
     "sizeNotes": "Wingspan estimated at 2.5 to 3.0 m; body length ~1.9 m.",
     "sizeEstimate": "{\"length\":{\"value\":1.9,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.5,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":8,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -6117,7 +6117,7 @@
     "sources": "[{\"citation\":\"Jagielska, N., et al. (2022). A skeleton from the Middle Jurassic of Scotland illuminates an earlier origin of large pterosaurs. Current Biology, 32(6), 1446-1453.\",\"url\":\"https://en.wikipedia.org/wiki/Dearc\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.930Z",
-    "updatedAt": "2026-12-05T11:29:17.164Z"
+    "updatedAt": "2026-12-05T11:38:34.733Z"
   },
   {
     "id": 5533,
@@ -6137,7 +6137,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/e/ef/Dendrorhynchoides_taking_a_nightime_flight.png\",\"type\":\"art\",\"credit\":\"Spinosaurus7777 (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Dendrorhynchoides_taking_a_nightime_flight.png\"}]",
     "discoveryHistory": "Named in 1998 by Ji Shu'an and Ji Qiang from Liaoning Province, China.",
-    "interestingFacts": "[\"Had a short, frog-like wide skull with huge forward-facing eyes for catching insects in dim light.\",\"Unlike other short-tailed anurognathids, specimens show a moderately long tail.\",\"Covered in insulating hair-like pycnofibers.\"]",
+    "interestingFacts": "[\"Possessed a short, frog-like wide skull housing dense, fine pycnofibers across its integument and an unexpectedly moderately long tail structure unlike other relatives.\",\"The jaws and dentition were adapted for nocturnal or crepuscular aerial insectivory, snatching flying insects on the wing with specialized precision timing.\",\"Enlarged forward-facing orbits within the broad cranium provided exceptional binocular vision optimized for tracking tiny, erratic prey targets in dim light conditions.\",\"Originally named in 1998 from the famous fossil beds of Liaoning Province, China, providing key insights into the ecological diversity of anurognathid pterosaurs.\"]",
     "sizeNotes": "Tiny insectivorous pterosaur with a ~40 cm wingspan.",
     "sizeEstimate": "{\"length\":{\"value\":0.15,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.08,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":0.05,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -6147,7 +6147,7 @@
     "sources": "[{\"citation\":\"Hone, D. W. E., & Lü, J. (2010). A new specimen of Dendrorhynchoides (Pterosauria: Anurognathidae) with a long tail and the evolution of the anurognathid tail. Acta Geoscientica Sinica, 31(S1).\",\"url\":\"https://en.wikipedia.org/wiki/Dendrorhynchoides\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:24.975Z",
-    "updatedAt": "2026-12-05T11:29:17.209Z"
+    "updatedAt": "2026-12-05T11:38:34.782Z"
   },
   {
     "id": 5540,
@@ -6167,7 +6167,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/3/3f/Attenborosaurus_conybeari.JPG\",\"type\":\"art\",\"credit\":\"Ghedoghedo (CC BY-SA 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Attenborosaurus_conybeari.JPG\"}]",
     "discoveryHistory": "Originally described from Dorset in 1881 and named Attenborosaurus by Robert Bakker in 1993 in honor of Sir David Attenborough.",
-    "interestingFacts": "[\"Combined a relatively long, flexible neck with a large, robust pliosaurid-like head.\",\"The original holotype specimen was destroyed during a WWII bombing raid in Bristol, though a cast survived.\",\"Preserved skin impressions show smooth, scale-free skin.\"]",
+    "interestingFacts": "[\"Combines a remarkably long, flexible neck with a robust pliosaurid-like cranium, creating an unusual intermediate skeletal morphotype among Early Jurassic reptiles.\",\"The dentition and jaw structure were finely tuned for ambushing fast-swimming Jurassic fishes and soft-bodied cephalopods in open shelf marine environments.\",\"Propelled through the water column using four modified flippers, while the supple neck provided rapid striking ability against agile, evasive aquatic prey.\",\"Though the original holotype housed in Bristol was tragically destroyed during a World War II bombing raid, surviving casts continue to preserve rare scale-free skin.\"]",
     "sizeNotes": "Measured around 5.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.9,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":800,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -6177,7 +6177,7 @@
     "sources": "[{\"citation\":\"Bakker, R. T. (1993). Plesiosaur extinction cycles—events that mark the beginning, middle and end of the Cretaceous. Geological Association of Canada Special Paper, 39.\",\"url\":\"https://en.wikipedia.org/wiki/Attenborosaurus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.300Z",
-    "updatedAt": "2026-12-05T11:29:17.547Z"
+    "updatedAt": "2026-12-05T11:38:35.120Z"
   },
   {
     "id": 5541,
@@ -6197,7 +6197,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/7/70/Muraenosaurus_BW.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura (http://spinops.blogspot.com) (CC BY 2.5)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Muraenosaurus_BW.jpg\"}]",
     "discoveryHistory": "Named by Harry Govier Seeley in 1874 from fossils collected by Alfred Leeds near Peterborough, England.",
-    "interestingFacts": "[\"Had 44 elongated neck vertebrae—over half of its entire 5.2 m body length.\",\"Named after the moray eel because of its remarkably long, thin neck and tiny skull.\",\"Represented by multiple nearly complete skeletons in the Natural History Museum, London.\"]",
+    "interestingFacts": "[\"Features an extreme vertebral count with 44 elongated neck segments, comprising over half of the animal's total skeletal length of approximately 5.2 meters.\",\"The tiny skull and delicate, needle-like teeth were specialized for snapping up shoaling fish and small belemnites swept along by Middle Jurassic currents.\",\"Locomotion relied on synchronized strokes of four paddle-like limbs, while the exceptionally long, flexible neck allowed covert positioning before striking prey.\",\"First named by Harry Govier Seeley in 1874 based on exceptional fossils collected by Alfred Leeds near Peterborough, England, represented by multiple skeletons.\"]",
     "sizeNotes": "Measured about 5.2 to 6.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":5.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":900,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -6207,6 +6207,6 @@
     "sources": "[{\"citation\":\"Andrews, C. W. (1910). A Descriptive Catalogue of the Marine Reptiles of the Oxford Clay, Part I. British Museum (Natural History).\",\"url\":\"https://en.wikipedia.org/wiki/Muraenosaurus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:25.349Z",
-    "updatedAt": "2026-12-05T11:29:17.595Z"
+    "updatedAt": "2026-12-05T11:38:35.168Z"
   }
 ]

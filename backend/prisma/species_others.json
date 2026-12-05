@@ -3587,7 +3587,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/1/12/Marrella_splendens_reconstruction_by_Haug_et_al.png\",\"type\":\"art\",\"credit\":\"Joachim T. Haug, Christopher Castellani, Carolin Haug, Dieter Waloszek, Andreas Maas (CC BY 2.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Marrella_splendens_reconstruction_by_Haug_et_al.png\"}]",
     "discoveryHistory": "Discovered by Charles Doolittle Walcott in 1909 in the Burgess Shale of British Columbia and informally nicknamed the 'lace crab'. Over 25,000 specimens have been recovered.",
-    "interestingFacts": "[\"The most abundant arthropod fossil in the Walcott Quarry of the Burgess Shale.\",\"Possessed a distinctive cephalic shield bearing two pairs of backward-sweeping spines.\",\"Preserved microscopic diffraction gratings on its spines indicating iridescent structural coloration in life.\"]",
+    "interestingFacts": "[\"The most abundant arthropod fossil in the Walcott Quarry of the Burgess Shale, featuring a distinct cephalic shield with two pairs of backward-sweeping spines.\",\"Fed on suspended organic particles and small benthic detritus near the Cambrian seafloor using specialized cephalic appendages adapted for particulate gathering.\",\"Possessed a small benthic-nektonic arthropod body reaching roughly 2 cm in length, likely swimming or walking in shallow marine waters with synchronized limb pairs.\",\"Preserved microscopic diffraction gratings on its spines indicating iridescent structural coloration in life, offering rare insight into Cambrian visual signaling.\"]",
     "sizeNotes": "Small benthic-nektonic arthropod reaching roughly 2 cm in body length.",
     "sizeEstimate": "{\"length\":{\"value\":0.02,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.005,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":0.001,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -3597,7 +3597,7 @@
     "sources": "[{\"citation\":\"Whittington, H. B. (1971). Redescription of Marrella splendens (Trilobitoidea) from the Burgess Shale. Geological Survey of Canada Bulletin, 209.\",\"url\":\"https://en.wikipedia.org/wiki/Marrella\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:20.869Z",
-    "updatedAt": "2026-12-05T10:31:20.869Z"
+    "updatedAt": "2026-12-05T11:38:31.140Z"
   },
   {
     "id": 5463,
@@ -3617,7 +3617,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/6/60/Hurdia_victoria_pair.jpg\",\"type\":\"art\",\"credit\":\"Apokryltaros (CC BY-SA 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Hurdia_victoria_pair.jpg\"}]",
     "discoveryHistory": "First named by Charles Walcott in 1912 from an isolated carapace; its full anatomy was only assembled in 2009 by Allison Daley and colleagues.",
-    "interestingFacts": "[\"Featured a massive, hollow three-part anterior carapace projecting well ahead of its head.\",\"Its body flaps were relatively small, suggesting it was a slower, benthic-cruising predator than Anomalocaris.\",\"Historically, its isolated parts were misidentified as crustaceans, jellyfish, and sea cucumbers.\"]",
+    "interestingFacts": "[\"Featured a massive, hollow three-part anterior carapace projecting well ahead of its head, protecting delicate sensory organs and balancing its swimming posture.\",\"Used spinose frontal appendages and a circular oral cone to capture and crush soft-bodied and lightly armored prey within shallow tropical shelf environments.\",\"Its body flaps were relatively small compared to other radiodonts, suggesting it was a slower, benthic-cruising predator operating near the muddy seafloor.\",\"Historically, its isolated parts were misidentified as separate crustaceans, jellyfish, and sea cucumbers until comprehensive anatomical revision resolved its form.\"]",
     "sizeNotes": "Reached up to about 20 cm in total length, making it a mid-sized Cambrian radiodont.",
     "sizeEstimate": "{\"length\":{\"value\":0.2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.05,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":0.15,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -3627,7 +3627,7 @@
     "sources": "[{\"citation\":\"Daley, A. C., et al. (2009). The Burgess Shale Anomalocaridid Hurdia and Its Significance for Early Euarthropod Evolution. Science, 323(5921), 1597-1600.\",\"url\":\"https://en.wikipedia.org/wiki/Hurdia\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:21.622Z",
-    "updatedAt": "2026-12-05T11:29:13.860Z"
+    "updatedAt": "2026-12-05T11:38:31.252Z"
   },
   {
     "id": 5464,
@@ -3647,7 +3647,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/9/92/20191205_Aegirocassis_benmoulai_Aegirocassis_benmoulae.png\",\"type\":\"art\",\"credit\":\"Junnn11 (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:20191205_Aegirocassis_benmoulai_Aegirocassis_benmoulae.png\"}]",
     "discoveryHistory": "Discovered by Moroccan fossil collector Mohamed Ben Moula in the Fezouata Biota and formally described by Peter Van Roy, Allison Daley, and Derek Briggs in 2015.",
-    "interestingFacts": "[\"At roughly 2 meters long, it was one of the largest arthropods ever to live.\",\"Demonstrated that giant filter-feeding radiodonts thrived 30 million years after the Cambrian.\",\"Preserved both dorsal and ventral swimming flaps on each trunk segment, clarifying the origin of biramous arthropod limbs.\"]",
+    "interestingFacts": "[\"At roughly 2 meters long, it was one of the largest arthropods ever to live, featuring complex bilateral segmentation and robust head appendages.\",\"Suspension-fed on plankton using fine, comb-like mesh spines on its frontal appendages, filtering vast volumes of water as it cruised open marine ecosystems.\",\"Preserved both dorsal and ventral swimming flaps on each trunk segment, providing crucial evolutionary clues clarifying the origin of biramous arthropod limbs.\",\"Discovered in the Fezouata Biota, it demonstrated that giant filter-feeding radiodonts thrived successfully 30 million years after the end of the Cambrian period.\"]",
     "sizeNotes": "Three-dimensionally preserved specimens indicate a length of approximately 2.0 m.",
     "sizeEstimate": "{\"length\":{\"value\":2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.4,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":20,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -3657,7 +3657,7 @@
     "sources": "[{\"citation\":\"Van Roy, P., Daley, A. C., & Briggs, D. E. G. (2015). Anomalocaridid trunk limb homology revealed by a giant filter-feeder with paired flaps. Nature, 522, 77-80.\",\"url\":\"https://en.wikipedia.org/wiki/Aegirocassis\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:21.673Z",
-    "updatedAt": "2026-12-05T11:29:14.066Z"
+    "updatedAt": "2026-12-05T11:38:31.305Z"
   },
   {
     "id": 5465,
@@ -3677,7 +3677,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/5/57/Trilobite_life_restoration.jpg\",\"type\":\"art\",\"credit\":\"Fossiladder13 (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Trilobite_life_restoration.jpg\"}]",
     "discoveryHistory": "Discovered in 1998 along the shores of Hudson Bay near Churchill, Manitoba, and formally described in 2003 by David Rudkin and colleagues.",
-    "interestingFacts": "[\"Holds the record as the largest complete trilobite ever discovered at 72 cm long.\",\"Its smooth, broad cephalon and pygidium were nearly equal in size, giving the genus its name.\",\"Lived in warm, shallow tropical seas covering North America during the Late Ordovician.\"]",
+    "interestingFacts": "[\"Holds the record as the largest complete trilobite ever discovered, with the holotype measuring an impressive 72 cm in length and 40 cm in width.\",\"Benthic predator and scavenger that likely hunted soft-bodied worms and small invertebrates on the seafloor using its large mouthparts and robust ventral plates.\",\"Its smooth, broad cephalon and pygidium were nearly equal in size, giving the genus its name and providing hydrodynamic stability during burrowing activities.\",\"Lived in warm, shallow tropical seas covering North America during the Late Ordovician, preserved exceptionally within fine-grained limestone beds in Canada.\"]",
     "sizeNotes": "Holotype specimen MM I-3214 measures 72 cm in length and 40 cm in width.",
     "sizeEstimate": "{\"length\":{\"value\":0.72,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.08,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":4.5,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -3687,7 +3687,7 @@
     "sources": "[{\"citation\":\"Rudkin, D. M., et al. (2003). The world's biggest trilobite—Isotelus rex new species from the Upper Ordovician of northern Manitoba, Canada. Journal of Paleontology, 77(1), 99-112.\",\"url\":\"https://en.wikipedia.org/wiki/Isotelus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:21.722Z",
-    "updatedAt": "2026-12-05T10:31:21.722Z"
+    "updatedAt": "2026-12-05T11:38:31.357Z"
   },
   {
     "id": 5466,
@@ -3707,7 +3707,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/b/b3/Cameroceras_trentoneseNV_2.jpg\",\"type\":\"art\",\"credit\":\"Offy (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Cameroceras_trentoneseNV_2.jpg\"}]",
     "discoveryHistory": "Named by Timothy Abbott Conrad in 1842 from fossils found in New York's Trenton Limestone, making it one of the earliest-described giant Paleozoic cephalopods.",
-    "interestingFacts": "[\"Possessed a massive, straight, chambered conical shell (orthocone) that functioned as a buoyancy control tank.\",\"Was among the largest apex predators of Ordovician oceans.\",\"Used a siphuncle tube running through its chambers to adjust gas and fluid levels.\"]",
+    "interestingFacts": "[\"Possessed a massive, straight, chambered conical shell known as an orthocone that functioned as an advanced buoyancy control tank for pelagic cruising.\",\"Ambush predator that used muscular tentacles and a keratinous beak to capture trilobites, eurypterids, and early fishes as one of the ultimate apex predators.\",\"Used a siphuncle tube running through its chambered shell to actively adjust gas and fluid levels, regulating depth in the turbulent Ordovician water column.\",\"Originally named from New York's Trenton Limestone, with shell fragments supporting lengths of 4 to 6 m despite ongoing scientific debates over extreme estimates.\"]",
     "sizeNotes": "While extreme 9 m estimates are debated, shells of 4 to 6 m are supported by preserved fragments.",
     "sizeEstimate": "{\"length\":{\"value\":5.5,\"unit\":\"m\",\"confidence\":\"estimated\"},\"height\":{\"value\":0.45,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":250,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -3717,7 +3717,7 @@
     "sources": "[{\"citation\":\"Teichert, C. (1964). Endoceratoidea. Treatise on Invertebrate Paleontology, Part K, Mollusca 3.\",\"url\":\"https://en.wikipedia.org/wiki/Cameroceras\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:21.769Z",
-    "updatedAt": "2026-12-05T11:29:14.120Z"
+    "updatedAt": "2026-12-05T11:38:31.410Z"
   },
   {
     "id": 5467,
@@ -3737,7 +3737,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/f/f2/Sacabambaspis_Wiki1.png\",\"type\":\"art\",\"credit\":\"Petr Menshikov (https://twitter.com/Petr75113553; https://vk.com/prehistoricproduction) (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Sacabambaspis_Wiki1.png\"}]",
     "discoveryHistory": "Discovered in 1985 near the village of Sacabamba, Bolivia, with dozens of articulated individuals preserved together.",
-    "interestingFacts": "[\"Lacked jaws and paired fins, swimming via lateral undulations of a scaly, flexible tail.\",\"Its two small eyes sat far forward on the front of its bony head shield like headlights.\",\"Had a row of sensory pores along its head shield forming a primitive lateral line system.\"]",
+    "interestingFacts": "[\"Lacked jaws and paired fins, featuring an armored head shield covering the anterior half of its body while swimming via lateral undulations of a flexible tail.\",\"Jawless suction feeder that consumed small suspended particles or soft benthic organisms, relying on pharyngeal pumping to draw nourishment into its mouth.\",\"Its two small eyes sat far forward on the front of its bony head shield like headlights, complemented by a row of sensory pores forming a primitive lateral line.\",\"Discovered in fine-grained fossil beds near Sacabamba, Bolivia, where dozens of articulated individuals were preserved together in a catastrophic mortality event.\"]",
     "sizeNotes": "Body length averaged around 25 cm, with an armored head shield covering the anterior half.",
     "sizeEstimate": "{\"length\":{\"value\":0.25,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.06,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":0.2,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -3747,7 +3747,7 @@
     "sources": "[{\"citation\":\"Gagnier, P.-Y. (1993). Sacabambaspis janvieri, vertébré ordovicien de Bolivie. Annales de Paléontologie, 79, 19-69.\",\"url\":\"https://en.wikipedia.org/wiki/Sacabambaspis\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:21.816Z",
-    "updatedAt": "2026-12-05T11:29:14.165Z"
+    "updatedAt": "2026-12-05T11:38:31.461Z"
   },
   {
     "id": 5468,
@@ -3767,7 +3767,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/5/54/Cephalaspis_Wiki1.png\",\"type\":\"art\",\"credit\":\"Petr Menshikov (https://twitter.com/Petr75113553; https://vk.com/prehistoricproduction) (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Cephalaspis_Wiki1.png\"}]",
     "discoveryHistory": "Described by Louis Agassiz in 1835 from Scottish Old Red Sandstone deposits and named after geologist Charles Lyell.",
-    "interestingFacts": "[\"Possessed a solid, horseshoe-shaped bony head shield that protected it from eurypterid predators.\",\"Featured sensory fields on the top and sides of its head shield capable of detecting water vibrations.\",\"Pectoral flaps behind the head shield gave it precise control when cruising near riverbeds.\"]",
+    "interestingFacts": "[\"Possessed a solid, horseshoe-shaped bony head shield that protected it from apex eurypterid predators and stabilized its position against river currents.\",\"Bottom-dwelling jawless fish that vacuumed algae, detritus, and small invertebrates from freshwater sediments using a ventral oral opening beneath its shield.\",\"Featured specialized sensory fields on the top and sides of its head shield capable of detecting subtle water vibrations and electrical gradients in murky water.\",\"Described from Scottish Old Red Sandstone deposits, featuring pectoral flaps behind the head shield that gave it precise hydrodynamic control in fast streams.\"]",
     "sizeNotes": "Measured about 22 cm in total length.",
     "sizeEstimate": "{\"length\":{\"value\":0.22,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.05,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":0.15,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -3777,7 +3777,7 @@
     "sources": "[{\"citation\":\"Janvier, P. (1996). Early Vertebrates. Oxford University Press.\",\"url\":\"https://en.wikipedia.org/wiki/Cephalaspis\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:21.864Z",
-    "updatedAt": "2026-12-05T11:29:14.215Z"
+    "updatedAt": "2026-12-05T11:38:31.513Z"
   },
   {
     "id": 5469,
@@ -3797,7 +3797,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/c/ca/Coccosteus_reconstruction.png\",\"type\":\"art\",\"credit\":\"Russell K. Engelman (CC BY 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Coccosteus_reconstruction.png\"}]",
     "discoveryHistory": "Named by Hugh Miller and Louis Agassiz in the 1840s from Scottish Devonian lake beds, becoming a benchmark for placoderm anatomy.",
-    "interestingFacts": "[\"Had a hinged joint between its skull and trunk armor, allowing it to open its mouth widely to engulf prey.\",\"Preserved stomach contents show it swallowed smaller fishes whole.\",\"Its bony plates were covered in tiny rounded tubercles, inspiring the name 'berry-bone'.\"]",
+    "interestingFacts": "[\"Had a specialized hinged joint between its skull and trunk armor, allowing it to elevate its head and open its mouth widely to engulf sizeable prey items.\",\"Active freshwater predator feeding on smaller fishes and invertebrates, utilizing self-sharpening bony jaw plates that functioned as shear-cutting blades.\",\"Streamlined placoderm measuring 20 to 40 cm in length, possessing paired fin structures that enabled agile maneuvering through ancient lake ecosystems.\",\"Its bony plates were covered in tiny rounded tubercles, inspiring the historical name berry-bone, with fossilized stomach contents confirming whole-prey ingestion.\"]",
     "sizeNotes": "Typically 20 to 40 cm in length.",
     "sizeEstimate": "{\"length\":{\"value\":0.35,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.08,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":0.6,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -3807,7 +3807,7 @@
     "sources": "[{\"citation\":\"Miles, R. S., & Westoll, T. S. (1968). The placoderm fish Coccosteus cuspidatus Miller ex Agassiz from the Middle Old Red Sandstone of Scotland. Transactions of the Royal Society of Edinburgh, 67(9).\",\"url\":\"https://en.wikipedia.org/wiki/Coccosteus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:21.911Z",
-    "updatedAt": "2026-12-05T11:29:14.263Z"
+    "updatedAt": "2026-12-05T11:38:31.566Z"
   },
   {
     "id": 5470,
@@ -3827,7 +3827,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/3/35/Titanichthys_clarkii_reconstruction.png\",\"type\":\"art\",\"credit\":\"PlacodermReconstructions (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Titanichthys_clarkii_reconstruction.png\"}]",
     "discoveryHistory": "Described by John Strong Newberry in 1885 from the Cleveland Shale of Ohio, alongside Dunkleosteus.",
-    "interestingFacts": "[\"Rivaled Dunkleosteus in overall length, yet had delicate, slender lower jaws unsuitable for biting hard prey.\",\"Represents one of the earliest known giant vertebrate suspension feeders in Earth's history.\",\"Biomechanical studies in 2020 confirmed its lower jaws would have fractured under high bite forces, supporting filter feeding.\"]",
+    "interestingFacts": "[\"Rivaled Dunkleosteus in overall length, yet had delicate, slender lower jaws entirely unsuitable for biting hard prey or processing large armored animals.\",\"Massive suspension feeder that cruised open Devonian seas with wide, toothless jaws to strain dense swarms of plankton from the ancient water column.\",\"Biomechanical studies confirmed its elongated lower jaws would have fractured under high bite forces, providing definitive anatomical proof of filter feeding.\",\"Described from the Cleveland Shale of Ohio, representing one of the earliest known giant vertebrate suspension feeders and a unique pelagic marine ecotype.\"]",
     "sizeNotes": "Estimated at 4.1 to 5.5 m in total length.",
     "sizeEstimate": "{\"length\":{\"value\":5,\"unit\":\"m\",\"confidence\":\"estimated\"},\"height\":{\"value\":1.1,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":1200,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -3837,7 +3837,7 @@
     "sources": "[{\"citation\":\"Coatham, S. J., et al. (2020). Was the Devonian placoderm Titanichthys a suspension feeder? Royal Society Open Science, 7(5), 200272.\",\"url\":\"https://en.wikipedia.org/wiki/Titanichthys\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:21.968Z",
-    "updatedAt": "2026-12-05T11:29:14.309Z"
+    "updatedAt": "2026-12-05T11:38:31.618Z"
   },
   {
     "id": 5471,
@@ -3857,7 +3857,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/c/c6/Materpiscis_%28renovatis%29.jpg\",\"type\":\"art\",\"credit\":\"Sularko Derivative work MagentaGreen (CC BY-SA 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Materpiscis_(renovatis).jpg\"}]",
     "discoveryHistory": "Discovered in 2005 in the Gogo Formation of Western Australia and described by John Long and colleagues in 2008.",
-    "interestingFacts": "[\"Preserved with a mineralized embryo and umbilical cord inside its body, providing the oldest direct evidence of live birth (viviparity) in vertebrates.\",\"Named in honor of broadcaster and naturalist Sir David Attenborough, who highlighted the Gogo reefs.\",\"Acid-etching of limestone nodules preserved its 3D bones in exquisite detail.\"]",
+    "interestingFacts": "[\"Small reef-dwelling placoderm measuring around 25 to 28 cm in length, protected by bony thoracic plates and robust cranial shielding against coral predators.\",\"Crushed hard-shelled invertebrates using flattened, robust tooth plates located within its jaws for processing benthic shelly organisms with high mechanical force.\",\"Acid-etching of limestone nodules preserved its three-dimensional endoskeletal and exoskeletal bones in exquisite detail, revealing internal soft tissues.\",\"Preserved with a mineralized embryo and umbilical cord inside its body, providing the oldest direct scientific evidence of live birth within all vertebrates.\"]",
     "sizeNotes": "Small reef-dwelling placoderm measuring around 25 to 28 cm in length.",
     "sizeEstimate": "{\"length\":{\"value\":0.28,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.08,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":0.3,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -3867,7 +3867,7 @@
     "sources": "[{\"citation\":\"Long, J. A., et al. (2008). Live birth in the Devonian period. Nature, 453(7195), 650-652.\",\"url\":\"https://en.wikipedia.org/wiki/Materpiscis\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.020Z",
-    "updatedAt": "2026-12-05T11:29:14.358Z"
+    "updatedAt": "2026-12-05T11:38:31.670Z"
   },
   {
     "id": 5472,
@@ -3887,7 +3887,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/f/f3/Hyneria.jpg\",\"type\":\"art\",\"credit\":\"ABelov2014 (https://abelov2014.deviantart.com/) (CC BY-SA 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Hyneria.jpg\"}]",
     "discoveryHistory": "Discovered in 1968 near Hyner, Pennsylvania, by Keith Stewart Thomson, with additional giant specimens described from Red Hill.",
-    "interestingFacts": "[\"Possessed massive, muscular lobed fins and thick cycloid scales.\",\"Its lower jaws were armed with fangs over 5 cm long.\",\"Coexisted with some of the earliest four-limbed vertebrates, such as Hynerpeton.\"]",
+    "interestingFacts": "[\"Possessed massive, muscular lobed fins and thick cycloid scales that provided structural rigidity and protection while maneuvering through dense aquatic obstacles.\",\"Armed with lower jaws bearing fangs over five centimeters long, functioning as an apex freshwater ambush predator feeding on placoderms, early sharks, and basal tetrapods.\",\"Employed powerful paired fin sweeps and a flexible vertebral column to launch sudden strikes from murky waters, relying on specialized lateral line senses to track prey.\",\"Coexisted with some of the earliest four-limbed vertebrates, such as Hynerpeton, inhabiting river ecosystems in Pennsylvania documented through extensive Late Devonian fossil beds.\"]",
     "sizeNotes": "Estimated at 2.5 to 3.5 m in total length.",
     "sizeEstimate": "{\"length\":{\"value\":3,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.65,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":300,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -3897,7 +3897,7 @@
     "sources": "[{\"citation\":\"Daeschler, E. B., & Downs, J. P. (2018). New description and diagnosis of Hyneria lindae (Sarcopterygii, Tristichopteridae) from the Upper Devonian Catskill Formation in Pennsylvania. Journal of Vertebrate Paleontology, 38(3).\",\"url\":\"https://en.wikipedia.org/wiki/Hyneria\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.067Z",
-    "updatedAt": "2026-12-05T11:29:14.409Z"
+    "updatedAt": "2026-12-05T11:38:31.724Z"
   },
   {
     "id": 5473,
@@ -3917,7 +3917,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/3/3d/Panderichthys_BW.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura (http://spinops.blogspot.com) (CC BY 2.5)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Panderichthys_BW.jpg\"}]",
     "discoveryHistory": "Named by Walter Gross in 1941 from Devonian river deposits in Latvia; CT scans in 2008 revealed rudimentary digit-like bones in its pectoral fins.",
-    "interestingFacts": "[\"Represented a crucial evolutionary bridge between lobe-finned fish like Eusthenopteron and tetrapods like Tiktaalik.\",\"Had a flattened, crocodile-like skull with eyes positioned on top for peering above shallow water.\",\"Lacked dorsal and anal fins, relying on its broad tail and muscular paired fins.\"]",
+    "interestingFacts": "[\"Represented a crucial evolutionary bridge between lobe-finned fish like Eusthenopteron and tetrapods like Tiktaalik, featuring transitional pectoral and pelvic skeletal designs.\",\"Had a flattened, crocodile-like skull with eyes positioned on top for peering above shallow water, matching its lifestyle as a shallow-water ambush predator in muddy estuaries.\",\"Lacked dorsal and anal fins, relying on its broad tail and muscular paired fins to maneuver through vegetation-choked channels, marshes, and tidal flats in prehistoric river basins.\",\"Named by Walter Gross in 1941 from Devonian river deposits in Latvia, with 2008 CT scans revealing rudimentary digit-like bones hidden within its specialized pectoral fin structures.\"]",
     "sizeNotes": "Measured between 90 cm and 1.3 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":1.1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":15,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -3927,7 +3927,7 @@
     "sources": "[{\"citation\":\"Boisvert, C. A., Mark-Kurik, E., & Ahlberg, P. E. (2008). The pectoral fin of Panderichthys and the origin of digits. Nature, 456(7222), 636-638.\",\"url\":\"https://en.wikipedia.org/wiki/Panderichthys\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.116Z",
-    "updatedAt": "2026-12-05T11:29:14.468Z"
+    "updatedAt": "2026-12-05T11:38:31.775Z"
   },
   {
     "id": 5474,
@@ -3947,7 +3947,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/0/02/Hynerpeton_BW.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura (https://spinops.blogspot.com) (CC BY 2.5)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Hynerpeton_BW.jpg\"}]",
     "discoveryHistory": "Discovered in 1993 at the Red Hill site in Pennsylvania by Edward Daeschler and Neil Shubin.",
-    "interestingFacts": "[\"Its robust shoulder girdle had massive muscle attachment scars, indicating powerful forelimbs for pushing through shallow water or mud.\",\"Lacked the opercular gill cover bone of fishes, showing an adaptation toward air-breathing.\",\"Was one of the first Devonian tetrapods discovered in North America.\"]",
+    "interestingFacts": "[\"Its robust shoulder girdle featured massive muscle attachment scars, indicating powerful forelimbs capable of pushing through shallow water, mud, or across exposed land substrates.\",\"Completely lacked the opercular gill cover bone typical of fishes, showing an advanced physiological adaptation toward specialized air-breathing in oxygen-poor marginal habitats.\",\"Represented one of the first Devonian tetrapods discovered in North America, offering critical windows into the terrestrial transition of early four-limbed vertebrate lineages.\",\"Preyed on insects, arthropods, and small fishes along vegetated riverbanks, leaving fragmented remains that were discovered in 1993 at the Red Hill site in Pennsylvania by researchers.\"]",
     "sizeNotes": "Estimated at approximately 1.2 m in total length.",
     "sizeEstimate": "{\"length\":{\"value\":1.2,\"unit\":\"m\",\"confidence\":\"estimated\"},\"height\":{\"value\":0.22,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":12,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -3957,7 +3957,7 @@
     "sources": "[{\"citation\":\"Daeschler, E. B., et al. (1994). A Devonian tetrapod from North America. Science, 265(5172), 639-642.\",\"url\":\"https://en.wikipedia.org/wiki/Hynerpeton\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.163Z",
-    "updatedAt": "2026-12-05T11:29:14.513Z"
+    "updatedAt": "2026-12-05T11:38:31.826Z"
   },
   {
     "id": 5475,
@@ -3977,7 +3977,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/4/41/Crassigyrinus_BW.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura (http://spinops.blogspot.com) (CC BY 2.5)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Crassigyrinus_BW.jpg\"}]",
     "discoveryHistory": "Originally named in 1929 from a partial skull in Scotland; more complete skeletons were later uncovered in Cowdenbeath.",
-    "interestingFacts": "[\"Had an elongated, eel-like body paired with tiny, stubby forelimbs barely 3.5 cm long.\",\"Possessed unusually large diamond-shaped eye sockets for hunting in murky coal swamps.\",\"Could open its jaws to nearly 60 degrees to deliver a powerful snap.\"]",
+    "interestingFacts": "[\"Had an elongated, eel-like body paired with tiny, stubby forelimbs barely three and a half centimeters long, creating an unusual hydrodynamic profile for swimming through dense swamps.\",\"Equipped with huge palatal fangs adapted for seizing slippery fishes and amphibians, operating as an aquatic ambush predator with a jaw opening capacity of nearly sixty degrees.\",\"Possessed unusually large diamond-shaped eye sockets for hunting in murky coal swamps where ambient light was severely limited, depending heavily on tactile and lateral sensory cues.\",\"Originally named in 1929 from a partial skull discovered in Scotland, with more complete skeletons later uncovered in Cowdenbeath to reveal its bizarre, highly specialized anatomy.\"]",
     "sizeNotes": "Reached roughly 1.5 to 2.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":1.8,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.25,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":25,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -3987,7 +3987,7 @@
     "sources": "[{\"citation\":\"Panchen, A. L. (1985). On the amphibian Crassigyrinus scoticus Watson from the Carboniferous of Scotland. Philosophical Transactions of the Royal Society B, 309, 505-568.\",\"url\":\"https://en.wikipedia.org/wiki/Crassigyrinus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.210Z",
-    "updatedAt": "2026-12-05T10:31:22.210Z"
+    "updatedAt": "2026-12-05T11:38:31.876Z"
   },
   {
     "id": 5476,
@@ -4007,7 +4007,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/b/bf/Diadectes_BW.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura (http://spinops.blogspot.com) (CC BY 2.5)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Diadectes_BW.jpg\"}]",
     "discoveryHistory": "Named by Edward Drinker Cope in 1878 from the Permian Red Beds of Texas.",
-    "interestingFacts": "[\"Among the very first land vertebrates capable of digesting high-fiber plant matter efficiently.\",\"Had a barrel-shaped ribcage to house a large fermenting gut and sprawling, heavily built limbs.\",\"Sits right on the evolutionary boundary between amphibians and amniotes.\"]",
+    "interestingFacts": "[\"Sits right on the evolutionary boundary between amphibians and amniotes, displaying a unique mix of primitive skeletal traits and advanced adaptations for an entirely dry land existence.\",\"Served as one of the earliest large terrestrial tetrapod herbivores, cropping tough ferns and seed plants using specialized peg-like front teeth and broad, efficient cheek teeth.\",\"Had a barrel-shaped ribcage to house a large fermenting gut required for processing high-fiber plant matter, supported by sprawling, heavily built limbs designed to carry heavy mass.\",\"Named by the renowned paleontologist Edward Drinker Cope in 1878 from the fossiliferous Permian Red Beds of Texas, establishing a baseline for early herbivorous terrestrial ecosystems.\"]",
     "sizeNotes": "Measured 1.5 to 3.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":2.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.7,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":150,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -4017,7 +4017,7 @@
     "sources": "[{\"citation\":\"Kissel, R. (2010). Morphology, Phylogeny, and Evolution of Diadectidae (Cotylosauria: Diadectomorpha). University of Toronto.\",\"url\":\"https://en.wikipedia.org/wiki/Diadectes\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.256Z",
-    "updatedAt": "2026-12-05T11:29:14.563Z"
+    "updatedAt": "2026-12-05T11:38:31.925Z"
   },
   {
     "id": 5477,
@@ -4037,7 +4037,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/c/c3/Cacops_NT.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura (http://spinops.blogspot.com/) (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Cacops_NT.jpg\"}]",
     "discoveryHistory": "Named by Samuel Wendell Williston in 1910 from a rich bonebed in Baylor County, Texas.",
-    "interestingFacts": "[\"Possessed a row of bony armor plates running down its back for protection on dry land.\",\"Had huge eardrum notches on the back of its skull, indicating keen airborne hearing.\",\"Its sturdy limbs and short tail show it was well adapted for terrestrial life.\"]",
+    "interestingFacts": "[\"Possessed a distinct row of heavy bony armor plates running down its back, providing robust structural protection against contemporary predators while navigating arid terrestrial landscapes.\",\"Functioned as a terrestrial insectivore and small-vertebrate predator, hunting invertebrates and diminutive tetrapods across dynamic floodplain habitats during the early Permian period.\",\"Featured huge eardrum notches on the back of its short skull, indicating keen airborne hearing capabilities useful for detecting hidden prey rustling through underbrush and leaf litter.\",\"Named by Samuel Wendell Williston in 1910 from a rich bonebed in Baylor County, Texas, yielding exceptionally preserved dissorophid remains that illuminate small vertebrate communities.\"]",
     "sizeNotes": "Compact dissorophid measuring about 40 cm in length.",
     "sizeEstimate": "{\"length\":{\"value\":0.4,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.14,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":1.5,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -4047,7 +4047,7 @@
     "sources": "[{\"citation\":\"Reisz, R. R., Schoch, R. R., & Anderson, J. S. (2009). The armoured dissorophid Cacops from the Early Permian of Oklahoma. Comptes Rendus Palevol, 8, 789-796.\",\"url\":\"https://en.wikipedia.org/wiki/Cacops\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.300Z",
-    "updatedAt": "2026-12-05T11:29:14.613Z"
+    "updatedAt": "2026-12-05T11:38:31.972Z"
   },
   {
     "id": 5478,
@@ -4067,7 +4067,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/4/42/Sphenacodon_ferox_1.jpg\",\"type\":\"art\",\"credit\":\"Smokeybjb (CC BY-SA 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Sphenacodon_ferox_1.jpg\"}]",
     "discoveryHistory": "Described by Othniel Charles Marsh in 1878 from Permian red beds in New Mexico.",
-    "interestingFacts": "[\"Closely related to Dimetrodon, sharing a deep, narrow skull with differentiated canine-like teeth.\",\"Instead of a tall sail, it bore a low, blade-like crest formed by elongated neural spines along its back.\",\"Separated geographically from Texas Dimetrodon populations by an ancient seaway.\"]",
+    "interestingFacts": "[\"Closely related to Dimetrodon, sharing a deep, narrow skull armed with clearly differentiated canine-like teeth that allowed it to secure and subdue struggling prey items effectively.\",\"Acted as an apex terrestrial predator of New Mexico floodplains, hunting early reptiles and amphibians across seasonal landscapes using powerful jaws and agile predatory mechanics.\",\"Instead of carrying a tall dorsal sail, it bore a low, blade-like crest formed by elongated neural spines along its back, serving mechanical roles in spinal muscle stabilization.\",\"Described by Othniel Charles Marsh in 1878 from Permian red beds in New Mexico, highlighting a distinct regional fauna separated geographically from Texas populations by an seaway.\"]",
     "sizeNotes": "Measured around 2.0 to 2.25 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":2.1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.65,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":100,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -4077,7 +4077,7 @@
     "sources": "[{\"citation\":\"Spielmann, J. A., et al. (2010). Redescription of the cranial anatomy of Sphenacodon ferox. New Mexico Museum of Natural History Bulletin, 49.\",\"url\":\"https://en.wikipedia.org/wiki/Sphenacodon\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.345Z",
-    "updatedAt": "2026-12-05T11:29:14.659Z"
+    "updatedAt": "2026-12-05T11:38:32.021Z"
   },
   {
     "id": 5479,
@@ -4097,7 +4097,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/e/e7/Mesosaurus.png\",\"type\":\"art\",\"credit\":\"Samuel Wendell Williston (1851-1918) (Public domain)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Mesosaurus.png\"}]",
     "discoveryHistory": "Named by Paul Gervais in 1865; its identical fossils on opposite sides of the South Atlantic provided Alfred Wegener key evidence for continental drift.",
-    "interestingFacts": "[\"One of the earliest known reptiles to return to an aquatic lifestyle.\",\"Its dense, pachyostotic ribs helped counteract buoyancy for effortless underwater swimming.\",\"Fossils from Brazil and southern Africa match across the Atlantic, proving those continents were once joined in Gondwana.\"]",
+    "interestingFacts": "[\"Strained small crustaceans such as pygocephalomorphs from brackish lagoons using needle-like interlocking teeth, acting as a specialized filter-feeder in restricted aquatic settings.\",\"Represented one of the earliest known reptiles to abandon the land and return to a fully aquatic lifestyle, adapting its entire post-cranial skeleton for efficient water propulsion.\",\"Its dense, pachyostotic ribs helped counteract natural buoyancy for effortless underwater swimming and stability, allowing it to maintain depth without expending excessive energy.\",\"Named by Paul Gervais in 1865, its identical fossils on opposite sides of the South Atlantic provided Alfred Wegener with key biological evidence supporting continental drift.\"]",
     "sizeNotes": "Slender aquatic reptile measuring about 1.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.12,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":2.5,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -4107,7 +4107,7 @@
     "sources": "[{\"citation\":\"Piñeiro, G., et al. (2012). The oldest known amniotic embryos suggest viviparity in mesosaurs. Historical Biology, 24(6), 620-630.\",\"url\":\"https://en.wikipedia.org/wiki/Mesosaurus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.391Z",
-    "updatedAt": "2026-12-05T11:29:14.704Z"
+    "updatedAt": "2026-12-05T11:38:32.072Z"
   },
   {
     "id": 5480,
@@ -4127,7 +4127,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/4/4d/Titanophoneus_BW.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura (http://spinops.blogspot.com) (CC BY 2.5)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Titanophoneus_BW.jpg\"}]",
     "discoveryHistory": "Described by Ivan Efremov in 1938 from the Isheevo locality in Tatarstan, Russia.",
-    "interestingFacts": "[\"Had a massive, heavy skull armed with interlocking incisors and large canines.\",\"Adults had thickened skull roofs possibly used in head-butting or intraspecific combat.\",\"Possessed a long tail and sprawling-to-semi-erect limbs.\"]",
+    "interestingFacts": "[\"Had a massive, heavy skull armed with interlocking incisors and large canines, functioning as the top terrestrial predator of Middle Permian Russia in complex vertebrate food webs.\",\"Adult individuals possessed thickened skull roofs that were likely used in head-butting behaviors or intense intraspecific combat for territory, mates, and dominance within herds.\",\"Possessed a long tail and sprawling-to-semi-erect limbs that enabled powerful lunging strikes against large prey, balancing high muscular torque with enduring locomotor stamina.\",\"Described by the researcher Ivan Efremov in 1938 from the famous Isheevo fossil locality in Tatarstan, Russia, providing critical insight into pre-mammalian apex carnivore evolution.\"]",
     "sizeNotes": "Reached roughly 2.85 m in total length (with a 50–80 cm skull in large individuals).",
     "sizeEstimate": "{\"length\":{\"value\":2.85,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.9,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":350,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -4137,7 +4137,7 @@
     "sources": "[{\"citation\":\"Orlov, Y. A. (1958). The carnivorous dinocephalians of the Isheevo fauna (titanosuchians). Trudy Paleontologicheskogo Instituta, 72.\",\"url\":\"https://en.wikipedia.org/wiki/Titanophoneus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.436Z",
-    "updatedAt": "2026-12-05T11:29:14.748Z"
+    "updatedAt": "2026-12-05T11:38:32.121Z"
   },
   {
     "id": 5481,
@@ -4157,7 +4157,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/f/f6/Pareiasaurus_serridensDB.jpg\",\"type\":\"art\",\"credit\":\"ДиБгд (CC BY 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Pareiasaurus_serridensDB.jpg\"}]",
     "discoveryHistory": "Named by Richard Owen in 1876 from fossils collected in the Karoo Basin of South Africa.",
-    "interestingFacts": "[\"Heavily armored with bony osteoderms embedded in the skin along its back.\",\"Possessed a broad, ornamented skull with cheek flanges.\",\"Walked on pillar-like, stocky limbs to support its wide, barrel-shaped torso.\"]",
+    "interestingFacts": "[\"Heavily armored with robust bony osteoderms deeply embedded in the skin along its back, creating a formidable defensive shield against large predatory synapsids of the late Permian.\",\"Possessed a broad, heavily ornamented skull featuring distinctive cheek flanges, which may have played roles in species recognition, display, or protection against direct biting attacks.\",\"Walked on pillar-like, exceptionally stocky limbs that were required to support its wide, barrel-shaped torso as it traversed ancient river basins and low-relief floodplains.\",\"Functioned as a bulk browser that cropped tough Permian vegetation using leaf-shaped, serrated teeth, originally named by Richard Owen in 1876 from the Karoo Basin of South Africa.\"]",
     "sizeNotes": "Measured approximately 2.5 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":2.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":600,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -4167,7 +4167,7 @@
     "sources": "[{\"citation\":\"Lee, M. S. Y. (1997). A taxonomic revision of pareiasaurian reptiles: implications for Permian terrestrial palaeoecology. Modern Geology, 21.\",\"url\":\"https://en.wikipedia.org/wiki/Pareiasaurus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.483Z",
-    "updatedAt": "2026-12-05T11:29:14.797Z"
+    "updatedAt": "2026-12-05T11:38:32.178Z"
   },
   {
     "id": 5482,
@@ -4187,7 +4187,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/a/ac/Weigeltisaurus_reconstruction.png\",\"type\":\"art\",\"credit\":\"Scott Reid (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Weigeltisaurus_reconstruction.png\"}]",
     "discoveryHistory": "Originally described by Johannes Weigelt in 1930 and later studied in detail by Pritchard and colleagues in 2021.",
-    "interestingFacts": "[\"One of the earliest known gliding reptiles, predating pterosaurs by tens of millions of years.\",\"Supported broad gliding membranes with 22 pairs of long, hollow bony rods (patagia) emerging from its lower flanks.\",\"Its hands and feet had long, curved claws specialized for gripping tree bark.\"]",
+    "interestingFacts": "[\"Supported broad gliding membranes with twenty-two pairs of long, hollow bony rods emerging from its lower flanks, predating pterosaurs by tens of millions of years.\",\"Arboreal insectivore that hunted insects among Late Permian conifers, utilizing its specialized anatomy to navigate forest canopies efficiently.\",\"Its hands and feet featured long, curved claws specialized for gripping tree bark, enabling it to climb trunks before launching into aerial glides.\",\"Originally described by Johannes Weigelt in 1930 and studied by Pritchard and colleagues in 2021, offering key insights into early tetrapod arboreal adaptation.\"]",
     "sizeNotes": "Small gliding reptile around 35 to 40 cm in length.",
     "sizeEstimate": "{\"length\":{\"value\":0.38,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.08,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":0.15,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -4197,7 +4197,7 @@
     "sources": "[{\"citation\":\"Pritchard, A. C., et al. (2021). Osteology of the Late Permian gliding reptile Weigeltisaurus jaekeli. PeerJ, 9, e11413.\",\"url\":\"https://en.wikipedia.org/wiki/Weigeltisaurus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:22.528Z",
-    "updatedAt": "2026-12-05T11:29:14.844Z"
+    "updatedAt": "2026-12-05T11:38:32.228Z"
   },
   {
     "id": 5494,
@@ -4217,7 +4217,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/8/82/Purgatorius_BW.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura (CC BY 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Purgatorius_BW.jpg\"}]",
     "discoveryHistory": "Named by Leigh Van Valen and Robert Sloan in 1965 from Purgatory Hill, Montana, in deposits immediately above the K-Pg boundary.",
-    "interestingFacts": "[\"Widely recognized as the earliest known primate relative (stem-primate / plesiadapiform).\",\"Ankle bones described in 2015 confirmed mobile joints adapted for grasping tree branches.\",\"Rapidly diversified in the wake of the non-avian dinosaur extinction.\"]",
+    "interestingFacts": "[\"Purgatorius unio preserves diagnostic dental and ankle structures, featuring low-cusped bunodont molars and mobile tarsal joints built for grasping complex arboreal substrates.\",\"Its specialized dentition points toward an opportunistic omnivorous diet, successfully exploiting early Paleocene forest resources such as insects, soft fruits, and buds.\",\"Postcranial adaptations reveal agile grasping capabilities and an arboreal lifestyle, allowing it to navigate the canopy layer with high manual and pedal dexterity.\",\"Collected from Purgatory Hill, Montana, it stands as the earliest undisputed stem-primate, charting the rapid mammalian radiation immediately following the K-Pg extinction.\"]",
     "sizeNotes": "Mouse- to shrew-sized mammal around 15 cm in body length.",
     "sizeEstimate": "{\"length\":{\"value\":0.15,\"unit\":\"m\",\"confidence\":\"estimated\"},\"height\":{\"value\":0.05,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":0.04,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -4227,7 +4227,7 @@
     "sources": "[{\"citation\":\"Chester, S. G. B., et al. (2015). Oldest known euarchontan tarsals and affinities of Paleocene Purgatorius to Primates. PNAS, 112(5), 1487-1492.\",\"url\":\"https://en.wikipedia.org/wiki/Purgatorius\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.113Z",
-    "updatedAt": "2026-12-05T11:29:15.461Z"
+    "updatedAt": "2026-12-05T11:38:32.833Z"
   },
   {
     "id": 5495,
@@ -4247,7 +4247,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/a/ac/Leptictidium.png\",\"type\":\"art\",\"credit\":\"DagdaMor (CC BY 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Leptictidium.png\"}]",
     "discoveryHistory": "Exceptionally complete skeletons preserving soft-tissue outlines and stomach contents were excavated from the Messel Pit in Germany.",
-    "interestingFacts": "[\"Moved by hopping bipedally on elongated hind legs while balancing with a remarkably long tail.\",\"Possessed a long, flexible, tapir-like snout for probing leaf litter.\",\"Messel Pit specimens preserve both fur silhouettes and final meals.\"]",
+    "interestingFacts": "[\"Leptictidium auderiense possessed an extraordinarily long tail balancing a diminutive torso, accompanied by highly elongated hindlimbs and a flexible tapir-like snout.\",\"Fossilized stomach contents directly confirm an active predatory diet consisting of chitinous insects, small reptiles, and ground-dwelling invertebrates from the forest floor.\",\"It relied on rapid bipedal saltation, hopping across the ancient forest understory while utilizing its mobile snout to probe organic leaf litter for hidden prey items.\",\"Exquisite preservation within the Messel oil shale pit of Germany provides unparalleled soft-tissue silhouettes and dietary clues from the Middle Eocene epoch.\"]",
     "sizeNotes": "Measured 60 to 90 cm in total length (over half of which was its tail).",
     "sizeEstimate": "{\"length\":{\"value\":0.7,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.25,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":0.8,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -4257,7 +4257,7 @@
     "sources": "[{\"citation\":\"Maier, W. (1979). Macrocranion tupaiodon, an adapisoricid (?) insectivore from the Eocene of Grube Messel. Paläontologische Zeitschrift, 53.\",\"url\":\"https://en.wikipedia.org/wiki/Leptictidium\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.160Z",
-    "updatedAt": "2026-12-05T11:29:15.506Z"
+    "updatedAt": "2026-12-05T11:38:32.885Z"
   },
   {
     "id": 5496,
@@ -4277,7 +4277,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/a/a3/Arsinoitherium_by_Ant%C3%B3n.jpg\",\"type\":\"art\",\"credit\":\"Mauricio Antón, published with Alan Turner (CC BY 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Arsinoitherium_by_Ant%C3%B3n.jpg\"}]",
     "discoveryHistory": "Discovered in 1901 in the Fayum Depression of Egypt by Hugh Beadnell and described by Charles William Andrews in 1902.",
-    "interestingFacts": "[\"Sported a pair of massive, hollow, upward-curving bony horns over its snout, unlike the keratin horns of rhinos.\",\"Despite its rhino-like build, it was an afrotherian more closely related to elephants, hyraxes, and manatees.\",\"Had high-crowned teeth and a short, heavy hippo-like body.\"]",
+    "interestingFacts": "[\"Arsinoitherium zitteli possessed a heavy hippopotamus-like skeletal frame topped by a pair of massive, hollow, upward-curving bony horns protruding directly above its snout.\",\"It functioned as a selective browser, utilizing high-crowned cheek teeth to process tough mangrove foliage and marsh vegetation across warm African wetlands.\",\"Its massive pillar-like limbs supported a bulky torso, balancing sheer weight with buoyancy in semi-aquatic habitats while moving through shallow river systems.\",\"Though visually resembling a rhinoceros, osteological analyses place it firmly within Afrotheria, linking it evolutionarily to modern elephants, hyraxes, and manatees.\"]",
     "sizeNotes": "Measured around 3.0 m in length and 1.75 m at the shoulder.",
     "sizeEstimate": "{\"length\":{\"value\":3,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.75,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":2500,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -4287,7 +4287,7 @@
     "sources": "[{\"citation\":\"Andrews, C. W. (1906). A Descriptive Catalogue of the Tertiary Vertebrata of the Fayûm, Egypt. British Museum (Natural History).\",\"url\":\"https://en.wikipedia.org/wiki/Arsinoitherium\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.208Z",
-    "updatedAt": "2026-12-05T11:29:15.550Z"
+    "updatedAt": "2026-12-05T11:38:32.934Z"
   },
   {
     "id": 5497,
@@ -4307,7 +4307,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/9/91/Mesohippus_bairdi_Horsfall.jpg\",\"type\":\"art\",\"credit\":\"R. Bruce Horsfall (Public domain)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Mesohippus_bairdi_Horsfall.jpg\"}]",
     "discoveryHistory": "Originally named by Joseph Leidy in 1850 and placed in Mesohippus by Othniel Charles Marsh in 1875 from the South Dakota Badlands.",
-    "interestingFacts": "[\"Represented a pivotal intermediate step in horse evolution, with three functional toes on each foot.\",\"Had longer, more slender legs and a straighter back than earlier Eocene equids.\",\"Its braincase was notably larger than that of earlier horses like Eohippus.\"]",
+    "interestingFacts": "[\"Mesohippus bairdii exhibited three functional toes on each foot, a straighter back, and longer, more slender limbs compared to its older Eocene ancestral relatives.\",\"Its low-crowned teeth were well-suited for browsing on soft leaves, twigs, and shrubs that proliferated across the drying woodlands of the Oligocene epoch.\",\"Evolutionary shifts in its skeletal posture enhanced stride length and running efficiency, complemented by a notably larger braincase indicating improved sensory processing.\",\"Originally named by Joseph Leidy from the South Dakota Badlands, it represents a crucial transitional milestone in the evolutionary reduction of equine digits.\"]",
     "sizeNotes": "Roughly sheep-sized, standing 60 cm at the shoulder.",
     "sizeEstimate": "{\"length\":{\"value\":1.2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.6,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":30,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -4317,7 +4317,7 @@
     "sources": "[{\"citation\":\"MacFadden, B. J. (1992). Fossil Horses: Systematics, Paleobiology, and Evolution of the Family Equidae. Cambridge University Press.\",\"url\":\"https://en.wikipedia.org/wiki/Mesohippus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.255Z",
-    "updatedAt": "2026-12-05T11:29:15.595Z"
+    "updatedAt": "2026-12-05T11:38:32.980Z"
   },
   {
     "id": 5498,
@@ -4337,7 +4337,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/9/9a/Simbakubwa_kutokaafrika_restoration.jpg\",\"type\":\"art\",\"credit\":\"Apokryltaros (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Simbakubwa_kutokaafrika_restoration.jpg\"}]",
     "discoveryHistory": "Fossils collected in Kenya in the late 1970s sat in the Nairobi National Museum until Matthew Borths and Nancy Stevens recognized and named the giant hyaenodont in 2019.",
-    "interestingFacts": "[\"Its skull rivaled that of a rhinoceros in size, armed with massive shearing carnassial molars.\",\"Belonged to Hyaenodonta, an extinct group of meat-eating mammals unrelated to modern cats or hyenas.\",\"Weighed more than modern polar bears, ranking among the largest mammalian land carnivores ever.\"]",
+    "interestingFacts": "[\"Simbakubwa kutokaafrika featured an enormous skull rivaling a modern rhinoceros, equipped with heavily specialized shearing carnassial molars for slicing flesh.\",\"As a hypercarnivorous apex predator, it exerted immense ecological dominance by hunting large contemporary megafauna including early proboscideans and anthracotheres.\",\"Massive skeletal proportions indicate a terrestrial carnivore weighing between 280 and 1500 kilograms, combining immense physical strength with efficient pursuit mechanics.\",\"Unearthed from Kenyan deposits decades after excavation, this giant hyaenodont underscores the diverse extinct mammalian carnivore guilds of the Early Miocene.\"]",
     "sizeNotes": "Estimated body mass between 280 and 1,500 kg (polar bear to grizzly-plus scale).",
     "sizeEstimate": "{\"length\":{\"value\":2.5,\"unit\":\"m\",\"confidence\":\"estimated\"},\"height\":{\"value\":1.2,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":800,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -4347,7 +4347,7 @@
     "sources": "[{\"citation\":\"Borths, M. R., & Stevens, N. J. (2019). Simbakubwa kutokaafrika, gen. et sp. nov. (Hyainailourinae, Hyaenodonta, 'Creodonta', Mammalia), a gigantic carnivore from the earliest Miocene of Kenya. Journal of Vertebrate Paleontology, 39(1).\",\"url\":\"https://en.wikipedia.org/wiki/Simbakubwa\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.305Z",
-    "updatedAt": "2026-12-05T11:29:15.638Z"
+    "updatedAt": "2026-12-05T11:38:33.029Z"
   },
   {
     "id": 5499,
@@ -4367,7 +4367,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/f/ff/Moropus_elatus_NT.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Moropus_elatus_NT.jpg\"}]",
     "discoveryHistory": "Named by Othniel Charles Marsh in 1877; hundreds of skeletons were recovered from Agate Fossil Beds in Nebraska.",
-    "interestingFacts": "[\"A bizarre perissodactyl relative of horses and rhinos that had large curved claws instead of hooves.\",\"Walked on its knuckles or curled its claws upward to prevent blunting them while walking.\",\"Had a sloped back with longer forelimbs than hindlimbs.\"]",
+    "interestingFacts": "[\"Moropus elatus displayed an unusual perissodactyl skeleton characterized by a sloped back, longer forelimbs than hindlimbs, and large curved claws instead of hooves.\",\"Its specialized forelimb anatomy enabled it to hook and pull down high tree branches, supporting an efficient browsing strategy in open Miocene woodland environments.\",\"Biomechanical evidence indicates it walked on its knuckles or curled its massive manual claws inward to preserve their sharp edges during terrestrial locomotion.\",\"Hundreds of remarkable specimens recovered from the Agate Fossil Beds in Nebraska have provided comprehensive insights into this enigmatic clawed ungulate.\"]",
     "sizeNotes": "Stood about 2.1 m tall at the shoulder.",
     "sizeEstimate": "{\"length\":{\"value\":3,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":2.1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":900,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -4377,7 +4377,7 @@
     "sources": "[{\"citation\":\"Coombs, M. C. (1978). Reevaluation of Early Miocene North American Moropus (Perissodactyla, Chalicotheriidae, Schizotheriinae). Bulletin of Carnegie Museum of Natural History, 4.\",\"url\":\"https://en.wikipedia.org/wiki/Moropus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.353Z",
-    "updatedAt": "2026-12-05T11:29:15.696Z"
+    "updatedAt": "2026-12-05T11:38:33.084Z"
   },
   {
     "id": 5500,
@@ -4397,7 +4397,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/5/56/Desmostylus_3_NT.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura (nobu.tamura@yahoo.com) (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Desmostylus_3_NT.jpg\"}]",
     "discoveryHistory": "Named by Othniel Charles Marsh in 1888 from California; complete skeletons were later found in Oregon, Sakhalin, and Japan.",
-    "interestingFacts": "[\"Its molars looked like tightly bundled hollow cylinders of enamel, inspiring the name 'bundled pillar'.\",\"Desmostylians are the only extinct order of marine mammals with no living counterparts.\",\"Had spongy, lightened bones like cetaceans, indicating a strongly aquatic lifestyle despite retaining four sturdy legs.\"]",
+    "interestingFacts": "[\"Desmostylus hesperus possessed dense, pachyostotic bones and unique molars composed of tightly bundled hollow enamel cylinders resembling vertical pillars.\",\"It operated as a coastal marine herbivore, utilizing its stout jaws to uproot seagrasses and kelp beds in shallow North Pacific marine environments.\",\"Its spongy, lightened skeletal architecture facilitated buoyancy control and an aquatic lifestyle, despite retaining four fully developed weight-bearing limbs.\",\"Representing an entirely extinct order of marine mammals with no living descendants, its fossils span western North America and Asian coastal deposits.\"]",
     "sizeNotes": "Roughly hippo-sized at 1.8 m long and ~200–400 kg.",
     "sizeEstimate": "{\"length\":{\"value\":1.8,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.9,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":300,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -4407,7 +4407,7 @@
     "sources": "[{\"citation\":\"Hayashi, S., et al. (2013). Bone inner structure suggests increasing aquatic adaptations in Desmostylia (Mammalia, Afrotheria). PLOS ONE, 8(4), e59146.\",\"url\":\"https://en.wikipedia.org/wiki/Desmostylus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.402Z",
-    "updatedAt": "2026-12-05T11:29:15.743Z"
+    "updatedAt": "2026-12-05T11:38:33.131Z"
   },
   {
     "id": 5501,
@@ -4427,7 +4427,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/9/96/Teleoceras2.jpg\",\"type\":\"art\",\"credit\":\"No machine-readable author provided. ArthurWeasley~commonswiki assumed (based on copyright claims). (CC BY 2.5)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Teleoceras2.jpg\"}]",
     "discoveryHistory": "Hundreds of articulated skeletons—including mothers with calves—were preserved intact by volcanic ash at Ashfall Fossil Beds, Nebraska.",
-    "interestingFacts": "[\"Had a massive, barrel-shaped torso perched on remarkably short, stubby legs like a hippopotamus.\",\"Sported only a tiny cone-shaped horn at the very tip of its nose.\",\"Ashfall Fossil Beds preserved grass seeds inside their mouths and throats.\"]",
+    "interestingFacts": "[\"Teleoceras major featured a massive barrel-shaped torso supported by remarkably short, stubby limbs and a diminutive cone-shaped horn positioned at the snout tip.\",\"It lived as a specialized grazer consuming Miocene grasses, occasionally utilizing its low-slung, hippo-like physique to wallow in shallow rivers and muddy banks.\",\"Its short limbs and heavy center of gravity restricted high-speed running, favoring stable aquatic navigation and slow terrestrial movement across river floodplains.\",\"The Ashfall Fossil Beds in Nebraska preserved hundreds of articulated skeletons and infants killed by volcanic ash, even trapping fossilized grass seeds in their teeth.\"]",
     "sizeNotes": "Measured about 3.5 to 4.0 m in length and 1.3 m at the shoulder.",
     "sizeEstimate": "{\"length\":{\"value\":3.7,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.3,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":1800,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
@@ -4437,7 +4437,7 @@
     "sources": "[{\"citation\":\"Prothero, D. R. (2005). The Evolution of North American Rhinoceroses. Cambridge University Press.\",\"url\":\"https://en.wikipedia.org/wiki/Teleoceras\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.450Z",
-    "updatedAt": "2026-12-05T11:29:15.789Z"
+    "updatedAt": "2026-12-05T11:38:33.177Z"
   },
   {
     "id": 5502,
@@ -4457,7 +4457,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/4/49/Barbourofelis_loveorum.jpg\",\"type\":\"art\",\"credit\":\"Dallas Krentzel (CC BY 2.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Barbourofelis_loveorum.jpg\"}]",
     "discoveryHistory": "Abundant skulls and skeletons were excavated from the Love Bone Bed in Florida and described by Jon Baskin in 1981.",
-    "interestingFacts": "[\"Despite looking like a saber-toothed cat, it belonged to Barbourofelidae (false saber-toothed cats), a separate feliform family.\",\"Possessed massive bony chin flanges that sheathed and protected its long upper saber teeth.\",\"Walked partially flat-footed (semi-plantigrade) with a heavily muscled bear-like build.\"]",
+    "interestingFacts": "[\"Barbourofelis loveorum possessed massive bony chin flanges that sheathed and protected its exceptionally long, grooved upper saber-like canines, alongside a leopard- to lion-sized build around 1.8 m long.\",\"As a muscular ambush hypercarnivore, it used its specialized dentition and powerful neck musculature to dispatch large Miocene ungulates with lethal precision during close-quarters predatory strikes.\",\"It walked partially flat-footed in a semi-plantigrade manner with a heavily muscled, bear-like skeletal build, providing stability during wrestling maneuvers against struggling prey in dense habitats.\",\"Abundant skulls and skeletons were excavated from the Love Bone Bed in Florida and described by Jon Baskin in 1981, highlighting an advanced evolutionary lineage within the extinct family Barbourofelidae.\"]",
     "sizeNotes": "Roughly leopard- to lion-sized, around 1.8 m long.",
     "sizeEstimate": "{\"length\":{\"value\":1.8,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.85,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":130,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -4467,7 +4467,7 @@
     "sources": "[{\"citation\":\"Baskin, J. A. (1981). Barbourofelis (Nimravidae) and Nimravides (Felidae), with a description of two new species from the Late Miocene of Florida. Journal of Mammalogy, 62(1), 122-139.\",\"url\":\"https://en.wikipedia.org/wiki/Barbourofelis\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.497Z",
-    "updatedAt": "2026-12-05T11:29:15.832Z"
+    "updatedAt": "2026-12-05T11:38:33.223Z"
   },
   {
     "id": 5503,
@@ -4487,7 +4487,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/9/92/Machairodus.png\",\"type\":\"art\",\"credit\":\"Lancelot Speed (1860-1931) (Public domain)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Machairodus.png\"}]",
     "discoveryHistory": "Named by Johann Jakob Kaup in 1832–1833 from Eppelsheim, Germany; rich bonebeds at Cerro de los Batallones in Spain revealed its full anatomy.",
-    "interestingFacts": "[\"Among the first true saber-toothed felids (Machairodontinae) to achieve lion-sized proportions.\",\"Its upper canines were flattened and serrated on both edges like steak knives.\",\"Had relatively long limbs compared to later Smilodon, suited for open woodland pursuit.\"]",
+    "interestingFacts": "[\"Machairodus aphanistus stands among the earliest true saber-toothed felids to achieve lion-sized proportions, measuring roughly 2.0 m long and possessing upper canines flattened and serrated like steak knives.\",\"Operating as a large cursorial-ambush predator, it targeted Miocene horses, antelopes, and young proboscideans, utilizing its sharp upper canines and strong jaw muscles to deliver deep, efficient bites.\",\"Unlike later specialized sabertooths, it had relatively long limbs suited for open woodland pursuit, balancing agility and cursorial locomotion with the heavy-duty grappling adaptations of machairodontids.\",\"Originally named by Johann Jakob Kaup from Eppelsheim, Germany, its complete anatomical understanding was later unlocked through the rich bonebeds discovered at Cerro de los Batallones in Spain.\"]",
     "sizeNotes": "Roughly lion-sized at 2.0 m long and 100 to 240 kg.",
     "sizeEstimate": "{\"length\":{\"value\":2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":180,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
@@ -4497,7 +4497,7 @@
     "sources": "[{\"citation\":\"Antón, M., et al. (2004). Implications of the mastoid anatomy of larger extant felids for the evolution and predatory behaviour of sabretoothed cats. Zoological Journal of the Linnean Society, 140(2), 207-221.\",\"url\":\"https://en.wikipedia.org/wiki/Machairodus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.544Z",
-    "updatedAt": "2026-12-05T11:29:15.877Z"
+    "updatedAt": "2026-12-05T11:38:33.273Z"
   },
   {
     "id": 5504,
@@ -4517,7 +4517,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/6/63/Epicyon_haydeni.jpg\",\"type\":\"art\",\"credit\":\"leoraimbault (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Epicyon_haydeni.jpg\"}]",
     "discoveryHistory": "Named by Joseph Leidy in 1858 from Nebraska; stands as the largest known canid species in Earth's history.",
-    "interestingFacts": "[\"Holds the record as the largest canid ever to live, reaching the mass of a large grizzly or small lion.\",\"Belonged to the extinct subfamily Borophaginae ('bone-crushing dogs') endemic to North America.\",\"Had a short, deep, lion-like snout generating immense bite force.\"]",
+    "interestingFacts": "[\"Epicyon haydeni had a short, deep, lion-like snout and specialized hyena-like premolars designed for generating immense bite force, supporting its status as the largest canid species in Earth's history.\",\"Functioning as a bone-crushing apex canid, it was capable of splintering the thick, dense bones of ancient horses and camels to access nutrient-rich marrow, dominating its trophic niche in North America.\",\"It combined a massive skeletal mass scaling from 100 to 125 kg up to nearly 170 kg with powerful limb proportions, favoring high-impact crushing mechanics over prolonged high-speed cursorial pursuits.\",\"Named by Joseph Leidy in 1858 from fossil discoveries in Nebraska, it represents the terminal and largest evolutionary radiation of the extinct subfamily Borophaginae, commonly known as bone-crushing dogs.\"]",
     "sizeNotes": "Measured around 2.4 m in length and 100 to 125 kg (up to ~170 kg in largest individuals).",
     "sizeEstimate": "{\"length\":{\"value\":2.4,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.9,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":125,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
@@ -4527,7 +4527,7 @@
     "sources": "[{\"citation\":\"Wang, X., Tedford, R. H., & Taylor, B. E. (1999). Phylogenetic systematics of the Borophaginae (Carnivora: Canidae). Bulletin of the AMNH, 243.\",\"url\":\"https://en.wikipedia.org/wiki/Epicyon\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.593Z",
-    "updatedAt": "2026-12-05T11:29:15.919Z"
+    "updatedAt": "2026-12-05T11:38:33.321Z"
   },
   {
     "id": 5505,
@@ -4547,7 +4547,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/5/5a/Dromornis_BW.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura (http://spinops.blogspot.de) (CC BY 2.5)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Dromornis_BW.jpg\"}]",
     "discoveryHistory": "Described by Patricia Vickers-Rich in 1979 from the Alcoota fossil beds in Australia's Northern Territory.",
-    "interestingFacts": "[\"One of the heaviest birds ever to walk the Earth, reaching up to 500–650 kg.\",\"Despite resembling a giant emu or ostrich, skeletal anatomy links dromornithids ('mihirungs') to waterfowl (Anseriformes).\",\"Had a huge, deep, laterally compressed skull and tiny vestigial wings.\"]",
+    "interestingFacts": "[\"Dromornis stirtoni featured a huge, deep, laterally compressed skull and tiny vestigial wings, supporting a massive body standing up to 3.0 m tall and weighing between 500 and 600 kg.\",\"It functioned as a massive herbivorous browser that utilized its deep, extraordinarily powerful beak to shear tough fruits, tough nuts, and woody foliage in its ancient Australian ecosystem.\",\"Despite resembling a giant emu or ostrich, detailed skeletal anatomy links these giant dromornithids to waterfowl within Anseriformes, indicating unique physiological adaptations for gigantism.\",\"First described by Patricia Vickers-Rich in 1979 from the Alcoota fossil beds in Australia's Northern Territory, it remains one of the heaviest and most iconic large birds to ever walk the Earth.\"]",
     "sizeNotes": "Stood up to 3.0 m tall and weighed around 500 to 600 kg.",
     "sizeEstimate": "{\"length\":{\"value\":2.2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":3,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":550,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
@@ -4557,7 +4557,7 @@
     "sources": "[{\"citation\":\"Handley, W. D., et al. (2016). Sexual dimorphism in the late Miocene mihirung Dromornis stirtoni (Aves: Dromornithidae) from the Alcoota Local Fauna of central Australia. Journal of Vertebrate Paleontology, 36(5).\",\"url\":\"https://en.wikipedia.org/wiki/Dromornis_stirtoni\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.641Z",
-    "updatedAt": "2026-12-05T11:29:15.963Z"
+    "updatedAt": "2026-12-05T11:38:33.371Z"
   },
   {
     "id": 5506,
@@ -4577,7 +4577,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/4/47/Paleoart_of_the_freshwater_turtle_Stupendemys_geographica.jpg\",\"type\":\"art\",\"credit\":\"Disfrasaurio (CC BY 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Paleoart_of_the_freshwater_turtle_Stupendemys_geographica.jpg\"}]",
     "discoveryHistory": "Named by Roger Wood in 1976; giant horned carapaces described in 2020 from Venezuela and Colombia revealed sexual dimorphism.",
-    "interestingFacts": "[\"The largest freshwater turtle ever known, with a carapace reaching up to 2.86 m long.\",\"Males bore a pair of stout, forward-pointing bony horns on the front edge of the shell for combat.\",\"Bite marks and an embedded caiman tooth in fossil shells show it battled giant Miocene crocodilians like Purussaurus.\"]",
+    "interestingFacts": "[\"Stupendemys geographicus reached a total length of approximately 3.3 m with a carapace up to 2.86 m long, and males bore a pair of stout, forward-pointing bony horns on the front edge of their massive shell.\",\"It fed on a diverse diet of fish, caimans, mollusks, and fallen riverine fruits within the extensive Pebas wetland system, utilizing its robust jaws to process hard-shelled and slippery prey items.\",\"As an exceptionally large freshwater inhabitant exceeding 1,100 kg in mass, its powerful aquatic locomotion was supported by heavily ossified shell structures and robust limb girdles adapted for slow rivers.\",\"Named by Roger Wood in 1976 with spectacular horned carapaces described from Venezuela and Colombia in 2020, fossil shell evidence shows it frequently interacted with giant Miocene crocodilians.\"]",
     "sizeNotes": "Total length ~3.3 m (carapace up to 2.86 m) and estimated mass over 1,100 kg.",
     "sizeEstimate": "{\"length\":{\"value\":3.3,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.9,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":1145,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -4587,7 +4587,7 @@
     "sources": "[{\"citation\":\"Cadena, E.-A., et al. (2020). The anatomy, paleobiology, and evolutionary relationships of the largest extinct side-necked turtle. Science Advances, 6(7), eaay4593.\",\"url\":\"https://en.wikipedia.org/wiki/Stupendemys\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.693Z",
-    "updatedAt": "2026-12-05T11:29:16.010Z"
+    "updatedAt": "2026-12-05T11:38:33.422Z"
   },
   {
     "id": 5507,
@@ -4607,7 +4607,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/2/2d/Odobenocetops_BW.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura (http://spinops.blogspot.com) (CC BY 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Odobenocetops_BW.jpg\"}]",
     "discoveryHistory": "Discovered in the Pisco Formation of Peru and described by Christian de Muizon in 1993.",
-    "interestingFacts": "[\"An extinct toothed whale that convergently evolved a walrus-like blunt snout and downward-pointing tusks.\",\"Males had one tusk much longer than the other (up to 1.35 m), analogous to a narwhal.\",\"Lacked the melon organ used for echolocation in most toothed whales, relying instead on binocular upward vision.\"]",
+    "interestingFacts": "[\"Odobenocetops peruvianus was a dolphin-sized cetacean around 2.1 m long that convergently evolved a walrus-like blunt snout, downward-pointing tusks, and a specialized skull suited for benthic foraging.\",\"It operated as a specialized bottom-feeding suction feeder that vacuumed bivalves and other benthic invertebrates directly from coastal seabeds, utilizing its specialized oral cavity and lips for extraction.\",\"Lacking the typical melon organ used for echolocation in most modern toothed whales, it relied instead on binocular upward vision and tactile facial bristles to navigate and locate prey near the substrate.\",\"Discovered in the marine Pisco Formation of Peru and formally described by Christian de Muizon in 1993, it provides a remarkable evolutionary example of extreme dental asymmetry, where males had one tusk.\"]",
     "sizeNotes": "Dolphin-sized cetacean around 2.1 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":2.1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.6,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":200,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -4617,7 +4617,7 @@
     "sources": "[{\"citation\":\"de Muizon, C. (1993). Walrus-like feeding adaptation in a new cetacean from the Pliocene of Peru. Nature, 365, 745-748.\",\"url\":\"https://en.wikipedia.org/wiki/Odobenocetops\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.741Z",
-    "updatedAt": "2026-12-05T11:29:16.053Z"
+    "updatedAt": "2026-12-05T11:38:33.473Z"
   },
   {
     "id": 5508,
@@ -4637,7 +4637,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/1/14/Thalassocnus_natans.jpg\",\"type\":\"art\",\"credit\":\"FunkMonk (CC BY-SA 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Thalassocnus_natans.jpg\"}]",
     "discoveryHistory": "Named by Christian de Muizon and Gregory McDonald in 1995 from the coastal marine Pisco Formation of Peru.",
-    "interestingFacts": "[\"The only known genus of aquatic marine sloths.\",\"Over 4 million years, successive species evolved progressively denser, heavier ribs for ballast underwater.\",\"Used strong, clawed forelimbs to anchor itself to the seafloor while grazing seagrass.\"]",
+    "interestingFacts": "[\"Thalassocnus natans was a remarkable marine mammal measuring around 2.5 to 3.0 m in total length, characterized by skeletal modifications that uniquely facilitated a fully aquatic lifestyle.\",\"Acting as a specialized marine grazer, it dove into shallow coastal waters to feed on abundant seagrasses and marine seaweeds carpeting the ancient seafloor off the coast of western South America.\",\"Over four million years of evolution, successive species developed progressively denser, heavier ribs that acted as physiological ballast, while using strong clawed forelimbs to anchor against currents.\",\"Named by Christian de Muizon and Gregory McDonald in 1995 from the fossil-rich marine deposits of the Pisco Formation in Peru, it stands as the only known genus of aquatic marine ground sloths.\"]",
     "sizeNotes": "Measured around 2.5 to 3.0 m in total length.",
     "sizeEstimate": "{\"length\":{\"value\":2.7,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.85,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":250,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -4647,7 +4647,7 @@
     "sources": "[{\"citation\":\"Amson, E., et al. (2014). Bone microstructure and aquatic adaptation in the extinct marine sloth Thalassocnus. Proceedings of the Royal Society B, 281, 20140192.\",\"url\":\"https://en.wikipedia.org/wiki/Thalassocnus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.786Z",
-    "updatedAt": "2026-12-05T11:29:16.100Z"
+    "updatedAt": "2026-12-05T11:38:33.521Z"
   },
   {
     "id": 5509,
@@ -4667,7 +4667,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/5/58/Life_reconstruction_of_the_terror_bird_Titanis_walleri.jpg\",\"type\":\"art\",\"credit\":\"Dmitry Bogdanov (CC BY-SA 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_the_terror_bird_Titanis_walleri.jpg\"}]",
     "discoveryHistory": "Discovered in Florida in 1961 and named by Pierce Brodkorb in 1963; the only giant terror bird known to have migrated into North America during the Great American Biotic Interchange.",
-    "interestingFacts": "[\"Crossed the Isthmus of Panama into North America, thriving in Florida and Texas.\",\"Possessed a massive, deep, eagle-like hooked beak built for delivering lethal downward strikes.\",\"Radiometric dating in 2007 narrowed its extinction to roughly 1.8 million years ago.\"]",
+    "interestingFacts": "[\"Titanis walleri possessed a massive, deep, eagle-like hooked beak built for delivering lethal downward strikes, coupled with powerful legs and standing between 2.0 and 2.5 m tall at roughly 150 kg.\",\"Operating as a swift cursorial apex predator, it actively hunted Pleistocene horses, tapirs, and small mammals across open landscapes by running down prey and dispatching them with its formidable beak.\",\"Its robust skeletal framework and long limbs were optimized for endurance running in terrestrial environments, allowing it to cover significant distances while patrolling open grasslands and woodlands.\",\"Discovered in Florida in 1961 and named by Pierce Brodkorb in 1963, it represents the only giant terror bird known to have migrated into North America during the Great American Biotic Interchange.\"]",
     "sizeNotes": "Stood around 2.0 to 2.5 m tall and weighed roughly 150 kg.",
     "sizeEstimate": "{\"length\":{\"value\":1.9,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":2.3,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":150,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -4677,7 +4677,7 @@
     "sources": "[{\"citation\":\"MacFadden, B. J., et al. (2007). Revised age of the late Neogene terror bird (Titanis) in North America during the Great American Interchange. Geology, 35(2), 123-126.\",\"url\":\"https://en.wikipedia.org/wiki/Titanis\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.835Z",
-    "updatedAt": "2026-12-05T11:29:16.145Z"
+    "updatedAt": "2026-12-05T11:38:33.570Z"
   },
   {
     "id": 5510,
@@ -4697,7 +4697,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/0/04/Mammut_americanum_Sergiodlarosa.jpg\",\"type\":\"art\",\"credit\":\"Sergiodlarosa (CC BY-SA 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Mammut_americanum_Sergiodlarosa.jpg\"}]",
     "discoveryHistory": "First described in the 18th century from Big Bone Lick, Kentucky, and formally named by Robert Kerr in 1792.",
-    "interestingFacts": "[\"Unlike woolly mammoths, mastodons had low, long bodies and cusp-covered molars specialized for browsing wood and twigs rather than grazing grass.\",\"The word 'mastodon' means 'nipple tooth', referring to the conical cusps on its molars.\",\"Ancient DNA shows mastodons diverged from the elephant/mammoth lineage over 25 million years ago.\"]",
+    "interestingFacts": "[\"Mammut americanum had low, long bodies and cone-cusped molars—giving rise to the name mastodon meaning nipple tooth—while standing 2.3 to 3.0 m tall at the shoulder and weighing up to 8 tonnes.\",\"As a specialized forest-dwelling browser, it consumed spruce twigs, pinecones, leaves, and various wetland plants, using its low-crowned molars to crush tough woody vegetation rather than graze grass.\",\"Its robust limbs and heavy skeletal frame were well adapted for navigating dense forested terrain and marshy substrates, supported by thick foot pads and powerful muscle attachments throughout the body.\",\"First described in the 18th century from Big Bone Lick, Kentucky, and formally named by Robert Kerr in 1792, ancient DNA confirms mastodons diverged from the elephant lineage over 25 million years ago.\"]",
     "sizeNotes": "Stood 2.3 to 3.0 m at the shoulder and weighed 4.5 to 8 tonnes.",
     "sizeEstimate": "{\"length\":{\"value\":4.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":2.8,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":6000,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
@@ -4707,7 +4707,7 @@
     "sources": "[{\"citation\":\"Karpinski, E., et al. (2020). American mastodon mitochondrial genomes suggest multiple dispersal events in response to Pleistocene climate oscillations. Nature Communications, 11, 4048.\",\"url\":\"https://en.wikipedia.org/wiki/American_mastodon\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.881Z",
-    "updatedAt": "2026-12-05T11:29:16.196Z"
+    "updatedAt": "2026-12-05T11:38:33.650Z"
   },
   {
     "id": 5511,
@@ -4727,7 +4727,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/1/12/Aepyornis_maximus_reconstruction.jpg\",\"type\":\"art\",\"credit\":\"Brianj996b (CC BY 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Aepyornis_maximus_reconstruction.jpg\"}]",
     "discoveryHistory": "Named by Isidore Geoffroy Saint-Hilaire in 1851 from giant subfossil bones and eggshells collected in Madagascar.",
-    "interestingFacts": "[\"Laid the largest eggs of any known vertebrate—over 30 cm long with a volume of roughly 9 liters (160 chicken eggs).\",\"Ancient DNA revealed that its closest living relatives are the tiny, nocturnal kiwis of New Zealand.\",\"Coexisted with early human settlers on Madagascar until roughly 1,000 years ago.\"]",
+    "interestingFacts": "[\"Aepyornis maximus was an immense flightless bird standing up to 3.0 m tall and weighing between 400 and 540 kg, featuring massive limb bones and a robust skeletal architecture adapted to extreme weight.\",\"It fed on low-growing forest fruits, leaves, and seeds across southern and central Madagascar, utilizing a powerful bill and a capacious digestive system to process coarse, fibrous plant material.\",\"Its heavy, columnar legs were built for slow, deliberate terrestrial locomotion across diverse forest and scrub habitats, lacking the high-speed running adaptations found in smaller modern ratites.\",\"Named by Isidore Geoffroy Saint-Hilaire in 1851 from giant subfossil bones and eggs, it laid the largest vertebrate eggs known—over 30 cm long—and coexisted with humans until roughly 1,000 years ago.\"]",
     "sizeNotes": "Stood up to 3.0 m tall and weighed 400 to 540 kg.",
     "sizeEstimate": "{\"length\":{\"value\":2,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":3,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":450,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
@@ -4737,7 +4737,7 @@
     "sources": "[{\"citation\":\"Mitchell, K. J., et al. (2014). Ancient DNA reveals elephant birds and kiwi are sister taxa and clarifies ratite bird evolution. Science, 344(6186), 898-900.\",\"url\":\"https://en.wikipedia.org/wiki/Aepyornis\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:23.931Z",
-    "updatedAt": "2026-12-05T10:31:23.931Z"
+    "updatedAt": "2026-12-05T11:38:33.701Z"
   },
   {
     "id": 5555,
@@ -4757,7 +4757,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/9/92/Maiacetus_NT.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura (http://spinops.blogspot.com) (CC BY-SA 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Maiacetus_NT.jpg\"}]",
     "discoveryHistory": "Discovered in Balochistan, Pakistan, and described by Philip Gingerich and colleagues in 2009 from both male and pregnant female skeletons.",
-    "interestingFacts": "[\"A pregnant female skeleton preserved a fetus positioned head-first—proving Maiacetus still came ashore on land to give birth.\",\"Possessed four webbed feet capable of both swimming and supporting its weight on beaches.\",\"Represents a key amphibious stage in whale evolution.\"]",
+    "interestingFacts": "[\"Skeletal morphology exhibits four webbed feet capable of dual propulsion in water while retaining sufficient structural strength to support weight on dry land.\",\"Robust jaw structures and specialized dental batteries indicate an active piscivorous diet centered on capturing slippery fish in coastal marine environments.\",\"The species retained amphibious locomotive adaptations, combining an undulating spinal column with limb-based paddling for maneuvering through coastal waters.\",\"A renowned fossil find of a pregnant female preserving a head-first fetus conclusively proved that early whales still hauled themselves onto land to reproduce.\"]",
     "sizeNotes": "Measured about 2.6 m in length and ~280–390 kg.",
     "sizeEstimate": "{\"length\":{\"value\":2.6,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.7,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":320,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
@@ -4767,7 +4767,7 @@
     "sources": "[{\"citation\":\"Gingerich, P. D., et al. (2009). New protocetid whale from the middle Eocene of Pakistan: birth on land, precocial development, and sexual dimorphism. PLOS ONE, 4(2), e4366.\",\"url\":\"https://en.wikipedia.org/wiki/Maiacetus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:26.004Z",
-    "updatedAt": "2026-12-05T11:29:18.385Z"
+    "updatedAt": "2026-12-05T11:38:35.848Z"
   },
   {
     "id": 5556,
@@ -4787,7 +4787,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/5/58/Rhodocetus_BW.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura (CC BY 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Rhodocetus_BW.jpg\"}]",
     "discoveryHistory": "Discovered by Philip Gingerich in 1992–1994 in Balochistan, Pakistan, providing landmark evidence for the artiodactyl ancestry of whales.",
-    "interestingFacts": "[\"Preserved an artiodactyl-type 'double-pulley' ankle bone (astragalus), clinching the evolutionary link between whales and even-toed ungulates.\",\"Had a flexible spine and webbed hind feet for paddling, spending most of its life in water.\",\"Its nostrils had already begun migrating backward along the snout.\"]",
+    "interestingFacts": "[\"The cranial anatomy reveals nasal openings that had already begun migrating backward along the snout toward a more streamlined cetacean blowhole position.\",\"Elongated jaws and sharp marginal teeth functioned together in grasping and processing slippery aquatic prey captured along shallow coastal marine habitats.\",\"A highly flexible vertebral column combined with webbed hind feet allowed efficient swimming, demonstrating a transitional stage toward fully aquatic locomotion.\",\"The skeleton famously preserves an artiodactyl-type double-pulley astragalus bone, providing definitive evolutionary proof linking cetaceans to even-toed ungulates.\"]",
     "sizeNotes": "Measured roughly 2.5 to 3.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":2.7,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.75,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":400,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -4797,7 +4797,7 @@
     "sources": "[{\"citation\":\"Gingerich, P. D., et al. (2001). Origin of whales from early artiodactyls: hands and feet of Eocene Protocetidae from Pakistan. Science, 293(5538), 2239-2242.\",\"url\":\"https://en.wikipedia.org/wiki/Rodhocetus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:26.050Z",
-    "updatedAt": "2026-12-05T11:29:18.430Z"
+    "updatedAt": "2026-12-05T11:38:35.896Z"
   },
   {
     "id": 5557,
@@ -4817,7 +4817,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/c/cd/Zygorhiza.jpg\",\"type\":\"art\",\"credit\":\"Apokryltaros at English Wikipedia (CC BY-SA 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Zygorhiza.jpg\"}]",
     "discoveryHistory": "Named by Heinrich Georg Bronn in 1848 from Alabama and Mississippi Gulf Coast deposits; designated the official state fossil of Mississippi.",
-    "interestingFacts": "[\"More compact and dolphin-proportioned than its giant cousin Basilosaurus, measuring ~6 m long.\",\"Had a flexible elbow joint in its flipper—a vestige of its terrestrial ancestry.\",\"Its serrated cheek teeth were specialized for shearing meat.\"]",
+    "interestingFacts": "[\"Zygorhiza kochii exhibits a more compact and streamlined dolphin-like skeletal proportion compared to its gigantic basilosaurid relative, Basilosaurus.\",\"The dental arcade features specialized serrated cheek teeth adapted for efficiently shearing flesh from diverse marine prey including fish and small sharks.\",\"Retained vestigial hind limbs and a functional elbow joint in the flippers highlight its evolutionary heritage as a descendant of land-dwelling mammals.\",\"Recovered extensively from Gulf Coast deposits in Mississippi and Alabama, it serves as an iconic indicator fossil of Late Eocene shallow marine ecosystems.\"]",
     "sizeNotes": "Measured around 6.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":6,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":1500,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -4827,7 +4827,7 @@
     "sources": "[{\"citation\":\"Kellogg, R. (1936). A review of the Archaeoceti. Carnegie Institution of Washington Publication, 482.\",\"url\":\"https://en.wikipedia.org/wiki/Zygorhiza\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:26.101Z",
-    "updatedAt": "2026-12-05T11:29:18.475Z"
+    "updatedAt": "2026-12-05T11:38:35.945Z"
   },
   {
     "id": 5558,
@@ -4847,7 +4847,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/3/37/Icadyptes_BW.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura (http://spinops.blogspot.com) (CC BY 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Icadyptes_BW.jpg\"}]",
     "discoveryHistory": "Discovered in 2005 in the Ica Desert of Peru and named by Julia Clarke and colleagues in 2007.",
-    "interestingFacts": "[\"Stood ~1.5 m tall—nearly as tall as an adult human—and thrived in warm tropical seas near the equator.\",\"Overturned the assumption that giant penguins only lived in cold polar waters.\",\"Possessed a razor-sharp, spear-like beak making up two-thirds of its skull.\"]",
+    "interestingFacts": "[\"Icadyptes salasi featured an extraordinarily long, straight, heron-like beak that constituted fully two-thirds of the total length of its specialized skull.\",\"The razor-sharp, spear-like bill was used to violently impale and capture large tropical fish swimming within warm equatorial marine environments.\",\"Rigid, heavily ossified wing bones adapted into specialized flippers drove powerful underwater flight, enabling efficient foraging in tropical current systems.\",\"Its discovery in the Ica Desert of Peru fundamentally overturned long-held assumptions by proving ancient penguins successfully inhabited warm equatorial waters.\"]",
     "sizeNotes": "Stood around 1.5 m tall.",
     "sizeEstimate": "{\"length\":{\"value\":1.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":65,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -4857,7 +4857,7 @@
     "sources": "[{\"citation\":\"Clarke, J. A., et al. (2007). Paleogene equatorial penguins challenge the proposed relationship between biogeography, diversity, and Cenozoic climate change. PNAS, 104(28), 11545-11550.\",\"url\":\"https://en.wikipedia.org/wiki/Icadyptes\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:26.147Z",
-    "updatedAt": "2026-12-05T11:29:18.523Z"
+    "updatedAt": "2026-12-05T11:38:35.991Z"
   },
   {
     "id": 5559,
@@ -4877,7 +4877,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/b/b2/Brygmophyseter_BW.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura (http://spinops.blogspot.com) (CC BY 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Brygmophyseter_BW.jpg\"}]",
     "discoveryHistory": "Discovered in 1988 in Nagano Prefecture, Japan, and named by Kiyohiko Hirota and Lawrence Barnes in 1995 (assigned to Brygmophyseter in 2006).",
-    "interestingFacts": "[\"Unlike modern sperm whales that only have lower teeth for suction-feeding squid, Brygmophyseter had huge enamel-coated teeth in both upper and lower jaws.\",\"Possessed a large spermaceti organ on its forehead, likely used for powerful echolocation.\",\"Roughly orca-sized apex predator of the Miocene North Pacific.\"]",
+    "interestingFacts": "[\"Unlike modern sperm whales that possess only lower teeth for suction feeding, Brygmophyseter shigensis featured robust enamel-coated teeth in both jaws.\",\"Powerful biting mechanics and raptorial dentition allowed it to actively hunt large marine vertebrates, functioning as an apex predator in the food web.\",\"A greatly enlarged forehead housed a prominent spermaceti organ, which likely facilitated sophisticated echolocation and powerful social communication.\",\"Unearthed from Miocene strata in Nagano Prefecture, Japan, this orca-sized macro-raptorial sperm whale dominated the rich trophic networks of the Pacific.\"]",
     "sizeNotes": "Measured approximately 7.0 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":7,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.5,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":4500,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -4887,7 +4887,7 @@
     "sources": "[{\"citation\":\"Kimura, T., Hasegawa, Y., & Barnes, L. G. (2006). Fossil sperm whales (Cetacea, Physeteridae) from Gunma and Ibaraki prefectures, Japan. Bulletin of the Gunma Museum of Natural History, 10.\",\"url\":\"https://en.wikipedia.org/wiki/Brygmophyseter\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:26.195Z",
-    "updatedAt": "2026-12-05T11:29:18.566Z"
+    "updatedAt": "2026-12-05T11:38:36.037Z"
   },
   {
     "id": 5560,
@@ -4907,7 +4907,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/2/29/Acrophyseter_deinodon_restoration.jpg\",\"type\":\"art\",\"credit\":\"FunkMonk (CC BY-SA 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Acrophyseter_deinodon_restoration.jpg\"}]",
     "discoveryHistory": "Named by Olivier Lambert, Giovanni Bianucci, and Christian de Muizon in 2008 from the Pisco Formation of Peru.",
-    "interestingFacts": "[\"Had an upward-curving snout tip armed with robust, interlocking upper and lower teeth.\",\"At ~4 m long, it was a compact, fast-moving raptorial sperm whale.\",\"Shared the Miocene Peruvian coast with giant Livyatan and Otodus megalodon.\"]",
+    "interestingFacts": "[\"Acrophyseter deinodon is characterized by an upward-curving snout tip armed with robust, heavily worn, interlocking upper and lower teeth for gripping prey.\",\"The raptorial dentition and sturdy cranial build enabled it to capture active marine endotherms, including seals, seabirds, penguins, and small cetaceans.\",\"Compact body proportions measuring roughly four meters in length provided exceptional maneuverability and speed during high-velocity predatory pursuits.\",\"Fossils recovered from the Pisco Formation of Peru reveal that it coexisted alongside other apex predators like Livyatan and megalodon sharks.\"]",
     "sizeNotes": "Measured roughly 3.9 to 4.5 m in length.",
     "sizeEstimate": "{\"length\":{\"value\":4.1,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":0.9,\"unit\":\"m\",\"confidence\":\"estimated\"},\"weight\":{\"value\":1000,\"unit\":\"kg\",\"confidence\":\"estimated\"}}",
     "sizeComparisonToHuman": true,
@@ -4917,7 +4917,7 @@
     "sources": "[{\"citation\":\"Lambert, O., Bianucci, G., & de Muizon, C. (2008). A new stem-sperm whale (Cetacea, Odontoceti, Physeteroidea) from the Latest Miocene of Peru. Comptes Rendus Palevol, 7(6), 361-369.\",\"url\":\"https://en.wikipedia.org/wiki/Acrophyseter\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:26.241Z",
-    "updatedAt": "2026-12-05T11:29:18.610Z"
+    "updatedAt": "2026-12-05T11:38:36.087Z"
   },
   {
     "id": 5561,
@@ -4937,7 +4937,7 @@
     "taxonomicStatus": "valid",
     "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/f/f9/Palorchestes_BW.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura (CC BY 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Palorchestes_BW.jpg\"}]",
     "discoveryHistory": "Named by Sir Richard Owen in 1873 from jaw fragments in Victoria, Australia.",
-    "interestingFacts": "[\"Often nicknamed the 'marsupial tapir' because its retracted nasal bones indicate a short muscular trunk or long prehensile tongue.\",\"Had bizarrely immobile elbow joints locked at an angle, specialized for tearing vegetation with massive 12 cm claws.\",\"Weighed over 1,000 kg—making it one of the largest Australian marsupials ever.\"]",
+    "interestingFacts": "[\"The retracted nasal bones and shortened skull indicate the presence of a short muscular trunk or an elongated prehensile tongue adapted for feeding.\",\"Locked, immobile elbow joints joined with massive twelve-centimeter claws allowed it to aggressively pull down vegetation and strip tough bark from trees.\",\"Massive body weight exceeding one thousand kilograms combined with graviportal limb structures restricted this marsupial to slow terrestrial locomotion.\",\"Known colloquially as the marsupial tapir, this Pleistocene Australian herbivore occupied dense forest and woodland environments prior to its extinction.\"]",
     "sizeNotes": "Measured around 2.5 m in length and ~1,000 kg.",
     "sizeEstimate": "{\"length\":{\"value\":2.5,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"height\":{\"value\":1.4,\"unit\":\"m\",\"confidence\":\"well-supported\"},\"weight\":{\"value\":1000,\"unit\":\"kg\",\"confidence\":\"well-supported\"}}",
     "sizeComparisonToHuman": true,
@@ -4947,6 +4947,6 @@
     "sources": "[{\"citation\":\"Richards, H. L., et al. (2019). Forelimb morphology and function in the extinct Australian marsupial Palorchestes azael. PLOS ONE, 14(9), e0221824.\",\"url\":\"https://en.wikipedia.org/wiki/Palorchestes\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy and occurrence record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-05T10:31:26.286Z",
-    "updatedAt": "2026-12-05T11:29:18.654Z"
+    "updatedAt": "2026-12-05T11:38:36.136Z"
   }
 ]
