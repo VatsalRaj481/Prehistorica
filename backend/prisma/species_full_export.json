@@ -28665,7 +28665,7 @@
     "geographicRange": "{\"region\":\"Ticino\",\"country\":\"Switzerland\",\"fossilFormation\":\"Besano Formation\"}",
     "taxonomy": "{\"domain\":\"Eukaryota\",\"kingdom\":\"Animalia\",\"phylum\":\"Chordata\",\"class\":\"Reptilia\",\"order\":\"Sauropterygia\",\"family\":\"Pachypleurosauridae\",\"genus\":\"Pachypleurosaurus\",\"species\":\"Pachypleurosaurus edwardsi\",\"source\":\"Paleobiology Database (PBDB)\"}",
     "taxonomicStatus": "valid",
-    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/3/38/Neuticosaurus.jpg\",\"type\":\"art\",\"credit\":\"FunkMonk (CC BY-SA 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Neuticosaurus.jpg\"}]",
+    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/4/41/Pachypleurosaurus.jpg\",\"type\":\"photo\",\"credit\":\"Nowic (GPL)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Pachypleurosaurus.jpg\"}]",
     "discoveryHistory": "Discovered in the famous Monte San Giorgio fossil deposits of Switzerland and described by Bernhard Peyer in 1931.",
     "interestingFacts": "[\"Possessed remarkably pachyostotic ribs that were swollen and heavy, serving as a biological ballast system to maintain neutral buoyancy underwater.\",\"Caught elusive prey by rapidly darting its long, flexible neck forward and trapping small aquatic organisms in its interlocking, pin-like teeth.\",\"Propelled itself primarily with its undulating tail while using its small, paddle-like limbs for steering rather than heavy swimming power.\",\"Serves as a key taxon for understanding early sauropterygian evolution and adaptation to a secondary aquatic lifestyle in Triassic seas.\"]",
     "sizeNotes": "Reached lengths of roughly 1.0 meter and weighed around 3 kg.",
@@ -28677,7 +28677,7 @@
     "sources": "[{\"citation\":\"Peyer, B. (1931). Die Pachypleurosaurier. Schweizerischen Palaeontologischen Gesellschaft.\",\"url\":\"https://en.wikipedia.org/wiki/Pachypleurosaurus\"},{\"citation\":\"Paleobiology Database (PBDB)\",\"url\":\"https://paleobiodb.org/classic/checkTaxonInfo?taxon_no=36417\"}]",
     "placeholder": false,
     "createdAt": "2026-12-11T16:38:53.760Z",
-    "updatedAt": "2026-12-11T16:38:53.760Z"
+    "updatedAt": "2026-12-11T16:49:19.122Z"
   },
   {
     "id": 5587,
