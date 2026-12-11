@@ -2925,7 +2925,7 @@
     "geographicRange": "{\"region\": \"Africa\", \"country\": \"Morocco\", \"fossilFormation\": \"Kem Kem Beds\", \"coordinates\": [31.2, -4.0]}",
     "taxonomy": "{\"domain\":\"Eukaryota\",\"kingdom\":\"Animalia\",\"phylum\":\"Chordata\",\"class\":\"Reptilia\",\"order\":\"Pterosauria\",\"family\":\"Anhangueridae\",\"genus\":\"Siroccopteryx\",\"species\":\"Siroccopteryx moroccensis\",\"source\":\"Paleobiology Database (PBDB) + GBIF\"}",
     "taxonomicStatus": "valid",
-    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/8/81/Pterosauria_tooth_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original\",\"type\":\"art\",\"credit\":\"Kevmin (CC BY-SA 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File%3APterosauria%20tooth%2001.jpg\"},{\"url\":\"https://bbsmxcoywionsvmfznah.supabase.co/storage/v1/object/public/species-media/1651-perfect-art.jpg\",\"type\":\"fossil_specimen\",\"credit\":\"Kevmin (CC BY-SA 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Pterosauria_tooth_01.jpg\"}]",
+    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/e/e9/Siroccopteryx_moroccensis.jpg\",\"type\":\"fossil_specimen\",\"credit\":\"Borja Holgado & Rodrigo V. Pêgas (CC BY 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Siroccopteryx_moroccensis.jpg\"}]",
     "discoveryHistory": "Described by Mader and Kellner in 1999.",
     "interestingFacts": "[\"Anhanguerid pterosaur with terminal crest.\",\"Exhibits diagnostic skeletal adaptations characteristic of Pterosaurs, supporting specialized locomotor and ecological functions.\",\"Its craniodental architecture and piscivore diet were characterized by fine teeth for catching slippery fish.\",\"Fossil specimens provide critical biostratigraphic and phylogenetic insights, including evidence of inhabited north african rivers.\"]",
     "sizeNotes": "Adult length ~5.0m, height ~1.2m, estimated weight ~15kg. Note: Stored length (5.0 m) was wingspan. Body length ~1.5 m, standing height 1.2 m, mass ~15 kg.",
@@ -2937,7 +2937,7 @@
     "sources": "[{\"citation\": \"Mader, B.J. & Kellner, A.W.A. (1999). Res. Geol.\", \"url\": \"https://commons.wikimedia.org\"}]",
     "placeholder": false,
     "createdAt": "2026-08-25T13:59:05.668Z",
-    "updatedAt": "2026-09-28T14:20:07.723Z"
+    "updatedAt": "2026-12-11T17:05:34.883Z"
   },
   {
     "id": 1652,

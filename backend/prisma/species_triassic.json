@@ -2235,7 +2235,7 @@
     "geographicRange": "{\"region\":\"Asia\",\"country\":\"Various\",\"fossilFormation\":\"Triassic Beds\"}",
     "taxonomy": "{\"domain\":\"Eukaryota\",\"kingdom\":\"Animalia\",\"phylum\":\"Chordata\",\"class\":\"Reptilia\",\"order\":\"Nothosauroidea\",\"family\":\"Simosauridae\",\"genus\":\"Simosaurus\",\"species\":\"Simosaurus gaillardoti\",\"source\":\"Paleobiology Database (PBDB) + GBIF\"}",
     "taxonomicStatus": "valid",
-    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/8/87/Simosaurus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original\",\"type\":\"art\",\"credit\":\"Ghedoghedo (CC BY-SA 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File%3ASimosaurus.jpg\"},{\"url\":\"https://bbsmxcoywionsvmfznah.supabase.co/storage/v1/object/public/species-media/134-Simosaurus.jpg\",\"type\":\"scientific_figure\",\"credit\":\"Life reconstruction illustration\",\"sourceUrl\":\"https://upload.wikimedia.org/wikipedia/commons/8/87/Simosaurus.jpg\"}]",
+    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/c/c2/Simosaurus_5.jpg\",\"type\":\"photo\",\"credit\":\"Ghedoghedo (CC BY-SA 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Simosaurus_5.jpg\"}]",
     "discoveryHistory": "• Discovered in the Muschelkalk deposits of Germany.\n• Described in the 19th century.\n• Skulls are commonly found, but complete skeletons are rare.",
     "interestingFacts": "[\"Discovered in the Middle Triassic Upper Muschelkalk of France and Germany, measuring roughly 3 to 4 meters in length.\",\"Unlike long-snouted fish-catching nothosaurs, Simosaurus possessed a short, triangular, blunt skull with deep temporal regions for crushing muscles.\",\"Its teeth were bulbous, peg-shaped, and covered with coarse vertical enamel ridges, ideal for crushing hard-shelled ammonites and armored fish.\",\"Micro-CT studies of the braincase show a hypertrophied vestibular system, assisting dynamic spatial orientation in murky coastal waters.\"]",
     "sizeNotes": "Size estimated from fossil remains.",
@@ -2247,7 +2247,7 @@
     "sources": "[{\"citation\":\"Paleobiology Database (PBDB) species record\",\"url\":\"https://paleobiodb.org\"},{\"citation\":\"Simosaurus spp. description in paleontological literature\",\"url\":\"https://en.wikipedia.org/wiki/Simosaurus\"}]",
     "placeholder": false,
     "createdAt": "2026-07-23T11:17:29.395Z",
-    "updatedAt": "2026-09-28T14:19:03.427Z"
+    "updatedAt": "2026-12-11T17:05:34.621Z"
   },
   {
     "id": 135,
