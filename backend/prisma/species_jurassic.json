@@ -6225,7 +6225,7 @@
     "geographicRange": "{\"region\":\"Asia\",\"country\":\"China\",\"fossilFormation\":\"Shishugou Formation\"}",
     "taxonomy": "{\"domain\":\"Eukaryota\",\"kingdom\":\"Animalia\",\"phylum\":\"Chordata\",\"class\":\"Reptilia\",\"order\":\"Ornithischia\",\"family\":\"Chaoyangsauridae\",\"genus\":\"Yinlong\",\"species\":\"Yinlong downsi\",\"source\":\"Paleobiology Database (PBDB)\"}",
     "taxonomicStatus": "valid",
-    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/0/0c/%E6%98%8C%E5%90%89%E6%81%90%E9%BE%99%E9%A6%86_%E5%BD%93%E6%B0%8F%E9%9A%90%E9%BE%99%EF%BC%88Yinlong_downsi%EF%BC%89.jpg\",\"type\":\"art\",\"credit\":\"HaziiDozen (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:%E6%98%8C%E5%90%89%E6%81%90%E9%BE%99%E9%A6%86_%E5%BD%93%E6%B0%8F%E9%9A%90%E9%BE%99%EF%BC%88Yinlong_downsi%EF%BC%89.jpg\"}]",
+    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/e/e9/Yinlong_BW.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura (http://spinops.blogspot.com) (CC BY 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Yinlong_BW.jpg\"}]",
     "discoveryHistory": "Discovered in Xinjiang, China, and formally described by Xu Xing and colleagues in 2006 as the earliest and most primitive known ceratopsian dinosaur.",
     "interestingFacts": "[\"Exhibited a primitive skull structure with early indications of a rostral bone, representing the basal blueprint of the horned facial frill lineage.\",\"Possessed leaf-shaped teeth and a deep mandible adapted for processing tough, fibrous plant matter in semi-arid Jurassic woodland environments.\",\"Employed a bipedal stance with slender hindlimbs built for rapid locomotion, contrasting with the heavy quadrupedality of its later ceratopsian relatives.\",\"Preserved exceptionally intact skeletons that provided critical evolutionary links between early ornithischians and advanced horned ceratopsian dinosaurs.\"]",
     "sizeNotes": "Measured approximately 1.2 m in length and weighed around 15 kg.",
@@ -6237,7 +6237,7 @@
     "sources": "[{\"citation\":\"Xu, X., et al. (2006). A basal ceratopsian with transitional features from the Late Jurassic of northwestern China. Proceedings of the Royal Society B.\",\"url\":\"https://en.wikipedia.org/wiki/Yinlong\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy record for Yinlong\",\"url\":\"https://paleobiodb.org/classic/checkTaxonInfo?taxon_no=85042\"}]",
     "placeholder": false,
     "createdAt": "2026-12-11T16:38:52.883Z",
-    "updatedAt": "2026-12-11T16:38:52.883Z"
+    "updatedAt": "2026-12-11T16:55:57.377Z"
   },
   {
     "id": 5577,
@@ -6405,7 +6405,7 @@
     "geographicRange": "{\"region\":\"Europe\",\"country\":\"United Kingdom\",\"fossilFormation\":\"Blue Lias Formation\"}",
     "taxonomy": "{\"domain\":\"Eukaryota\",\"kingdom\":\"Animalia\",\"phylum\":\"Chordata\",\"class\":\"Reptilia\",\"order\":\"Plesiosauria\",\"family\":\"Thalassiodraconidae\",\"genus\":\"Thalassiodracon\",\"species\":\"Thalassiodracon hawkinsii\",\"source\":\"Paleobiology Database (PBDB)\"}",
     "taxonomicStatus": "valid",
-    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/f/f9/Thalassiodracon_NHM.jpg\",\"type\":\"art\",\"credit\":\"the paleobear (CC BY 2.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Thalassiodracon_NHM.jpg\"}]",
+    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/d/da/Thalassiodracon_BW.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura (https://spinops.blogspot.com) (CC BY 2.5)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Thalassiodracon_BW.jpg\"}]",
     "discoveryHistory": "Originally described by Richard Owen in 1838 and assigned to its own genus by Storrs and Taylor in 1996.",
     "interestingFacts": "[\"Thalassiodracon hawkinsii possessed a relatively short neck compared to later plesiosaurs, combined with a moderately large skull equipped with sharp, conical, interlocking teeth.\",\"Its sharp dentition and powerful jaw adductor musculature allowed it to grasp agile prey, feeding primarily on small fishes, belemnites, and marine invertebrates in shallow Jurassic seas.\",\"It propelled itself through the water using four hydrofoil-like flippers in a underwater flight motion, demonstrating an early phase of plesiosaurian biomechanical adaptation.\",\"Found in the Blue Lias Formation of Somerset, England, this early Jurassic taxon is one of the foundational basal plesiosaurs, bridging early stem-sauropterygians and advanced pliosaurs.\"]",
     "sizeNotes": "Total length measured around 1.8 m with a weight estimate of roughly 50 kg.",
@@ -6417,7 +6417,7 @@
     "sources": "[{\"citation\":\"Storrs, G. W., & Taylor, M. A. (1996). Anatomy and taxonomy of Thalassiodracon hawkinsi (Palaeontographica Abt. A, 240, 1-35).\",\"url\":\"https://en.wikipedia.org/wiki/Thalassiodracon\"},{\"citation\":\"Paleobiology Database (PBDB) taxon record 171806\",\"url\":\"https://paleobiodb.org/classic/basicTaxonInfo?taxon_no=171806\"}]",
     "placeholder": false,
     "createdAt": "2026-12-11T16:38:55.951Z",
-    "updatedAt": "2026-12-11T16:38:55.951Z"
+    "updatedAt": "2026-12-11T16:55:58.506Z"
   },
   {
     "id": 5630,
@@ -6435,7 +6435,7 @@
     "geographicRange": "{\"region\":\"Europe\",\"country\":\"United Kingdom\",\"fossilFormation\":\"Blue Lias Formation\"}",
     "taxonomy": "{\"domain\":\"Eukaryota\",\"kingdom\":\"Animalia\",\"phylum\":\"Chordata\",\"class\":\"Reptilia\",\"order\":\"Ichthyosauria\",\"family\":\"Leptonectidae\",\"genus\":\"Leptonectes\",\"species\":\"Leptonectes tenuirostris\",\"source\":\"Paleobiology Database (PBDB)\"}",
     "taxonomicStatus": "valid",
-    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/6/63/Leptopterygius_NHM.jpg\",\"type\":\"art\",\"credit\":\"the paleobear (CC BY 2.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Leptopterygius_NHM.jpg\"}]",
+    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/a/a6/Leptonectes_SW_1.png\",\"type\":\"art\",\"credit\":\"Slate Weasel (CC BY 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Leptonectes_SW_1.png\"}]",
     "discoveryHistory": "Originally named Ichthyosaurus tenuirostris by Conybeare in 1822, placed in Leptonectes by McGowan in 1996.",
     "interestingFacts": "[\"Leptonectes tenuirostris was characterized by an extremely elongated, needle-thin snout with an overhanging upper jaw and slender, needle-like teeth extending along the jaw margin.\",\"Its delicate, slender jaws were specialized for side-swiping through schools of small fish and soft squid, minimizing water resistance during rapid lateral striking movements.\",\"A sleek, dolphin-like body contour combined with four narrow flippers allowed Leptonectes to maintain high-speed cruisers through European marine basins during the Early Jurassic.\",\"Fossils found across the United Kingdom and Europe demonstrate that Leptonectes survived the Triassic-Jurassic extinction event, showcasing the resilience of early leptonectid ichthyosaurs.\"]",
     "sizeNotes": "Total body length measured around 4.0 m with weight estimated at 300 kg.",
@@ -6447,6 +6447,6 @@
     "sources": "[{\"citation\":\"McGowan, C. (1996). A description of Leptonectes tenuirostris (Ichthyosauria: Leptonectidae) from the Lower Jurassic of Dorset, England. Journal of Vertebrate Paleontology, 16(2), 236-243.\",\"url\":\"https://en.wikipedia.org/wiki/Leptonectes\"},{\"citation\":\"Paleobiology Database (PBDB) taxon record 170881\",\"url\":\"https://paleobiodb.org/classic/basicTaxonInfo?taxon_no=170881\"}]",
     "placeholder": false,
     "createdAt": "2026-12-11T16:38:56.161Z",
-    "updatedAt": "2026-12-11T16:38:56.161Z"
+    "updatedAt": "2026-12-11T16:55:58.616Z"
   }
 ]

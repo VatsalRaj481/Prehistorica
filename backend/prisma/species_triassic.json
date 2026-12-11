@@ -3885,7 +3885,7 @@
     "geographicRange": "{\"region\":\"Miyagi Prefecture\",\"country\":\"Japan\",\"fossilFormation\":\"Osawa Formation\"}",
     "taxonomy": "{\"domain\":\"Eukaryota\",\"kingdom\":\"Animalia\",\"phylum\":\"Chordata\",\"class\":\"Reptilia\",\"order\":\"Ichthyosauria\",\"family\":\"Utatsusauridae\",\"genus\":\"Utatsusaurus\",\"species\":\"Utatsusaurus hataii\",\"source\":\"Paleobiology Database (PBDB)\"}",
     "taxonomicStatus": "valid",
-    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/3/3d/Utatsusaurus_hataii.JPG\",\"type\":\"art\",\"credit\":\"Ghedoghedo (CC BY-SA 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Utatsusaurus_hataii.JPG\"}]",
+    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/6/60/Utatsusaurus_BW.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura (http://spinops.blogspot.com) (CC BY 2.5)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Utatsusaurus_BW.jpg\"}]",
     "discoveryHistory": "Discovered in Japan and formally described by Shikama, Kamei, and Murata in 1978 as a basal ichthyosaurian.",
     "interestingFacts": "[\"Exhibited a remarkably primitive skeletal build with an elongated body, retaining small limbs and a flexible vertebral column unlike later stiffened ichthyosaurs.\",\"Captured slippery aquatic prey using rows of numerous simple, conical teeth anchored in shallow grooves along the elongated jaws.\",\"Moved through shallow coastal waters using an anguilliform swimming style, undulating its long body similar to modern eels rather than rigid fish.\",\"Occupied a crucial basal position in ichthyosaur evolution, bridging the gap between terrestrial ancestral reptiles and fully pelagic forms.\"]",
     "sizeNotes": "Estimated length of around 3.0 meters and a weight of approximately 40 kg.",
@@ -3897,7 +3897,7 @@
     "sources": "[{\"citation\":\"Shikama, T., et al. (1978). Early Triassic ichthyosaur, Utatsusaurus hataii. Sci. Rep.\",\"url\":\"https://en.wikipedia.org/wiki/Utatsusaurus\"},{\"citation\":\"Paleobiology Database (PBDB)\",\"url\":\"https://paleobiodb.org/classic/checkTaxonInfo?taxon_no=36528\"}]",
     "placeholder": false,
     "createdAt": "2026-12-11T16:38:53.597Z",
-    "updatedAt": "2026-12-11T16:38:53.597Z"
+    "updatedAt": "2026-12-11T16:55:57.708Z"
   },
   {
     "id": 5584,
@@ -3915,7 +3915,7 @@
     "geographicRange": "{\"region\":\"Anhui Province\",\"country\":\"China\",\"fossilFormation\":\"Nanlinghu Formation\"}",
     "taxonomy": "{\"domain\":\"Eukaryota\",\"kingdom\":\"Animalia\",\"phylum\":\"Chordata\",\"class\":\"Reptilia\",\"order\":\"Ichthyosauria\",\"family\":\"Chaohusauridae\",\"genus\":\"Chaohusaurus\",\"species\":\"Chaohusaurus geishanensis\",\"source\":\"Paleobiology Database (PBDB)\"}",
     "taxonomicStatus": "valid",
-    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/f/f6/Chaohusaurus.png\",\"type\":\"art\",\"credit\":\"Ryosuke Motani, Da-yong Jiang mail, Andrea Tintori, Olivier Rieppel, Guan-bao Chen (CC BY 2.5)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Chaohusaurus.png\"}]",
+    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/1/1c/Chaohusaurus_BW.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura (http://spinops.blogspot.com) (CC BY 2.5)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Chaohusaurus_BW.jpg\"}]",
     "discoveryHistory": "Discovered in Anhui, China, and first described by paleontologist Yang Zhongjian (C.C. Young) in 1972.",
     "interestingFacts": "[\"Featured a diminutive, streamlined body with a short snout and exceptionally large orbits adapted for enhanced vision in murky coastal waters.\",\"Utilized delicate, slender jaws lined with tiny homodont teeth optimized for snapping up nimble, small fish and marine invertebrates.\",\"Exhibited transitional swimming adaptations, retaining functional limbs for clumsy movement while developing a laterally compressed tail for propulsion.\",\"Fossil evidence includes exceptional specimens preserving embryos, confirming live birth behavior in some of the earliest known marine reptiles.\"]",
     "sizeNotes": "Measured approximately 0.7 to 1.0 meter in length and weighed around 5 kg.",
@@ -3927,7 +3927,7 @@
     "sources": "[{\"citation\":\"Young, C. C. (1972). Triassic marine reptiles of China. Vertebrata PalAsiatica.\",\"url\":\"https://en.wikipedia.org/wiki/Chaohusaurus\"},{\"citation\":\"Paleobiology Database (PBDB)\",\"url\":\"https://paleobiodb.org/classic/checkTaxonInfo?taxon_no=36526\"}]",
     "placeholder": false,
     "createdAt": "2026-12-11T16:38:53.654Z",
-    "updatedAt": "2026-12-11T16:38:53.654Z"
+    "updatedAt": "2026-12-11T16:55:57.766Z"
   },
   {
     "id": 5585,

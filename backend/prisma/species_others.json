@@ -4961,7 +4961,7 @@
     "diet": "carnivore",
     "dietDetails": "Apex marine carnivore preying on large fish, sharks, and other marine mammals using robust, serrated teeth designed for grasping and tearing.",
     "habitat": "marine",
-    "clade": "Marine_Reptile",
+    "clade": "Early_Mammal_Synapsid",
     "geographicRange": "{\"region\":\"Ica Department\",\"country\":\"Peru\",\"fossilFormation\":\"Pisco Formation\"}",
     "taxonomy": "{\"domain\":\"Eukaryota\",\"kingdom\":\"Animalia\",\"phylum\":\"Chordata\",\"class\":\"Mammalia\",\"order\":\"Cetacea\",\"family\":\"Basilosauridae\",\"genus\":\"Cynthiacetus\",\"species\":\"Cynthiacetus peruvianus\",\"source\":\"Paleobiology Database (PBDB)\"}",
     "taxonomicStatus": "valid",
@@ -4977,7 +4977,7 @@
     "sources": "[{\"citation\":\"Uhen, M. D. (2008). A new basilosaurid whale from Peru. Journal of Vertebrate Paleontology.\",\"url\":\"https://en.wikipedia.org/wiki/Cynthiacetus\"},{\"citation\":\"Paleobiology Database (PBDB)\",\"url\":\"https://paleobiodb.org/classic/checkTaxonInfo?taxon_no=137452\"}]",
     "placeholder": false,
     "createdAt": "2026-12-11T16:38:53.866Z",
-    "updatedAt": "2026-12-11T16:38:53.866Z"
+    "updatedAt": "2026-12-11T16:55:58.673Z"
   },
   {
     "id": 5589,
@@ -4991,11 +4991,11 @@
     "diet": "filter_feeder",
     "dietDetails": "Transitional feeding strategy utilizing both primitive teeth and early baleen structures to trap small schooling fish and invertebrates.",
     "habitat": "marine",
-    "clade": "Marine_Reptile",
+    "clade": "Early_Mammal_Synapsid",
     "geographicRange": "{\"region\":\"Oregon\",\"country\":\"United States\",\"fossilFormation\":\"Yaquina Formation\"}",
     "taxonomy": "{\"domain\":\"Eukaryota\",\"kingdom\":\"Animalia\",\"phylum\":\"Chordata\",\"class\":\"Mammalia\",\"order\":\"Cetacea\",\"family\":\"Aetiocetidae\",\"genus\":\"Aetiocetus\",\"species\":\"Aetiocetus weltoni\",\"source\":\"Paleobiology Database (PBDB)\"}",
     "taxonomicStatus": "valid",
-    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/1/1a/Aetiocetus_skull.jpg\",\"type\":\"art\",\"credit\":\"Owen Allen (CC BY 2.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Aetiocetus_skull.jpg\"}]",
+    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/1/14/Aetiocetus_BW.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura (https://spinops.blogspot.com) (CC BY 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Aetiocetus_BW.jpg\"}]",
     "discoveryHistory": "Discovered in Oregon and described by paleontologist Douglas Emlong in 1966.",
     "interestingFacts": "[\"Retained functional teeth in its jaws while simultaneously developing vascularized grooves on the palate indicating the presence of early baleen.\",\"Represented a key intermediate evolutionary stage between carnivorous toothed whales and modern filter-feeding mysticetes.\",\"Cruised through coastal marine environments using flukes for propulsion while filtering plankton and small prey from swallowed water.\",\"Provides definitive fossil evidence for the stepwise transition from raptorial teeth to keratinous baleen plates in mysticete evolution.\"]",
     "sizeNotes": "Measured approximately 8.0 meters in length and weighed around 3,000 kg.",
@@ -5007,7 +5007,7 @@
     "sources": "[{\"citation\":\"Emlong, D. (1966). Aetiocetus, a new cetacean from Oregon. UCMP.\",\"url\":\"https://en.wikipedia.org/wiki/Aetiocetus\"},{\"citation\":\"Paleobiology Database (PBDB)\",\"url\":\"https://paleobiodb.org/classic/checkTaxonInfo?taxon_no=36685\"}]",
     "placeholder": false,
     "createdAt": "2026-12-11T16:38:53.920Z",
-    "updatedAt": "2026-12-11T16:38:53.920Z"
+    "updatedAt": "2026-12-11T16:55:58.778Z"
   },
   {
     "id": 5590,
@@ -5021,11 +5021,11 @@
     "diet": "filter_feeder",
     "dietDetails": "Filtered swarms of krill, copepods, and small schooling fish from ocean waters using keratinous baleen plates.",
     "habitat": "marine",
-    "clade": "Marine_Reptile",
+    "clade": "Early_Mammal_Synapsid",
     "geographicRange": "{\"region\":\"Crimea\",\"country\":\"Ukraine\",\"fossilFormation\":\"Middle Miocene Marine Beds\"}",
     "taxonomy": "{\"domain\":\"Eukaryota\",\"kingdom\":\"Animalia\",\"phylum\":\"Chordata\",\"class\":\"Mammalia\",\"order\":\"Cetacea\",\"family\":\"Cetotheriidae\",\"genus\":\"Cetotherium\",\"species\":\"Cetotherium rathkii\",\"source\":\"Paleobiology Database (PBDB)\"}",
     "taxonomicStatus": "valid",
-    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/6/6e/Cetotherium.jpg\",\"type\":\"art\",\"credit\":\"Pavel Gol’din, Dmitry Startsev, and Tatiana Krakhmalnaya (CC BY 2.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Cetotherium.jpg\"}]",
+    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/3/3a/Cetotherium_BW.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura (https://spinops.blogspot.com) (CC BY 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Cetotherium_BW.jpg\"}]",
     "discoveryHistory": "Discovered near the Black Sea and described by naturalist Karl Eduard von Brandt in 1873.",
     "interestingFacts": "[\"Featured a broad, flattened skull with telescoped facial bones, setting the anatomical baseline for modern baleen whale head structure.\",\"Swallowed massive volumes of water to strain out micro-zooplankton via upper jaw baleen racks during continuous ocean cruising.\",\"Moved gracefully across open marine basins using powerful tail flukes, serving as frequent prey for giant apex predators like Megalodon.\",\"Stands as one of the most thoroughly studied stem baleen whales, representing the ancestral stock for many modern mysticete families.\"]",
     "sizeNotes": "Reached an estimated length of 4.5 meters and weighed roughly 1,200 kg.",
@@ -5037,7 +5037,7 @@
     "sources": "[{\"citation\":\"Brandt, K. E. von (1873). Untersuchungen über die fossilen Cetaceen.\",\"url\":\"https://en.wikipedia.org/wiki/Cetotherium\"},{\"citation\":\"Paleobiology Database (PBDB)\",\"url\":\"https://paleobiodb.org/classic/checkTaxonInfo?taxon_no=36687\"}]",
     "placeholder": false,
     "createdAt": "2026-12-11T16:38:53.974Z",
-    "updatedAt": "2026-12-11T16:38:53.974Z"
+    "updatedAt": "2026-12-11T16:55:58.832Z"
   },
   {
     "id": 5591,
@@ -5051,11 +5051,11 @@
     "diet": "carnivore",
     "dietDetails": "Active predator feeding primarily on fish and squids, using heterodont dentition with sharp, serrated cheek teeth to grasp slippery prey.",
     "habitat": "marine",
-    "clade": "Marine_Reptile",
+    "clade": "Early_Mammal_Synapsid",
     "geographicRange": "{\"region\":\"Apulia\",\"country\":\"Italy\",\"fossilFormation\":\"Pietra Leccese Formation\"}",
     "taxonomy": "{\"domain\":\"Eukaryota\",\"kingdom\":\"Animalia\",\"phylum\":\"Chordata\",\"class\":\"Mammalia\",\"order\":\"Cetacea\",\"family\":\"Squalodontidae\",\"genus\":\"Squalodon\",\"species\":\"Squalodon bariensis\",\"source\":\"Paleobiology Database (PBDB)\"}",
     "taxonomicStatus": "valid",
-    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/7/76/Squalodon_bariensis.jpg\",\"type\":\"art\",\"credit\":\"Ghedoghedo (CC BY-SA 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Squalodon_bariensis.jpg\"}]",
+    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/5/56/Squalodon_BW.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura (CC BY 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Squalodon_BW.jpg\"}]",
     "discoveryHistory": "Discovered in Italy and scientifically described by Jourdan in 1861 based on distinctive shark-like tooth remains.",
     "interestingFacts": "[\"Possessed unique heterodont teeth with incisor-like front teeth and multi-cusped, serrated posterior teeth resembling those of sharks.\",\"Captured fast-moving marine prey through rapid snapping motions, demonstrating high-speed pursuit hunting strategies in archaic odontocetes.\",\"Exhibited early adaptations for echolocation, evidenced by modifications in the facial bones and skull vertex region.\",\"Served as a widespread genus of 'shark-toothed dolphins' that dominated Miocene marine predator niches before modern families diversified.\"]",
     "sizeNotes": "Reached lengths of approximately 3.5 meters and weighed around 450 kg.",
@@ -5067,7 +5067,7 @@
     "sources": "[{\"citation\":\"Jourdan, C. (1861). Squalodon bariensis fossils. Annales des Sciences Naturelles.\",\"url\":\"https://en.wikipedia.org/wiki/Squalodon\"},{\"citation\":\"Paleobiology Database (PBDB)\",\"url\":\"https://paleobiodb.org/classic/checkTaxonInfo?taxon_no=36848\"}]",
     "placeholder": false,
     "createdAt": "2026-12-11T16:38:54.027Z",
-    "updatedAt": "2026-12-11T16:38:54.027Z"
+    "updatedAt": "2026-12-11T16:55:58.886Z"
   },
   {
     "id": 5592,
@@ -5115,7 +5115,7 @@
     "geographicRange": "{\"region\":\"North America\",\"country\":\"United States\",\"fossilFormation\":\"Widder Formation\"}",
     "taxonomy": "{\"domain\":\"Eukaryota\",\"kingdom\":\"Animalia\",\"phylum\":\"Arthropoda\",\"class\":\"Trilobita\",\"order\":\"Phacopida\",\"family\":\"Phacopidae\",\"genus\":\"Phacops\",\"species\":\"Phacops rana\",\"source\":\"Paleobiology Database (PBDB)\"}",
     "taxonomicStatus": "valid",
-    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/7/7b/Phacops_s.jpg\",\"type\":\"art\",\"credit\":\"RealGatba (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Phacops_s.jpg\"}]",
+    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/a/a2/Phacops_and_Walliserops.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura (http://spinops.blogspot.com) (CC BY-SA 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Phacops_and_Walliserops.jpg\"}]",
     "discoveryHistory": "Extensively studied and named in the 19th century, becoming one of the most famous North American trilobites.",
     "interestingFacts": "[\"It features remarkably complex schizochroal eyes, composed of numerous individual calcite lenses that provided a wide, distortion-free field of view.\",\"When threatened, it could roll up into a tight, armored sphere, protecting its delicate underside much like a modern pill bug.\",\"It moved slowly along the muddy ocean floor using jointed legs hidden beneath its heavy exoskeleton while scanning the substrate for food.\",\"It serves as a classic index fossil for Devonian marine strata, with exceptionally well-preserved specimens frequently recovered from fossil-rich shales.\"]",
     "sizeNotes": "Typically reached lengths of 5 to 10 cm and a mass of around 20 g.",
@@ -5127,7 +5127,7 @@
     "sources": "[{\"citation\":\"Eldredge, N. (1972). Systematics and evolution of Phacops rana. Bulletin of the AMNH.\",\"url\":\"https://en.wikipedia.org/wiki/Phacops\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-11T16:38:54.137Z",
-    "updatedAt": "2026-12-11T16:38:54.137Z"
+    "updatedAt": "2026-12-11T16:55:57.982Z"
   },
   {
     "id": 5594,
@@ -5145,7 +5145,7 @@
     "geographicRange": "{\"region\":\"Europe\",\"country\":\"Norway\",\"fossilFormation\":\"Ringerike Group\"}",
     "taxonomy": "{\"domain\":\"Eukaryota\",\"kingdom\":\"Animalia\",\"phylum\":\"Arthropoda\",\"class\":\"Merostomata\",\"order\":\"Eurypterida\",\"family\":\"Mixopteridae\",\"genus\":\"Mixopterus\",\"species\":\"Mixopterus kiaeri\",\"source\":\"Paleobiology Database (PBDB)\"}",
     "taxonomicStatus": "valid",
-    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/7/7a/Mixopterus.jpg\",\"type\":\"art\",\"credit\":\"Pavel Bochkov from Moscow, Russia (CC BY-SA 2.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Mixopterus.jpg\"}]",
+    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/2/2a/Mixopterus_BW.jpg\",\"type\":\"art\",\"credit\":\"Nobu Tamura (https://spinops.blogspot.com) (CC BY 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Mixopterus_BW.jpg\"}]",
     "discoveryHistory": "Described by Leif Størmer in 1934 based on remarkable fossil eurypterid remains discovered in Norway.",
     "interestingFacts": "[\"It possessed highly modified, spiny second and third pairs of walking legs that functioned as formidable raptorial traps to seize agile prey.\",\"The tail terminated in a sharp, curved telson, which may have been used to strike or subdue struggling prey during hunting encounters.\",\"It prowled shallow marine and brackish environments, utilizing paddle-like appendages for swimming and walking along the muddy seafloor.\",\"As a prominent eurypterid or sea scorpion, it highlights the apex predatory roles filled by arthropods during the Silurian period.\"]",
     "sizeNotes": "Reached lengths up to 0.75 m and weighed approximately 2.5 kg.",
@@ -5157,7 +5157,7 @@
     "sources": "[{\"citation\":\"Størmer, L. (1934). Merostomes from the Downtonian of Norway. Skrifter utgitt av Det Norske Videnskaps-Akademi.\",\"url\":\"https://en.wikipedia.org/wiki/Mixopterus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-11T16:38:54.189Z",
-    "updatedAt": "2026-12-11T16:38:54.189Z"
+    "updatedAt": "2026-12-11T16:55:58.034Z"
   },
   {
     "id": 5595,
@@ -5175,7 +5175,7 @@
     "geographicRange": "{\"region\":\"Europe\",\"country\":\"United Kingdom\",\"fossilFormation\":\"Arbuthnott-Garvock Group\"}",
     "taxonomy": "{\"domain\":\"Eukaryota\",\"kingdom\":\"Animalia\",\"phylum\":\"Arthropoda\",\"class\":\"Merostomata\",\"order\":\"Eurypterida\",\"family\":\"Pterygotidae\",\"genus\":\"Pterygotus\",\"species\":\"Pterygotus anglicus\",\"source\":\"Paleobiology Database (PBDB)\"}",
     "taxonomicStatus": "valid",
-    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/f/f8/Pterygotus_anglicus.JPG\",\"type\":\"art\",\"credit\":\"Ghedoghedo (CC BY-SA 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Pterygotus_anglicus.JPG\"}]",
+    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/5/5b/20201227_Pterygotus_anglicus.png\",\"type\":\"art\",\"credit\":\"Junnn11 (CC BY-SA 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:20201227_Pterygotus_anglicus.png\"}]",
     "discoveryHistory": "Named by Louis Agassiz in 1844 from fossil fragments found in the Lower Old Red Sandstone of Scotland.",
     "interestingFacts": "[\"It featured massive, flattened chelicerae modified into powerful pincers that allowed it to slice through the heavy armor of contemporary fish.\",\"Compound eyes positioned on the front corners of its head carapace provided sharp binocular vision for tracking fast-moving aquatic prey.\",\"It propelled its gigantic body through the water using large, flat swimming paddles, dominating nearshore marine and estuarine ecosystems.\",\"Representing one of the largest arthropods ever to exist, it stands as a pinnacle of Paleozoic invertebrate apex predation.\"]",
     "sizeNotes": "Grew up to 1.6 m in length and weighed roughly 20 kg.",
@@ -5187,7 +5187,7 @@
     "sources": "[{\"citation\":\"Agassiz, L. (1844). Monographie des poissons fossiles du vieux grès rouge. Neuchâtel.\",\"url\":\"https://en.wikipedia.org/wiki/Pterygotus\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-11T16:38:54.242Z",
-    "updatedAt": "2026-12-11T16:38:54.242Z"
+    "updatedAt": "2026-12-11T16:55:58.085Z"
   },
   {
     "id": 5596,
@@ -5295,7 +5295,7 @@
     "geographicRange": "{\"region\":\"Oceania\",\"country\":\"New Zealand\",\"fossilFormation\":\"Wairarapa Swamp Deposits\"}",
     "taxonomy": "{\"domain\":\"Eukaryota\",\"kingdom\":\"Animalia\",\"phylum\":\"Chordata\",\"class\":\"Aves\",\"order\":\"Tinamiformes\",\"family\":\"Dinornithidae\",\"genus\":\"Dinornis\",\"species\":\"Dinornis novaezealandiae\",\"source\":\"Paleobiology Database (PBDB)\"}",
     "taxonomicStatus": "valid",
-    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/a/af/Dinornis_maximus%2C_Natural_History_Museum_%28PV_A_608%29.jpg\",\"type\":\"art\",\"credit\":\"Natural History Museum, London (CC BY 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Dinornis_maximus,_Natural_History_Museum_(PV_A_608).jpg\"}]",
+    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/5/54/Prof._Hochstetter%27s_Restoration_of_the_Moa_%281888%29.jpg\",\"type\":\"art\",\"credit\":\"Ferdinand von Hochstetter (Public domain)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Prof._Hochstetter%27s_Restoration_of_the_Moa_(1888).jpg\"}]",
     "discoveryHistory": "Described by Richard Owen in 1843 following the arrival of giant bone fragments from New Zealand.",
     "interestingFacts": "[\"It completely lacked vestigial wing bones, a unique condition among ratites where even the shoulder girdle was entirely absent.\",\"Its broad, keratinous beak was adapted for shearing tough foliage and woody twigs from New Zealand forest shrubs.\",\"Towering over human hunters, it strode through dense woodlands with powerful legs, utilizing acute hearing and vision to navigate.\",\"As the tallest known bird species, its rapid extinction following human colonization highlights the vulnerability of island megafauna.\"]",
     "sizeNotes": "Stood up to 3.6 m tall and weighed around 240 kg.",
@@ -5307,7 +5307,7 @@
     "sources": "[{\"citation\":\"Owen, R. (1843). On the remains of a giant bird from New Zealand. Proceedings of the Zoological Society.\",\"url\":\"https://en.wikipedia.org/wiki/Moa\"},{\"citation\":\"Paleobiology Database (PBDB) taxonomy record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-11T16:38:54.515Z",
-    "updatedAt": "2026-12-11T16:38:54.515Z"
+    "updatedAt": "2026-12-11T16:55:58.138Z"
   },
   {
     "id": 5600,
@@ -5415,7 +5415,7 @@
     "geographicRange": "{\"region\":\"North America\",\"country\":\"United States\",\"fossilFormation\":\"Sheep Creek Formation\"}",
     "taxonomy": "{\"domain\":\"Eukaryota\",\"kingdom\":\"Animalia\",\"phylum\":\"Chordata\",\"class\":\"Mammalia\",\"order\":\"Perissodactyla\",\"family\":\"Equidae\",\"genus\":\"Merychippus\",\"species\":\"Merychippus insignis\",\"source\":\"Paleobiology Database (PBDB)\"}",
     "taxonomicStatus": "valid",
-    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/6/6d/Merychippus_skeletal_reconstruction.png\",\"type\":\"art\",\"credit\":\"H. Zell (CC BY-SA 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Merychippus_skeletal_reconstruction.png\"}]",
+    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/e/e3/Merychippus_insignis.png\",\"type\":\"art\",\"credit\":\"SeismicShrimp (CC BY 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Merychippus_insignis.png\"}]",
     "discoveryHistory": "Named by Joseph Leidy in 1856 based on dental specimens from the Miocene of Nebraska.",
     "interestingFacts": "[\"Merychippus insignis retained three toes on each foot, yet the central toe bore almost all body weight, featuring advanced elastic tendons that provided spring-like mechanical energy storage.\",\"Its hypsodont molars possessed high crowns covered in complex enamel folds, enabling the species to grind tough, silica-rich C3 and C4 grasses characteristic of expanding open savannas.\",\"Fused radius and ulna bones in the forelimb stabilized the lower leg during high-speed cursorial locomotion across hard ground, preventing lateral twisting while running from predators.\",\"This genus represents a pivotal evolutionary transition in horse lineage history, marking the shift from short-crowned forest browsers to obligate open-country grazers in North America.\"]",
     "sizeNotes": "Stood around 1.0 m tall at the shoulder and weighed approximately 100 kg.",
@@ -5427,7 +5427,7 @@
     "sources": "[{\"citation\":\"Leidy, J. (1856). Notices of remains of extinct Mammalia, discovered by Dr. F. V. Hayden. Proceedings of the Academy of Natural Sciences of Philadelphia.\",\"url\":\"https://en.wikipedia.org/wiki/Merychippus\"},{\"citation\":\"Paleobiology Database (PBDB) Merychippus insignis record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-11T16:38:54.723Z",
-    "updatedAt": "2026-12-11T16:38:54.723Z"
+    "updatedAt": "2026-12-11T16:55:58.199Z"
   },
   {
     "id": 5604,
@@ -5445,7 +5445,7 @@
     "geographicRange": "{\"region\":\"Europe\",\"country\":\"Germany\",\"fossilFormation\":\"Messel Pit Formation\"}",
     "taxonomy": "{\"domain\":\"Eukaryota\",\"kingdom\":\"Animalia\",\"phylum\":\"Chordata\",\"class\":\"Mammalia\",\"order\":\"Primates\",\"family\":\"Notharctidae\",\"genus\":\"Darwinius\",\"species\":\"Darwinius masillae\",\"source\":\"Paleobiology Database (PBDB)\"}",
     "taxonomicStatus": "valid",
-    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/7/70/Darwinius_masillae_PMO_214.214.jpg\",\"type\":\"art\",\"credit\":\"Jens L. Franzen, Philip D. Gingerich, Jörg Habersetzer1, Jørn H. Hurum, Wighart von Koenigswald, B. Holly Smith (CC BY-SA 2.5)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Darwinius_masillae_PMO_214.214.jpg\"}]",
+    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/e/e6/Darwinius_masillae_Life_Reconstruction.png\",\"type\":\"art\",\"credit\":\"Triloboii (CC BY 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Darwinius_masillae_Life_Reconstruction.png\"}]",
     "discoveryHistory": "Discovered in 1983 at the Messel Pit, Germany, and formally described in 2009 by Jens Franzen and colleagues.",
     "interestingFacts": "[\"The famous holotype specimen Ida preserves complete skeletal anatomy alongside soft tissue outlines and stomach contents, revealing nails instead of claws on digits and opposable halluces.\",\"Dental micro-wear and preserved stomach contents confirm a diet primarily composed of fruits, seeds, and leaves, ground down by unspecialized bunodont molar crowns adapted for omnivory.\",\"Flexible limb joints and grasping hands allowed nimble arboreal quadrupedalism, enabling agile navigation through the dense canopy of Eocene subtropical rainforest ecosystems.\",\"As an early adapiform primate, Darwinius offers critical anatomical insights into early strepsirrhine diversity and the transitional morphology of Eocene stem primates.\"]",
     "sizeNotes": "Total length around 0.58 m (including tail) with an estimated weight of ~0.65 kg.",
@@ -5457,7 +5457,7 @@
     "sources": "[{\"citation\":\"Franzen, J. L., et al. (2009). Complete primate skeleton from the Middle Eocene of Messel in Germany. PLoS ONE.\",\"url\":\"https://en.wikipedia.org/wiki/Darwinius\"},{\"citation\":\"Paleobiology Database (PBDB) Darwinius masillae record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-11T16:38:54.776Z",
-    "updatedAt": "2026-12-11T16:38:54.776Z"
+    "updatedAt": "2026-12-11T16:55:58.250Z"
   },
   {
     "id": 5605,
@@ -5475,7 +5475,7 @@
     "geographicRange": "{\"region\":\"Europe\",\"country\":\"France\",\"fossilFormation\":\"Pliocene Alluvial Formations\"}",
     "taxonomy": "{\"domain\":\"Eukaryota\",\"kingdom\":\"Animalia\",\"phylum\":\"Chordata\",\"class\":\"Mammalia\",\"order\":\"Proboscidea\",\"family\":\"Anancidae\",\"genus\":\"Anancus\",\"species\":\"Anancus arvernensis\",\"source\":\"Paleobiology Database (PBDB)\"}",
     "taxonomicStatus": "valid",
-    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/c/c7/Anancus_arvernensis.JPG\",\"type\":\"art\",\"credit\":\"Ghedoghedo (CC BY-SA 3.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Anancus_arvernensis.JPG\"}]",
+    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/6/63/Anancus.jpg\",\"type\":\"art\",\"credit\":\"Margret Flinsch. Directed by Henry Fairfield Osborn. (Public domain)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Anancus.jpg\"}]",
     "discoveryHistory": "Named by Croizet and Jobert in 1828 based on upper tusks and molars found in Auvergne, France.",
     "interestingFacts": "[\"Anancus arvernensis featured exceptionally long, straight upper tusks reaching up to 3 meters in length, which lacked enamel coatings and were positioned remarkably close together.\",\"Its bunodont molars carried distinctive staggered tetralophodont cusps designed to crush and grind fibrous forest vegetation, leaves, and woody plant materials.\",\"Despite short legs relative to modern elephants, its massive graviportal limb construction supported a body mass exceeding five metric tons across varied Pliocene landscapes.\",\"Fossil remains spread widely across Eurasia record the dominance of tetralophodont proboscideans in woodland environments prior to the spread of open grasslands during the Pleistocene.\"]",
     "sizeNotes": "Stood around 3.0 m tall at the shoulder and weighed approximately 5,000 kg.",
@@ -5487,7 +5487,7 @@
     "sources": "[{\"citation\":\"Croizet, J. B., & Jobert, A. C. G. (1828). Recherches sur les ossemens fossiles du département du Puy-de-Dôme. Paris.\",\"url\":\"https://en.wikipedia.org/wiki/Anancus\"},{\"citation\":\"Paleobiology Database (PBDB) Anancus arvernensis record\",\"url\":\"https://paleobiodb.org\"}]",
     "placeholder": false,
     "createdAt": "2026-12-11T16:38:54.837Z",
-    "updatedAt": "2026-12-11T16:38:54.837Z"
+    "updatedAt": "2026-12-11T16:55:58.301Z"
   },
   {
     "id": 5606,
