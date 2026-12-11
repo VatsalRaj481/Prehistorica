@@ -3615,7 +3615,7 @@
     "geographicRange": "{\"region\": \"Asia\", \"country\": \"China\", \"fossilFormation\": \"Lufeng Formation\", \"coordinates\": [25.1, 102.1]}",
     "taxonomy": "{\"domain\":\"Eukaryota\",\"kingdom\":\"Animalia\",\"phylum\":\"Chordata\",\"class\":\"Reptilia\",\"order\":\"Saurischia\",\"family\":\"Herrerasauridae\",\"genus\":\"Sinosaurus\",\"species\":\"Sinosaurus triassicus\",\"source\":\"Paleobiology Database (PBDB) + GBIF\"}",
     "taxonomicStatus": "valid",
-    "media": "[{\"url\":\"https://bbsmxcoywionsvmfznah.supabase.co/storage/v1/object/public/species-media/2315-perfect-art.jpg\",\"type\":\"art\",\"credit\":\"Illustration by Liu Chenyu. LiDa Xing, Phil R. Bell, Bruce M. Rothschild, Hao Ran, JianPing Zhang, ZhiMing Dong, Wei Zhang, Philip J. Currie (CC BY 4.0)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Sinosaurus.jpg\"}]",
+    "media": "[{\"url\":\"https://upload.wikimedia.org/wikipedia/commons/a/ad/Diloph_sin_DB1_%28white_background%29.png\",\"type\":\"art\",\"credit\":\"Dmitry Bogdanov (ДиБгд) (Public domain)\",\"sourceUrl\":\"https://commons.wikimedia.org/wiki/File:Diloph_sin_DB1_(white_background).png\"}]",
     "discoveryHistory": "Named by C.C. Young in 1940.",
     "interestingFacts": "[\"Sinosaurus triassicus (Sinosaurus triassicus) is an important Theropod taxon: Named by C.C. Young in 1940.\",\"Pair of double crests on top of head like Dilophosaurus.\",\"Adapted for a specialized carnivore trophic niche within its ecosystem, utilizing refined cranial mechanics to process its primary food sources.\",\"Fossil specimens provide critical biostratigraphic and phylogenetic insights, including evidence of deep strong jaws.\"]",
     "sizeNotes": "Adult length ~5.6m, height ~1.8m, estimated weight ~500kg.",
@@ -3627,7 +3627,7 @@
     "sources": "[{\"citation\": \"Young, C.C. (1940). Bull. Geol. Soc. China.\", \"url\": \"https://commons.wikimedia.org\"}]",
     "placeholder": false,
     "createdAt": "2026-08-25T14:04:39.073Z",
-    "updatedAt": "2026-09-28T14:21:20.162Z"
+    "updatedAt": "2026-12-11T17:00:42.565Z"
   },
   {
     "id": 2317,
