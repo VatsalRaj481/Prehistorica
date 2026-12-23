@@ -333,37 +333,31 @@ function sanitizeInlineMarkdown(raw: string): string {
   if (!raw) return '';
   let s = raw;
 
-  // 1. Repair combined genus link + parenthetical binomial under a single asterisk pair followed by colon or dash
+  // 1. Repair combined genus link + parenthetical binomial under a single asterisk pair (colon/dash inside or outside)
   s = s.replace(
-    /\*(\[[^\]]+\]\([^\)]+\))\s+\(([^)]+)\)\*(\s*[:—–-])/g,
-    (_m, link, paren, trailing) => `${link} (*${paren.replace(/^\*+|\*+$/g, '')}*)${trailing}`
+    /(?<!\*)\*(\[[^\]]+\]\([^)]+\))\s+\(([^)]+)\)(\s*[:—–-]?)\*(?!\*)/g,
+    (_m, link, paren, insideTrail) => `${link} (*${paren.replace(/^\*+|\*+$/g, '')}*)${insideTrail}`
   );
 
-  // 2. Repair combined plain genus + parenthetical binomial under a single asterisk pair followed by colon or dash
+  // 2. Repair combined plain genus + parenthetical binomial under a single asterisk pair (colon/dash inside or outside)
   s = s.replace(
-    /\*([A-Za-z0-9_-]+)\s+\(([^)]+)\)\*(\s*[:—–-])/g,
-    (_m, name, paren, trailing) => `*${name}* (*${paren.replace(/^\*+|\*+$/g, '')}*)${trailing}`
+    /(?<!\*)\*([A-Za-z0-9_-]+)\s+\(([^)]+)\)(\s*[:—–-]?)\*(?!\*)/g,
+    (_m, name, paren, insideTrail) => `*${name}* (*${paren.replace(/^\*+|\*+$/g, '')}*)${insideTrail}`
   );
 
-  // 3. Remove stray asterisks wrapping markdown links: *[Name](/species/123)* or *[Name](/species/123)
-  s = s.replace(/\*(\[[^\]]+\]\([^\)]+\))\*/g, '$1');
-  s = s.replace(/\*(\[[^\]]+\]\([^\)]+\))/g, '$1');
+  // 3. Remove single asterisks wrapping markdown links, including trailing colon/dash inside:
+  //    *[Name](/species/123):* -> [Name](/species/123):
+  //    *[Name](/species/123)*  -> [Name](/species/123)
+  s = s.replace(/(?<!\*)\*(\[[^\]]+\]\([^)]+\))(\s*[:—–-]?)\*(?!\*)/g, '$1$2');
 
-  // 4. Clean trailing parenthetical asterisk before colon: (Binomial)*: -> (*Binomial*):
-  s = s.replace(/\(([^)]+)\)\*:/g, (_m, p) => `(*${p.replace(/^\*+|\*+$/g, '')}*):`);
+  // 4. Clean trailing parenthetical asterisk before/after colon (skip markdown link URLs via (?<!\])):
+  //    (Binomial)*: or (Binomial):* -> (*Binomial*):
+  s = s.replace(/(?<!\])\(([^)]+)\)\*:(?!\*)/g, (_m, p) => `(*${p.replace(/^\*+|\*+$/g, '')}*):`);
+  s = s.replace(/(?<!\])\(([^)]+)\):\*(?!\*)/g, (_m, p) => `(*${p.replace(/^\*+|\*+$/g, '')}*):`);
 
-  // 5. Repair combined genus + parenthetical binomial without colon
+  // 5. Repair unclosed opening asterisk before an em-dash/en-dash/hyphen separator (without eating ** / ***)
   s = s.replace(
-    /\*(\[[^\]]+\]\([^\)]+\)|[A-Za-z0-9_-]+)\s+\(([^)]+)\)\*/g,
-    (_m, name, paren) => {
-      const cleanParen = paren.replace(/^\*+|\*+$/g, '');
-      return `${name} (*${cleanParen}*)`;
-    }
-  );
-
-  // 6. Repair unclosed opening asterisk before an em-dash/en-dash/hyphen separator
-  s = s.replace(
-    /\*(\[[^\]]+\]\([^\)]+\)|[A-Za-z0-9_-]+)\s*(?:\(([^)]+)\))?\s*([—–-]|\.\.\.)/g,
+    /(?<!\*)\*(\[[^\]]+\]\([^)]+\)|[A-Za-z0-9_-]+)\s*(?:\(([^)]+)\))?\s*([—–-]|\.\.\.)/g,
     (_m, name, paren, dash) => {
       const cleanName = name.replace(/^\*+|\*+$/g, '');
       const parenPart = paren ? ` (*${paren.replace(/^\*+|\*+$/g, '')}*)` : '';
