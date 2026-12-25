@@ -221,7 +221,7 @@ export default function SpeciesDetail() {
                     &ldquo;{translation}&rdquo;
                   </p>
                   {notes && (
-                    <p className="text-[11px] sm:text-xs text-slate-500 leading-relaxed">
+                    <p className="text-[11px] sm:text-xs text-slate-400 leading-relaxed">
                       {notes}
                     </p>
                   )}
