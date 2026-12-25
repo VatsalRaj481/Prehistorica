@@ -3333,7 +3333,7 @@
     "id": 5234,
     "name": "Tawa",
     "scientificName": "Tawa hallae",
-    "nameMeaning": "Named after the Hopi sun god Tawa; specific epithet \"hallae\" honors Ruth Hall",
+    "nameMeaning": "Hopi sun god Tawa (\"hallae\" honors Ruth Hall)",
     "timePeriod": "Triassic",
     "epoch": "Triassic Epoch",
     "myaStart": 100,
@@ -3357,7 +3357,7 @@
     "sources": "[{\"citation\":\"Paleobiology Database (PBDB) - Tawa may\",\"url\":\"https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tawa\"},{\"citation\":\"Tawa may description in paleontological literature\",\"url\":\"https://en.wikipedia.org/wiki/Tawa\"}]",
     "placeholder": false,
     "createdAt": "2026-09-29T15:21:42.720Z",
-    "updatedAt": "2026-12-25T09:43:30.629Z"
+    "updatedAt": "2026-12-25T10:01:51.191Z"
   },
   {
     "id": 5235,
@@ -3543,7 +3543,7 @@
     "id": 5241,
     "name": "Musankwa",
     "scientificName": "Musankwa sanyatiensis",
-    "nameMeaning": "Named after the Lake Kariba research houseboat Musankwa (Tonga: \"boy close to marriage\"); \"sanyatiensis\" for Sanyati Basin",
+    "nameMeaning": "Boy close to marriage (Tonga; named after Lake Kariba research houseboat Musankwa); \"sanyatiensis\" for Sanyati Basin",
     "timePeriod": "Late Triassic",
     "epoch": "Late Triassic Epoch (Carnian–Rhaetian, ~235–201 Ma)",
     "myaStart": 230,
@@ -3567,7 +3567,7 @@
     "sources": "[{\"citation\":\"Paleobiology Database (PBDB) - Musankwa sanyatiensis\",\"url\":\"https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Musankwa\"},{\"citation\":\"Musankwa sanyatiensis description in paleontological literature\",\"url\":\"https://en.wikipedia.org/wiki/Musankwa\"}]",
     "placeholder": false,
     "createdAt": "2026-09-29T15:21:43.124Z",
-    "updatedAt": "2026-12-25T09:43:30.991Z"
+    "updatedAt": "2026-12-25T10:01:51.309Z"
   },
   {
     "id": 5242,

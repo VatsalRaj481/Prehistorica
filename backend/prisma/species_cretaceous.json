@@ -7593,7 +7593,7 @@
     "id": 5283,
     "name": "Siats",
     "scientificName": "Siats meekerorum",
-    "nameMeaning": "Ute legend monster Siats (man-eating monster); \"meekerorum\" honors geologist John Caldwell Meeker and family",
+    "nameMeaning": "Man-eating monster (Ute mythology, Siats); \"meekerorum\" honors geologist John Caldwell Meeker and family",
     "timePeriod": "Late Cretaceous",
     "epoch": "Cenomanian",
     "myaStart": 98.7,
@@ -7617,7 +7617,7 @@
     "sources": "[{\"citation\":\"Zanno, L. E., & Makovicky, P. J. (2013). Neovenatorid theropods are apex predators in the Late Cretaceous of North America. Nature Communications, 4, 2827.\",\"url\":\"https://doi.org/10.1038/ncomms3827\"},{\"citation\":\"Paleobiology Database (PBDB) - Siats meekerorum\",\"url\":\"https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Siats\"}]",
     "placeholder": false,
     "createdAt": "2026-09-29T15:21:45.280Z",
-    "updatedAt": "2026-12-25T09:47:38.017Z"
+    "updatedAt": "2026-12-25T10:01:51.497Z"
   },
   {
     "id": 5285,
@@ -7923,7 +7923,7 @@
     "id": 5296,
     "name": "Jian",
     "scientificName": "Jian practitioners",
-    "nameMeaning": "Named after Jian (鹣), the legendary one-winged bird of Chinese mythology (Classic of Mountains and Seas)",
+    "nameMeaning": "One-winged mythical bird (Chinese mythology, Classic of Mountains and Seas)",
     "timePeriod": "Cretaceous",
     "epoch": "Cretaceous Epoch",
     "myaStart": 100,
@@ -7947,7 +7947,7 @@
     "sources": "[{\"citation\":\"Paleobiology Database (PBDB) - Jian practitioners\",\"url\":\"https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Jian\"},{\"citation\":\"Jian practitioners description in paleontological literature\",\"url\":\"https://en.wikipedia.org/wiki/Jian\"}]",
     "placeholder": false,
     "createdAt": "2026-09-29T15:21:45.893Z",
-    "updatedAt": "2026-12-25T09:43:32.191Z"
+    "updatedAt": "2026-12-25T10:01:51.542Z"
   },
   {
     "id": 5297,
@@ -8013,7 +8013,7 @@
     "id": 5299,
     "name": "Kank",
     "scientificName": "Kank australis",
-    "nameMeaning": "Named after Kank, the giant rhea of Aonikenk (Tehuelche) mythology; \"australis\" (Latin, southern)",
+    "nameMeaning": "Elder giant rhea (Aonikenk/Tehuelche mythology); \"australis\" (Latin, southern)",
     "timePeriod": "Late Cretaceous",
     "epoch": "Late Cretaceous Epoch (Cenomanian–Maastrichtian, ~100–66 Ma)",
     "myaStart": 85,
@@ -8037,7 +8037,7 @@
     "sources": "[{\"citation\":\"Kank australis description in paleontological literature (2026)\",\"url\":\"https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kank\"}]",
     "placeholder": false,
     "createdAt": "2026-09-29T15:21:46.031Z",
-    "updatedAt": "2026-12-25T09:43:32.285Z"
+    "updatedAt": "2026-12-25T10:01:51.589Z"
   },
   {
     "id": 5302,
@@ -8373,7 +8373,7 @@
     "id": 5315,
     "name": "Anzu",
     "scientificName": "Anzu wyliei",
-    "nameMeaning": "Named after Anzû, the feathered lion-headed demon/bird of Mesopotamian mythology; \"wyliei\" honors Wylie Tuttle",
+    "nameMeaning": "Feathered demon-bird (Mesopotamian mythology, Anzû); \"wyliei\" honors Wylie Tuttle",
     "timePeriod": "Cretaceous",
     "epoch": "Cretaceous Epoch",
     "myaStart": 100,
@@ -8397,7 +8397,7 @@
     "sources": "[{\"citation\":\"Paleobiology Database (PBDB) - Anzu may\",\"url\":\"https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Anzu\"},{\"citation\":\"Anzu may description in paleontological literature\",\"url\":\"https://en.wikipedia.org/wiki/Anzu\"}]",
     "placeholder": false,
     "createdAt": "2026-09-29T15:21:46.761Z",
-    "updatedAt": "2026-12-25T09:43:32.569Z"
+    "updatedAt": "2026-12-25T10:01:51.638Z"
   },
   {
     "id": 5316,
@@ -8793,7 +8793,7 @@
     "id": 5332,
     "name": "Cienciargentina",
     "scientificName": "Cienciargentina sanchezi",
-    "nameMeaning": "Portmanteau of Spanish \"Ciencia\" (science) + \"Argentina\", honoring Argentina's scientific community",
+    "nameMeaning": "Argentine science (portmanteau of Spanish \"Ciencia\" + \"Argentina\")",
     "timePeriod": "Early Cretaceous",
     "epoch": "Early Cretaceous Epoch (Berriasian–Albian, ~145–100 Ma)",
     "myaStart": 130,
@@ -8817,7 +8817,7 @@
     "sources": "[{\"citation\":\"Paleobiology Database (PBDB) - Cienciargentina sanchezi\",\"url\":\"https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cienciargentina\"},{\"citation\":\"Cienciargentina sanchezi description in paleontological literature\",\"url\":\"https://en.wikipedia.org/wiki/Cienciargentina\"}]",
     "placeholder": false,
     "createdAt": "2026-09-29T15:21:47.555Z",
-    "updatedAt": "2026-12-25T09:43:32.861Z"
+    "updatedAt": "2026-12-25T10:01:51.683Z"
   },
   {
     "id": 5333,
@@ -8853,7 +8853,7 @@
     "id": 5335,
     "name": "Igai",
     "scientificName": "Igai semkhu",
-    "nameMeaning": "Named after Igai, ancient Egyptian \"lord of the oasis\"; \"semkhu\" (\"the forgotten\")",
+    "nameMeaning": "Forgotten lord of the oasis (ancient Egyptian deity Igai + \"semkhu\", forgotten)",
     "timePeriod": "Late Cretaceous",
     "epoch": "Late Cretaceous Epoch (Cenomanian–Maastrichtian, ~100–66 Ma)",
     "myaStart": 85,
@@ -8877,7 +8877,7 @@
     "sources": "[{\"citation\":\"Paleobiology Database (PBDB) - Igai is\",\"url\":\"https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Igai\"},{\"citation\":\"Igai is description in paleontological literature\",\"url\":\"https://en.wikipedia.org/wiki/Igai\"}]",
     "placeholder": false,
     "createdAt": "2026-09-29T15:21:47.718Z",
-    "updatedAt": "2026-12-25T09:43:33.000Z"
+    "updatedAt": "2026-12-25T10:01:51.731Z"
   },
   {
     "id": 5336,
@@ -9093,7 +9093,7 @@
     "id": 5343,
     "name": "Tiamat",
     "scientificName": "Tiamat valtocellensis",
-    "nameMeaning": "Named after Tiamat, primordial dragon-goddess of Mesopotamian mythology; \"valtocellensis\" for Valdecebro",
+    "nameMeaning": "Primordial sea dragon-goddess (Mesopotamian mythology, Tiamat); \"valtocellensis\" for Valdecebro",
     "timePeriod": "Cretaceous",
     "epoch": "Cretaceous Epoch",
     "myaStart": 100,
@@ -9117,7 +9117,7 @@
     "sources": "[{\"citation\":\"Paleobiology Database (PBDB) - Tiamat is\",\"url\":\"https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tiamat\"},{\"citation\":\"Tiamat is description in paleontological literature\",\"url\":\"https://en.wikipedia.org/wiki/Tiamat\"}]",
     "placeholder": false,
     "createdAt": "2026-09-29T15:21:48.103Z",
-    "updatedAt": "2026-12-25T09:43:33.230Z"
+    "updatedAt": "2026-12-25T10:01:51.780Z"
   },
   {
     "id": 5344,
@@ -9153,7 +9153,7 @@
     "id": 5345,
     "name": "Yeneen",
     "scientificName": "Yeneen houssayi",
-    "nameMeaning": "Named after Yeneen, the Tehuelche (Aonikenk) winter/cold entity; \"houssayi\" honors Bernardo Houssay",
+    "nameMeaning": "Spirit of winter and cold (Tehuelche/Aonikenk mythology, Yeneen); \"houssayi\" honors Bernardo Houssay",
     "timePeriod": "Late Cretaceous",
     "epoch": "Late Cretaceous Epoch (Cenomanian–Maastrichtian, ~100–66 Ma)",
     "myaStart": 85,
@@ -9177,7 +9177,7 @@
     "sources": "[{\"citation\":\"Paleobiology Database (PBDB) - Yeneen houssayi\",\"url\":\"https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Yeneen\"},{\"citation\":\"Yeneen houssayi description in paleontological literature\",\"url\":\"https://en.wikipedia.org/wiki/Yeneen\"}]",
     "placeholder": false,
     "createdAt": "2026-09-29T15:21:48.191Z",
-    "updatedAt": "2026-12-25T09:43:33.323Z"
+    "updatedAt": "2026-12-25T10:01:51.827Z"
   },
   {
     "id": 5346,
@@ -9453,7 +9453,7 @@
     "id": 5356,
     "name": "Gideonmantellia",
     "scientificName": "Gideonmantellia amosanjuanae",
-    "nameMeaning": "Named in honor of British paleontologist Gideon Mantell; \"amosanjuan\" for Amo San Juan",
+    "nameMeaning": "Gideon Mantell's dinosaur (honoring British paleontologist Gideon Mantell); \"amosanjuan\" for Amo San Juan",
     "timePeriod": "Early Cretaceous",
     "epoch": "Early Cretaceous Epoch (Berriasian–Albian, ~145–100 Ma)",
     "myaStart": 130,
@@ -9477,7 +9477,7 @@
     "sources": "[{\"citation\":\"Paleobiology Database (PBDB) - Gideonmantellia is\",\"url\":\"https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gideonmantellia\"},{\"citation\":\"Gideonmantellia is description in paleontological literature\",\"url\":\"https://en.wikipedia.org/wiki/Gideonmantellia\"}]",
     "placeholder": false,
     "createdAt": "2026-09-29T15:21:48.710Z",
-    "updatedAt": "2026-12-25T09:43:33.557Z"
+    "updatedAt": "2026-12-25T10:01:51.875Z"
   },
   {
     "id": 5358,
@@ -9693,7 +9693,7 @@
     "id": 5365,
     "name": "Iani",
     "scientificName": "Iani smithi",
-    "nameMeaning": "Named after Roman god Janus (Ianus), god of transitions; \"smithi\" honors Joshua Smith",
+    "nameMeaning": "Two-faced god of transitions (Roman god Janus/Ianus); \"smithi\" honors Joshua Smith",
     "timePeriod": "Late Cretaceous",
     "epoch": "Late Cretaceous Epoch (Cenomanian–Maastrichtian, ~100–66 Ma)",
     "myaStart": 85,
@@ -9717,7 +9717,7 @@
     "sources": "[{\"citation\":\"Paleobiology Database (PBDB) - Iani smithi\",\"url\":\"https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Iani\"},{\"citation\":\"Iani smithi description in paleontological literature\",\"url\":\"https://en.wikipedia.org/wiki/Iani\"}]",
     "placeholder": false,
     "createdAt": "2026-09-29T15:21:49.120Z",
-    "updatedAt": "2026-12-25T09:43:33.789Z"
+    "updatedAt": "2026-12-25T10:01:51.921Z"
   },
   {
     "id": 5366,
@@ -10443,7 +10443,7 @@
     "id": 5393,
     "name": "Gremlin",
     "scientificName": "Gremlin slobodorum",
-    "nameMeaning": "Named after the folkloric gremlin; \"slobodorum\" honors fossil prospector Wendy Sloboda and family",
+    "nameMeaning": "Mischievous sprite (folkloric gremlin); \"slobodorum\" honors fossil prospector Wendy Sloboda and family",
     "timePeriod": "Cretaceous",
     "epoch": "Cretaceous Epoch",
     "myaStart": 100,
@@ -10467,7 +10467,7 @@
     "sources": "[{\"citation\":\"Paleobiology Database (PBDB) - Gremlin is\",\"url\":\"https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gremlin\"},{\"citation\":\"Gremlin is description in paleontological literature\",\"url\":\"https://en.wikipedia.org/wiki/Gremlin\"}]",
     "placeholder": false,
     "createdAt": "2026-09-29T15:21:50.438Z",
-    "updatedAt": "2026-12-25T09:43:34.254Z"
+    "updatedAt": "2026-12-25T10:01:51.966Z"
   },
   {
     "id": 5394,
@@ -11073,7 +11073,7 @@
     "id": 5416,
     "name": "Zuul",
     "scientificName": "Zuul crurivastator",
-    "nameMeaning": "Named after Zuul, the horned monster from Ghostbusters (1984); \"crurivastator\" (Latin, \"destroyer of shins\")",
+    "nameMeaning": "Destroyer of shins (Latin \"crurivastator\"; named after Zuul from Ghostbusters, 1984)",
     "timePeriod": "Cretaceous",
     "epoch": "Cretaceous Epoch",
     "myaStart": 100,
@@ -11097,7 +11097,7 @@
     "sources": "[{\"citation\":\"Paleobiology Database (PBDB) - Zuul crurivastator\",\"url\":\"https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Zuul\"},{\"citation\":\"Zuul crurivastator description in paleontological literature\",\"url\":\"https://en.wikipedia.org/wiki/Zuul\"}]",
     "placeholder": false,
     "createdAt": "2026-09-29T15:21:51.481Z",
-    "updatedAt": "2026-12-25T09:43:34.623Z"
+    "updatedAt": "2026-12-25T10:01:52.012Z"
   },
   {
     "id": 5417,

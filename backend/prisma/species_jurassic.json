@@ -4353,7 +4353,7 @@
     "id": 5245,
     "name": "Alpkarakush",
     "scientificName": "Alpkarakush kyrgyzicus",
-    "nameMeaning": "Named after Alpkarakush, a giant mythical bird of Kyrgyz folklore (Epic of Manas); \"kyrgyzicus\" for Kyrgyzstan",
+    "nameMeaning": "Giant mythical bird (Kyrgyz folklore, Epic of Manas); \"kyrgyzicus\" for Kyrgyzstan",
     "timePeriod": "Middle Jurassic",
     "epoch": "Middle Jurassic Epoch (Aalenian–Callovian, ~174–163 Ma)",
     "myaStart": 174,
@@ -4377,7 +4377,7 @@
     "sources": "[{\"citation\":\"Paleobiology Database (PBDB) - Alpkarakush kyrgyzicus\",\"url\":\"https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Alpkarakush\"},{\"citation\":\"Alpkarakush kyrgyzicus description in paleontological literature\",\"url\":\"https://en.wikipedia.org/wiki/Alpkarakush\"}]",
     "placeholder": false,
     "createdAt": "2026-09-29T15:21:43.306Z",
-    "updatedAt": "2026-12-25T09:43:31.037Z"
+    "updatedAt": "2026-12-25T10:01:51.354Z"
   },
   {
     "id": 5246,
@@ -4653,7 +4653,7 @@
     "id": 5256,
     "name": "Jingiella",
     "scientificName": "Jingiella dongxingensis",
-    "nameMeaning": "Named for the Jing ethnic group of Guangxi, China; \"dongxingensis\" for Dongxing",
+    "nameMeaning": "Dedicated to the Jing people (Guangxi ethnic group); \"dongxingensis\" for Dongxing",
     "timePeriod": "Late Jurassic",
     "epoch": "Late Jurassic Epoch (Oxfordian–Tithonian, ~163–145 Ma)",
     "myaStart": 163,
@@ -4677,7 +4677,7 @@
     "sources": "[{\"citation\":\"Paleobiology Database (PBDB) - Jingiella dongxingensis\",\"url\":\"https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Jingiella\"},{\"citation\":\"Jingiella dongxingensis description in paleontological literature\",\"url\":\"https://en.wikipedia.org/wiki/Jingiella\"}]",
     "placeholder": false,
     "createdAt": "2026-09-29T15:21:44.030Z",
-    "updatedAt": "2026-12-25T09:43:31.229Z"
+    "updatedAt": "2026-12-25T10:01:51.399Z"
   },
   {
     "id": 5257,
@@ -4803,7 +4803,7 @@
     "id": 5261,
     "name": "Athenar",
     "scientificName": "Athenar bermani",
-    "nameMeaning": "Named after Cleveland metal musician Athenar; \"bermani\" honors paleontologist David Berman",
+    "nameMeaning": "Athenar's dinosaur (Cleveland metal musician Athenar); \"bermani\" honors paleontologist David Berman",
     "timePeriod": "Late Jurassic",
     "epoch": "Late Jurassic Epoch (Oxfordian–Tithonian, ~163–145 Ma)",
     "myaStart": 163,
@@ -4827,7 +4827,7 @@
     "sources": "[{\"citation\":\"Paleobiology Database (PBDB) - Athenar bermani\",\"url\":\"https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Athenar\"},{\"citation\":\"Athenar bermani description in paleontological literature\",\"url\":\"https://en.wikipedia.org/wiki/Athenar\"}]",
     "placeholder": false,
     "createdAt": "2026-09-29T15:21:44.251Z",
-    "updatedAt": "2026-12-25T09:43:31.370Z"
+    "updatedAt": "2026-12-25T10:01:51.447Z"
   },
   {
     "id": 5262,
