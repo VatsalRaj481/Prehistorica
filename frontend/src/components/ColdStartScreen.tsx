@@ -1,13 +1,10 @@
 import { useState, useEffect, useCallback, useMemo, useRef } from 'react';
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion';
 import { useLenis } from 'lenis/react';
-import { Compass, Sparkles, ArrowRight } from 'lucide-react';
+import { Compass, ArrowRight } from 'lucide-react';
 import DinoLogoMark from './DinoLogoMark.js';
 import Particles from './reactbits/Particles.js';
 import CircularText from './reactbits/CircularText.js';
-import DecryptedText from './reactbits/DecryptedText.js';
-import ShinyText from './reactbits/ShinyText.js';
-import ClickSpark from './reactbits/ClickSpark.js';
 import TiltedPlinth from './reactbits/TiltedPlinth.js';
 import { formatEnumLabel } from '../utils/formatEnumLabel.js';
 
@@ -351,10 +348,10 @@ export default function ColdStartScreen({
       return 'Exhibition galleries prepared for your arrival.';
     }
     if (elapsedSeconds >= 45) {
-      return 'Waking archive database from standby (Render cold start)... Opening shortly.';
+      return 'Waking archive database from standby... Opening shortly.';
     }
     if (elapsedSeconds >= 25) {
-      return 'Synchronizing archival records (cloud server awakening)...';
+      return 'Synchronizing archival records...';
     }
     if (progress < 30) return 'Illuminating exhibition galleries...';
     if (progress < 70) return 'Preparing the galleries for discovery...';
@@ -374,20 +371,19 @@ export default function ColdStartScreen({
       >
         {/* Atmospheric Museum Gallery Lighting */}
         <div className="fixed inset-0 bg-fossil-grid opacity-10 pointer-events-none" />
-        <div className="fixed inset-0 bg-[radial-gradient(ellipse_at_35%_45%,_rgba(217,119,6,0.11)_0%,_transparent_65%)] pointer-events-none" />
-        <div className="fixed inset-0 bg-[radial-gradient(ellipse_at_50%_0%,_rgba(251,191,36,0.04)_0%,_transparent_70%)] pointer-events-none" />
+        <div className="fixed inset-0 bg-[radial-gradient(ellipse_at_35%_45%,_rgba(217,119,6,0.06)_0%,_transparent_65%)] pointer-events-none" />
 
-        {/* Floating Amber Spores & Particulate Atmosphere (ReactBits Background) */}
+        {/* Subtle Floating Amber Particulate Atmosphere */}
         {!shouldReduceMotion && (
-          <div className="fixed inset-0 z-0 pointer-events-none opacity-40">
+          <div className="fixed inset-0 z-0 pointer-events-none opacity-25">
             <Particles
-              particleCount={36}
+              particleCount={24}
               particleSpread={14}
-              speed={0.12}
-              particleColors={['#F59E0B', '#D97706', '#FBBF24', '#FDE68A']}
+              speed={0.1}
+              particleColors={['#F59E0B', '#D97706', '#FBBF24']}
               moveParticlesOnHover={true}
-              particleHoverFactor={0.4}
-              particleBaseSize={65}
+              particleHoverFactor={0.3}
+              particleBaseSize={55}
             />
           </div>
         )}
@@ -410,8 +406,7 @@ export default function ColdStartScreen({
           className="relative z-10 flex flex-wrap items-center justify-between gap-3 border-b border-amber-500/15 pb-4 text-xs"
         >
           <div className="flex items-center gap-3">
-            <div className="flex items-center gap-2 px-3 py-1 rounded bg-amber-500/10 border border-amber-500/25 text-amber-400 font-['Cinzel',serif] tracking-widest text-[11px] font-semibold">
-              <span className="h-1.5 w-1.5 rounded-full bg-amber-400" />
+            <div className="flex items-center px-3 py-1 rounded bg-amber-500/10 border border-amber-500/20 text-amber-400 font-['Cinzel',serif] tracking-widest text-[11px] font-semibold">
               <span>PREHISTORICA PAVILION</span>
             </div>
             <span className="text-slate-400 hidden md:inline text-[11px] tracking-wide">
@@ -483,9 +478,8 @@ export default function ColdStartScreen({
                 >
                   <defs>
                     <radialGradient id="deepTimeCoreGlow" cx="50%" cy="50%" r="50%">
-                      <stop offset="0%" stopColor="#F59E0B" stopOpacity="0.32" />
-                      <stop offset="35%" stopColor="#D97706" stopOpacity="0.14" />
-                      <stop offset="70%" stopColor="#B45309" stopOpacity="0.04" />
+                      <stop offset="0%" stopColor="#F59E0B" stopOpacity="0.16" />
+                      <stop offset="40%" stopColor="#D97706" stopOpacity="0.06" />
                       <stop offset="100%" stopColor="#080C16" stopOpacity="0" />
                     </radialGradient>
                   </defs>
@@ -609,7 +603,7 @@ export default function ColdStartScreen({
                   style={{ opacity: flyCoords && exitPhase === 'zooming' ? 0 : 1 }}
                   className="flex items-center justify-center"
                 >
-                  <DinoLogoMark className="h-36 w-36 sm:h-44 sm:w-44 drop-shadow-[0_6px_36px_rgba(245,158,11,0.55)]" />
+                  <DinoLogoMark className="h-36 w-36 sm:h-44 sm:w-44 drop-shadow-[0_6px_24px_rgba(0,0,0,0.45)]" />
                 </div>
               </motion.div>
             </div>
@@ -667,22 +661,16 @@ export default function ColdStartScreen({
               </div>
 
               {/* Minimal Gilded Museum Horizon Indicator */}
-              <div className="relative h-1 w-full bg-white/[0.05] rounded-full overflow-hidden">
+              <div className="relative h-1 w-full bg-white/[0.06] rounded-full overflow-hidden">
                 <div
-                  className="h-full bg-gradient-to-r from-amber-600 via-amber-400 to-amber-300 rounded-full shadow-[0_0_8px_rgba(245,158,11,0.5)] transition-[width] duration-150 ease-out"
+                  className="h-full bg-amber-400 rounded-full transition-[width] duration-150 ease-out"
                   style={{ width: `${Math.min(100, Math.max(0, progress))}%` }}
                 />
               </div>
 
               <div className="flex items-center justify-between text-[11px] text-slate-400 font-sans pt-0.5">
-                <span className="text-[11px]">
-                  <ShinyText
-                    text={preparationStatusText}
-                    className="italic text-slate-300/90 text-[11px]"
-                    color="#CCD6E7"
-                    shineColor="#FDE68A"
-                    speed={3}
-                  />
+                <span className="text-[11px] text-slate-300/90">
+                  {preparationStatusText}
                 </span>
                 <span className="hidden sm:inline text-amber-400/70 font-['Cinzel',serif] text-[10px] tracking-widest uppercase">
                   Deep-Time Archives
@@ -766,20 +754,11 @@ export default function ColdStartScreen({
                   >
                     {/* Archival Record Header */}
                     <div className="flex flex-wrap items-center justify-between gap-2 border-b border-amber-500/15 pb-3 text-[10px] uppercase tracking-widest text-amber-400">
-                      <span className="flex items-center gap-1.5 font-['Cinzel',serif] font-semibold">
-                        <Sparkles className="h-3.5 w-3.5 text-amber-400" />
-                        <ShinyText text="CURATORIAL COLLECTION RECORD" shineColor="#FDE68A" color="#F59E0B" speed={3.5} />
+                      <span className="font-['Cinzel',serif] font-semibold text-amber-400">
+                        CURATORIAL COLLECTION RECORD
                       </span>
-                      <span className="text-slate-400 text-[11px] tracking-wider font-mono">
-                        <DecryptedText
-                          key={`log-${factIndex}`}
-                          text={`RECORD ${String(factIndex + 1).padStart(3, '0')} OF ${String(PALEOFACTS.length).padStart(3, '0')}`}
-                          speed={25}
-                          maxIterations={7}
-                          className="text-slate-400 font-mono text-[11px]"
-                          encryptedClassName="text-amber-500/50 font-mono text-[11px]"
-                          animateOn="change"
-                        />
+                      <span className="text-slate-400 text-[11px] tracking-wider font-mono tabular-nums">
+                        {`RECORD ${String(factIndex + 1).padStart(3, '0')} OF ${String(PALEOFACTS.length).padStart(3, '0')}`}
                       </span>
                     </div>
 
@@ -801,15 +780,7 @@ export default function ColdStartScreen({
                       <p className="text-xs text-slate-400 pt-0.5 font-sans flex flex-wrap items-center gap-1.5">
                         <span>Geological Formation:</span>
                         <strong className="text-slate-200 font-medium">
-                          <DecryptedText
-                            key={`formation-${factIndex}`}
-                            text={currentFact.formation}
-                            speed={18}
-                            maxIterations={6}
-                            className="text-slate-200 font-medium"
-                            encryptedClassName="text-amber-400/50"
-                            animateOn="change"
-                          />
+                          {currentFact.formation}
                         </strong>
                       </p>
                     </div>
@@ -851,24 +822,26 @@ export default function ColdStartScreen({
                   </motion.div>
                 </AnimatePresence>
 
-                {/* Curatorial Specimen Indicators — with ReactBits ClickSpark feedback */}
-                <ClickSpark sparkColor="#FBBF24" sparkSize={8} sparkRadius={16} sparkCount={6}>
-                  <div className="flex items-center justify-end gap-1.5 pt-2 pb-1 pr-3 sm:pr-4 relative z-10">
-                    {PALEOFACTS.map((_, idx) => (
-                      <button
-                        key={idx}
-                        type="button"
-                        onClick={() => setFactIndex(idx)}
-                        className={`h-1.5 rounded-full transition-all cursor-pointer ${
+                {/* Curatorial Specimen Indicators */}
+                <div className="flex items-center justify-end gap-0.5 pt-1 pr-2 sm:pr-3 relative z-10">
+                  {PALEOFACTS.map((_, idx) => (
+                    <button
+                      key={idx}
+                      type="button"
+                      onClick={() => setFactIndex(idx)}
+                      className="p-2 flex items-center justify-center cursor-pointer group"
+                      aria-label={`View specimen record ${idx + 1}`}
+                    >
+                      <span
+                        className={`h-1.5 rounded-full transition-[width,background-color] duration-200 ${
                           factIndex === idx
-                            ? 'w-5 bg-amber-400 shadow-[0_0_6px_rgba(245,158,11,0.5)]'
-                            : 'w-1.5 bg-white/20 hover:bg-white/40'
+                            ? 'w-5 bg-amber-400'
+                            : 'w-1.5 bg-white/20 group-hover:bg-white/40'
                         }`}
-                        aria-label={`View specimen record ${idx + 1}`}
                       />
-                    ))}
-                  </div>
-                </ClickSpark>
+                    </button>
+                  ))}
+                </div>
               </motion.div>
             </TiltedPlinth>
           </div>
@@ -907,32 +880,28 @@ export default function ColdStartScreen({
               <motion.button
                 initial={{ opacity: 0, scale: 0.95 }}
                 animate={{ opacity: 1, scale: 1 }}
-                whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
                 onClick={onRetryHealth}
-                className="px-4 py-2 rounded-lg bg-amber-500/15 border border-amber-500/30 text-amber-300 hover:bg-amber-500/25 font-['Cinzel',serif] uppercase tracking-wider text-[11px] font-semibold transition-all cursor-pointer"
+                className="px-4 py-2 rounded-lg bg-amber-500/15 border border-amber-500/30 text-amber-300 hover:bg-amber-500/25 font-['Cinzel',serif] uppercase tracking-wider text-[11px] font-semibold transition-colors cursor-pointer"
               >
-                Retry Archival Uplink
+                Retry Connection
               </motion.button>
             )}
 
             <AnimatePresence>
               {(!isWaking || isFinishing) && (
-                <ClickSpark sparkColor="#FDE68A" sparkSize={10} sparkRadius={20} sparkCount={8}>
-                  <motion.button
-                    initial={{ opacity: 0, scale: 0.95 }}
-                    animate={{ opacity: 1, scale: 1 }}
-                    exit={{ opacity: 0, scale: 0.95 }}
-                    whileHover={{ scale: 1.02 }}
-                    whileTap={{ scale: 0.98 }}
-                    onClick={handleFinish}
-                    id="begin-visit-btn"
-                    className="px-6 py-2.5 rounded-lg bg-gradient-to-r from-amber-500 to-amber-400 hover:from-amber-400 hover:to-amber-300 text-slate-950 font-bold uppercase tracking-widest text-xs font-['Cinzel',serif] flex items-center gap-2.5 shadow-[0_4px_24px_rgba(217,119,6,0.35)] transition-all cursor-pointer"
-                  >
-                    <ShinyText text="Begin Your Visit" color="#090D16" shineColor="#FFFFFF" speed={2.5} className="font-bold" />
-                    <ArrowRight className="h-4 w-4" />
-                  </motion.button>
-                </ClickSpark>
+                <motion.button
+                  initial={{ opacity: 0, scale: 0.95 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  exit={{ opacity: 0, scale: 0.95 }}
+                  whileTap={{ scale: 0.98 }}
+                  onClick={handleFinish}
+                  id="begin-visit-btn"
+                  className="px-6 py-2.5 rounded-lg bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold uppercase tracking-widest text-xs font-['Cinzel',serif] flex items-center gap-2.5 shadow-md transition-colors cursor-pointer"
+                >
+                  <span>Begin Your Visit</span>
+                  <ArrowRight className="h-4 w-4" />
+                </motion.button>
               )}
             </AnimatePresence>
           </div>
@@ -967,7 +936,7 @@ export default function ColdStartScreen({
           <img
             src="/logo.png"
             alt="Prehistorica Museum Crest"
-            className="w-full h-full object-contain drop-shadow-[0_2px_14px_rgba(245,158,11,0.45)]"
+            className="w-full h-full object-contain drop-shadow-[0_2px_12px_rgba(0,0,0,0.4)]"
           />
         </motion.div>
       )}
