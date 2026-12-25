@@ -7,7 +7,7 @@ import TwoDScaleViewer from '../components/TwoDScaleViewer.js';
 import MediaGallery from '../components/MediaGallery.js';
 import { isBookmarked as checkIsBookmarked, toggleBookmark as toggleBookmarkStorage } from '../utils/notebookStorage.js';
 import { Compass, ArrowLeft, Dna, FileText, Scale, BookOpen, AlertCircle, Bookmark, BookmarkCheck, ExternalLink, Globe } from 'lucide-react';
-import { getSpeciesDisplayNames } from '../utils/formatSpeciesNames.js';
+import { getSpeciesDisplayNames, splitEtymology } from '../utils/formatSpeciesNames.js';
 import { formatFeetLong } from '../utils/formatDimensions.js';
 import { formatEnumLabel } from '../utils/formatEnumLabel.js';
 import CuratorialLoader from '../components/CuratorialLoader.js';
@@ -207,16 +207,27 @@ export default function SpeciesDetail() {
               {names.subheading}
             </motion.p>
 
-            {species.nameMeaning && (
-              <motion.p
-                initial={shouldReduceMotion ? false : { opacity: 0 }}
-                animate={{ opacity: 1 }}
-                transition={{ duration: 0.5, delay: 0.18 }}
-                className="text-xs text-slate-400 leading-relaxed border-t border-white/[0.08] pt-2 sm:pt-3 font-sans"
-              >
-                <span className="text-slate-500 font-medium mr-1.5">Etymology &amp; translation:</span> &ldquo;{species.nameMeaning}&rdquo;
-              </motion.p>
-            )}
+            {species.nameMeaning && (() => {
+              const { translation, notes } = splitEtymology(species.nameMeaning);
+              return (
+                <motion.div
+                  initial={shouldReduceMotion ? false : { opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  transition={{ duration: 0.5, delay: 0.18 }}
+                  className="border-t border-white/[0.08] pt-2 sm:pt-3 font-sans space-y-1"
+                >
+                  <p className="text-xs sm:text-[13px] text-slate-300 leading-relaxed">
+                    <span className="text-slate-500 font-medium mr-1.5">Etymology &amp; translation:</span>
+                    &ldquo;{translation}&rdquo;
+                  </p>
+                  {notes && (
+                    <p className="text-[11px] sm:text-xs text-slate-500 leading-relaxed">
+                      {notes}
+                    </p>
+                  )}
+                </motion.div>
+              );
+            })()}
 
             {species.taxonomicStatus === 'disputed' && (
               <div className="p-3.5 rounded-lg bg-amber-950/20 border border-amber-500/30 text-amber-200/90 text-xs font-sans flex items-start gap-3 mt-3">
