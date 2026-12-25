@@ -769,7 +769,7 @@ export default function ColdStartScreen({
                           {currentFact.species}
                         </h2>
                         <span className="text-xs sm:text-sm text-amber-400 font-medium tracking-wide">
-                          ({currentFact.period})
+                          {currentFact.period}
                         </span>
                       </div>
 
@@ -807,7 +807,7 @@ export default function ColdStartScreen({
                         <span className="text-[9px] font-['Cinzel',serif] tracking-wider text-slate-400 uppercase block mb-0.5 font-semibold">
                           Paleo-Habitat
                         </span>
-                        <span className="text-slate-200 font-semibold text-xs sm:text-sm truncate block pt-0.5">
+                        <span className="text-slate-200 font-semibold text-xs sm:text-sm leading-snug block pt-0.5">
                           {formatEnumLabel(currentFact.habitat)}
                         </span>
                       </div>
