@@ -406,9 +406,10 @@ export default function ColdStartScreen({
           className="relative z-10 flex flex-wrap items-center justify-between gap-3 border-b border-amber-500/15 pb-4 text-xs"
         >
           <div className="flex items-center gap-3">
-            <div className="flex items-center px-3 py-1 rounded bg-amber-500/10 border border-amber-500/20 text-amber-400 font-['Cinzel',serif] tracking-widest text-[11px] font-semibold">
-              <span>PREHISTORICA PAVILION</span>
-            </div>
+            <span className="text-amber-400 font-['Cinzel',serif] tracking-widest text-[11px] font-semibold">
+              PREHISTORICA PAVILION
+            </span>
+            <span className="text-slate-600 hidden md:inline">&bull;</span>
             <span className="text-slate-400 hidden md:inline text-[11px] tracking-wide">
               MUSEUM OF NATURAL HISTORY &bull; DEEP-TIME ARCHIVES
             </span>
