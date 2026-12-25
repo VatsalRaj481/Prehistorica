@@ -136,12 +136,9 @@ export default function Navbar({ isLogoVisible = true }: NavbarProps) {
                   </div>
                 </div>
                 <div className="flex flex-col">
-                  <div className="flex items-center gap-1.5">
-                    <span className="text-sm sm:text-base font-black tracking-wider uppercase font-mono text-slate-100">
-                      PREHISTORICA
-                    </span>
-                    <span className="h-1.5 w-1.5 rounded-full bg-amber-400 shrink-0" />
-                  </div>
+                  <span className="text-sm sm:text-base font-black tracking-wider uppercase font-mono text-slate-100">
+                    PREHISTORICA
+                  </span>
                   <span className="text-[8px] sm:text-[9px] font-mono tracking-widest text-slate-400 uppercase">
                     ARCHIVAL PAVILION
                   </span>

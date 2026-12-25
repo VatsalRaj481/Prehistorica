@@ -97,7 +97,7 @@ export default function Home() {
           <div className="lg:col-span-8 space-y-6 text-left">
             <div className="flex items-center gap-2.5 text-xs font-mono text-amber-400 font-bold tracking-widest uppercase">
               <img src="/logo.png" alt="Prehistorica Emblem" className="h-4 w-4 object-contain shrink-0" />
-              <span>Deep Time Archive &bull; Over 538 &ndash; 0.01 MYA</span>
+              <span>Deep Time Archive &bull; 538 &ndash; 0.01 MYA</span>
             </div>
 
             <motion.h1
@@ -115,7 +115,7 @@ export default function Home() {
               transition={{ duration: 0.6, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
               className="text-base sm:text-lg font-sans text-slate-300 leading-relaxed max-w-2xl"
             >
-              An architectural digital repository cataloging <strong className="text-amber-400 font-bold">{formattedTotal}</strong> cataloged prehistoric species across Earth's major geological epochs and fossil formations.
+              An architectural digital repository cataloging <strong className="text-amber-400 font-bold">{formattedTotal}</strong> prehistoric species across Earth's major geological epochs and fossil formations.
             </motion.p>
 
             <div className="flex flex-wrap items-center gap-3 pt-2 font-mono text-xs">
